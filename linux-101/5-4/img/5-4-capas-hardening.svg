@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 450" width="880" height="450" role="img" aria-labelledby="t d">
+<title id="t">Capas de hardening de un servidor</title>
+<desc id="d">Primera capa, el cortafuegos ufw: deniega por defecto todo lo que entra y solo permite el puerto 22. Segunda capa, SSH: PermitRootLogin no y PasswordAuthentication no, comprobado con sshd -t antes de recargar. Tercera capa, cuentas y archivos: sin cuentas sin contraseña y sin archivos críticos modificables por cualquiera. En sshd, los archivos de sshd_config.d se leen primero y gana el primer valor.</desc>
+<rect width="880" height="450" fill="#FFFFFF"/>
+<rect x="0" y="0" width="880" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="880" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Hardening en capas</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Si una falla, la siguiente sigue protegiendo</text>
+<rect x="40" y="100" width="800" height="290" rx="14" fill="#DCE6F3" stroke="#002D62" stroke-width="1.5"/>
+<text x="60" y="128.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">1 · Cortafuegos (ufw): deny incoming · allow 22/tcp</text>
+<rect x="80" y="160" width="720" height="210" rx="14" fill="#C3D4EA" stroke="#002D62" stroke-width="1.5"/>
+<text x="100" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">2 · SSH: PermitRootLogin no · PasswordAuthentication no</text>
+<rect x="120" y="220" width="640" height="130" rx="14" fill="#A9C1E0" stroke="#002D62" stroke-width="1.5"/>
+<text x="140" y="248.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">3 · Cuentas y archivos: sin claves vacías · permisos justos</text>
+<rect x="330" y="280" width="220" height="56" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="440.0" y="308.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Tus datos</text>
+<text x="440" y="410.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">sudo sshd -t  antes de  sudo systemctl reload ssh  ·  en sshd_config.d/ gana el PRIMER valor</text>
+<text x="860" y="436.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+</svg>

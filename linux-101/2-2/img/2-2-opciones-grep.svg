@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" role="img" aria-labelledby="t d">
+<title id="t">Las cinco opciones esenciales de grep</title>
+<desc id="d">Tarjetas con las opciones de grep: -i ignora mayúsculas, -r busca en carpetas completas, -n muestra el número de línea, -v invierte la búsqueda y muestra lo que no coincide, -c cuenta las líneas que coinciden.</desc>
+<rect width="820" height="420" fill="#FFFFFF"/>
+<rect x="0" y="0" width="820" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="820" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">grep: las cinco opciones esenciales</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">grep [opciones] 'patrón' archivo   →   muestra las líneas que contienen el patrón</text>
+<rect x="30" y="100" width="140" height="270" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="1.5"/>
+<rect x="65" y="115" width="70" height="50" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="100.0" y="140.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">-i</text>
+<text x="100" y="190.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">sin mayúsculas</text>
+<text x="100" y="235.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">ejemplo:</text>
+<text x="100" y="254.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">grep -i error</text>
+<text x="100" y="269.2" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">app.log</text>
+<text x="100" y="320.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">ERROR, Error, error</text>
+<rect x="184" y="100" width="140" height="270" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="1.5"/>
+<rect x="219" y="115" width="70" height="50" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="254.0" y="140.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">-r</text>
+<text x="254" y="190.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">en carpetas</text>
+<text x="254" y="235.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">ejemplo:</text>
+<text x="254" y="254.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">grep -r clave</text>
+<text x="254" y="269.2" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">notas/</text>
+<text x="254" y="312.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">busca en todos</text>
+<text x="254" y="327.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">los archivos</text>
+<rect x="338" y="100" width="140" height="270" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="1.5"/>
+<rect x="373" y="115" width="70" height="50" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="408.0" y="140.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">-n</text>
+<text x="408" y="190.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">nº de línea</text>
+<text x="408" y="235.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">ejemplo:</text>
+<text x="408" y="254.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">grep -n Port</text>
+<text x="408" y="269.2" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">sshd_config</text>
+<text x="408" y="320.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">22:Port 22</text>
+<rect x="492" y="100" width="140" height="270" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="1.5"/>
+<rect x="527" y="115" width="70" height="50" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="562.0" y="140.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">-v</text>
+<text x="562" y="190.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">invierte</text>
+<text x="562" y="235.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">ejemplo:</text>
+<text x="562" y="254.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">grep -v '^#'</text>
+<text x="562" y="269.2" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">sshd_config</text>
+<text x="562" y="312.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">lo que NO es</text>
+<text x="562" y="327.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">comentario</text>
+<rect x="646" y="100" width="140" height="270" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="1.5"/>
+<rect x="681" y="115" width="70" height="50" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="716.0" y="140.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">-c</text>
+<text x="716" y="190.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">cuenta</text>
+<text x="716" y="235.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">ejemplo:</text>
+<text x="716" y="254.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">grep -c Failed</text>
+<text x="716" y="269.2" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">auth.log</text>
+<text x="716" y="320.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">312</text>
+<text x="410" y="392.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Se combinan: grep -rni 'clave' notas/  busca en todas las notas, sin importar mayúsculas, con número de línea.</text>
+<text x="800" y="406.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+</svg>

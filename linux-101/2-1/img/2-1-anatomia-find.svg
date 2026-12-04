@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" role="img" aria-labelledby="t d">
+<title id="t">Anatomía de find</title>
+<desc id="d">El comando find /srv -type f -name '*.bak' -size +5M -mtime -2 dividido en partes: dónde buscar (/srv) y criterios que deben cumplirse todos: tipo archivo, nombre que termina en .bak, más de 5 MB y modificado hace menos de 2 días.</desc>
+<rect width="820" height="400" fill="#FFFFFF"/>
+<rect x="0" y="0" width="820" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="820" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Anatomía de find</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Dónde buscar + criterios. Un archivo aparece solo si cumple TODOS los criterios</text>
+<rect x="30" y="100" width="760" height="60" rx="12" fill="#0F1B2D" stroke="none" stroke-width="2"/>
+<text x="70" y="131.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">find</text>
+<text x="150" y="131.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#8AB4F8" text-anchor="middle" dominant-baseline="middle">/srv</text>
+<text x="255" y="131.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#F2B134" text-anchor="middle" dominant-baseline="middle">-type f</text>
+<text x="400" y="131.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#F2B134" text-anchor="middle" dominant-baseline="middle">-name '*.bak'</text>
+<text x="560" y="131.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#F2B134" text-anchor="middle" dominant-baseline="middle">-size +5M</text>
+<text x="700" y="131.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#F2B134" text-anchor="middle" dominant-baseline="middle">-mtime -2</text>
+<defs><marker id="m32553121" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6FB5"/></marker></defs>
+<line x1="150" y1="165" x2="150" y2="200" stroke="#2F6FB5" stroke-width="2.5" marker-end="url(#m32553121)"/>
+<text x="150" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#2F6FB5" text-anchor="middle" dominant-baseline="middle">¿Dónde?</text>
+<text x="150" y="252.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">carpeta de inicio</text>
+<text x="150" y="268.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">(busca dentro</text>
+<text x="150" y="283.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">de todo)</text>
+<defs><marker id="m12533706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="255" y1="165" x2="255" y2="200" stroke="#002D62" stroke-width="2.5" marker-end="url(#m12533706)"/>
+<text x="255" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Tipo</text>
+<text x="255" y="260.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">f = archivo</text>
+<text x="255" y="275.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">d = carpeta</text>
+<defs><marker id="m77407738" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="400" y1="165" x2="400" y2="200" stroke="#002D62" stroke-width="2.5" marker-end="url(#m77407738)"/>
+<text x="400" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Nombre</text>
+<text x="400" y="252.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">* = cualquier cosa</text>
+<text x="400" y="268.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">-iname ignora</text>
+<text x="400" y="283.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">mayúsculas</text>
+<defs><marker id="m73838997" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="560" y1="165" x2="560" y2="200" stroke="#002D62" stroke-width="2.5" marker-end="url(#m73838997)"/>
+<text x="560" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Tamaño</text>
+<text x="560" y="260.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">+5M más de 5 MB</text>
+<text x="560" y="275.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">-10k menos de 10 KB</text>
+<defs><marker id="m97669331" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="700" y1="165" x2="700" y2="200" stroke="#002D62" stroke-width="2.5" marker-end="url(#m97669331)"/>
+<text x="700" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Fecha</text>
+<text x="700" y="252.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">-2 hace menos</text>
+<text x="700" y="268.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">de 2 días</text>
+<text x="700" y="283.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">+30 más de 30</text>
+<rect x="30" y="320" width="760" height="46" rx="8" fill="#FDF6E3" stroke="#F2B134" stroke-width="1.5"/>
+<text x="410" y="343.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">Tip: añade 2&gt;/dev/null al final para esconder los “Permission denied” de carpetas que no puedes leer.</text>
+<text x="800" y="386.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+</svg>

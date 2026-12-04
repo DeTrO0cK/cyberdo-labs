@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-labelledby="t d">
+<title id="t">Script de autoauditoría</title>
+<desc id="d">Cuatro comprobaciones alimentan un mismo informe: usuarios con UID 0 (awk sobre /etc/passwd), archivos con SUID (find -perm -4000), puertos en escucha (ss -tln) y la IP con más fallos de acceso (grep, awk, sort y uniq -c sobre auth.log). El script las ejecuta en orden y muestra los hallazgos.</desc>
+<rect width="880" height="400" fill="#FFFFFF"/>
+<rect x="0" y="0" width="880" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="880" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Autoauditoría: lo que ya sabes, en un solo script</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Cada pregunta de los módulos anteriores es una línea del script</text>
+<rect x="30" y="100" width="400" height="58" rx="8" fill="#EEF2F8" stroke="#002D62" stroke-width="1.5"/>
+<text x="45" y="124.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">¿Otro «root»?</text>
+<text x="45" y="146.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">awk -F: '$3==0' /etc/passwd</text>
+<text x="420" y="124.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">Módulo 3</text>
+<defs><marker id="m73485938" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="435" y1="129" x2="520" y2="235" stroke="#002D62" stroke-width="2" marker-end="url(#m73485938)"/>
+<rect x="30" y="170" width="400" height="58" rx="8" fill="#EEF2F8" stroke="#002D62" stroke-width="1.5"/>
+<text x="45" y="194.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">¿SUID raros?</text>
+<text x="45" y="216.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">find / -perm -4000</text>
+<text x="420" y="194.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">Módulo 3</text>
+<defs><marker id="m52426523" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="435" y1="199" x2="520" y2="235" stroke="#002D62" stroke-width="2" marker-end="url(#m52426523)"/>
+<rect x="30" y="240" width="400" height="58" rx="8" fill="#EEF2F8" stroke="#002D62" stroke-width="1.5"/>
+<text x="45" y="264.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">¿Puertos abiertos?</text>
+<text x="45" y="286.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">ss -tln</text>
+<text x="420" y="264.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">Módulo 4</text>
+<defs><marker id="m69781245" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="435" y1="269" x2="520" y2="235" stroke="#002D62" stroke-width="2" marker-end="url(#m69781245)"/>
+<rect x="30" y="310" width="400" height="58" rx="8" fill="#EEF2F8" stroke="#002D62" stroke-width="1.5"/>
+<text x="45" y="334.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">¿Quién ataca?</text>
+<text x="45" y="356.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">grep | awk | sort | uniq -c</text>
+<text x="420" y="334.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">Módulo 2</text>
+<defs><marker id="m50781548" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="435" y1="339" x2="520" y2="235" stroke="#002D62" stroke-width="2" marker-end="url(#m50781548)"/>
+<rect x="525" y="175" width="140" height="120" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="595.0" y="226.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">auditoria.sh</text>
+<text x="595.0" y="246.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">sudo bash</text>
+<defs><marker id="m16317630" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="670" y1="235" x2="715" y2="235" stroke="#002D62" stroke-width="2.5" marker-end="url(#m16317630)"/>
+<rect x="720" y="140" width="140" height="190" rx="8" fill="#FFFFFF" stroke="#002D62" stroke-width="2"/>
+<text x="790" y="165.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Informe</text>
+<text x="732" y="192.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">== UID 0 ==</text>
+<text x="732" y="214.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">mantenimiento</text>
+<text x="732" y="236.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">== SUID ==</text>
+<text x="732" y="258.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">/usr/local/…</text>
+<text x="732" y="280.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">== Puertos ==</text>
+<text x="732" y="302.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">:9xxx</text>
+<text x="860" y="386.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+</svg>

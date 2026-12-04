@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-labelledby="t d">
+<title id="t">Cómo leer los permisos rwx</title>
+<desc id="d">Los permisos -rwxr-xr-- divididos en tipo de archivo, dueño (u) con rwx igual a 7, grupo (g) con r-x igual a 5 y otros (o) con r-- igual a 4. r vale 4, w vale 2 y x vale 1. Abajo, los modos más comunes: 755, 644, 600 y 700.</desc>
+<rect width="860" height="440" fill="#FFFFFF"/>
+<rect x="0" y="0" width="860" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="860" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Cómo leer y calcular permisos</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">r = leer (4) · w = escribir (2) · x = ejecutar (1). Se suman por bloque</text>
+<rect x="40" y="100" width="80" height="64" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="80.0" y="132.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="30" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">-</text>
+<text x="80.0" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">tipo</text>
+<text x="80.0" y="213.6" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">- archivo</text>
+<text x="80.0" y="230.4" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">d carpeta</text>
+<rect x="140" y="100" width="150" height="64" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="215.0" y="132.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="30" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">rwx</text>
+<text x="215.0" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">dueño (u)</text>
+<text x="215.0" y="222.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">4+2+1 = 7</text>
+<rect x="310" y="100" width="150" height="64" rx="10" fill="#2F6FB5" stroke="none" stroke-width="2"/>
+<text x="385.0" y="132.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="30" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">r-x</text>
+<text x="385.0" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">grupo (g)</text>
+<text x="385.0" y="222.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">4+0+1 = 5</text>
+<rect x="480" y="100" width="150" height="64" rx="10" fill="#6C8EBF" stroke="none" stroke-width="2"/>
+<text x="555.0" y="132.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="30" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">r--</text>
+<text x="555.0" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">otros (o)</text>
+<text x="555.0" y="222.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">4+0+0 = 4</text>
+<rect x="715" y="105" width="120" height="60" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="775.0" y="135.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="30" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">754</text>
+<text x="775" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">modo numérico</text>
+<rect x="60" y="270" width="70" height="32" rx="6" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="95.0" y="286.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">755</text>
+<text x="150" y="286.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">rwxr-xr-x</text>
+<text x="300" y="286.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">scripts y programas</text>
+<rect x="60" y="310" width="70" height="32" rx="6" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="95.0" y="326.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">644</text>
+<text x="150" y="326.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">rw-r--r--</text>
+<text x="300" y="326.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">documentos normales</text>
+<rect x="60" y="350" width="70" height="32" rx="6" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="95.0" y="366.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">600</text>
+<text x="150" y="366.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">rw-------</text>
+<text x="300" y="366.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">secretos: claves, contraseñas</text>
+<rect x="60" y="390" width="70" height="32" rx="6" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="95.0" y="406.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">700</text>
+<text x="150" y="406.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">rwx------</text>
+<text x="300" y="406.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">carpetas privadas</text>
+<text x="560" y="300.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">En una carpeta:</text>
+<text x="560" y="330.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">r = listar su contenido</text>
+<text x="560" y="354.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">w = crear y borrar dentro</text>
+<text x="560" y="378.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">x = poder entrar (cd)</text>
+<text x="840" y="426.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+</svg>

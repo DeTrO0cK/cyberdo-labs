@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" aria-labelledby="t d">
+<title id="t">Árbol de procesos y señales</title>
+<desc id="d">A la izquierda, el árbol de procesos: systemd con PID 1 es el padre de todo; de él cuelgan sshd y otros servicios; de sshd, tu bash; de bash, los comandos que lanzas. A la derecha, las señales: 15 SIGTERM pide terminar (la de kill por defecto), 9 SIGKILL obliga a terminar, 2 SIGINT es Ctrl+C y Ctrl+Z pausa un proceso.</desc>
+<rect width="860" height="420" fill="#FFFFFF"/>
+<rect x="0" y="0" width="860" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="860" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Procesos y señales</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Todo proceso tiene un PID y un padre. Las señales son mensajes para ellos</text>
+<rect x="40" y="100" width="200" height="48" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="140.0" y="124.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">systemd  (PID 1)</text>
+<line x1="140" y1="148" x2="140" y2="178" stroke="#5A6B85" stroke-width="2"/>
+<line x1="80" y1="178" x2="300" y2="178" stroke="#5A6B85" stroke-width="2"/>
+<line x1="80" y1="178" x2="80" y2="196" stroke="#5A6B85" stroke-width="2"/>
+<rect x="30" y="196" width="110" height="40" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="85.0" y="216.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">sshd</text>
+<line x1="240" y1="178" x2="240" y2="196" stroke="#5A6B85" stroke-width="2"/>
+<rect x="190" y="196" width="130" height="40" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="255.0" y="216.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">cron / web…</text>
+<line x1="85" y1="236" x2="85" y2="262" stroke="#5A6B85" stroke-width="2"/>
+<rect x="30" y="262" width="110" height="40" rx="10" fill="#2F6FB5" stroke="none" stroke-width="2"/>
+<text x="85.0" y="282.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">bash</text>
+<line x1="85" y1="302" x2="85" y2="322" stroke="#5A6B85" stroke-width="2"/>
+<line x1="40" y1="322" x2="240" y2="322" stroke="#5A6B85" stroke-width="2"/>
+<line x1="40" y1="322" x2="40" y2="340" stroke="#5A6B85" stroke-width="2"/>
+<rect x="10" y="340" width="110" height="40" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="65.0" y="360.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">ps aux</text>
+<line x1="200" y1="322" x2="200" y2="340" stroke="#5A6B85" stroke-width="2"/>
+<rect x="140" y="340" width="150" height="40" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="215.0" y="360.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">sleep 500 &amp;</text>
+<text x="150" y="400.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">pstree -p muestra este árbol</text>
+<text x="600" y="92.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Señales más usadas</text>
+<rect x="390" y="110" width="56" height="44" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
+<text x="418.0" y="132.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">15</text>
+<text x="462" y="122.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#1E8E5A" text-anchor="start" dominant-baseline="middle">SIGTERM</text>
+<text x="462" y="145.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">«termina, por favor»: kill PID</text>
+<rect x="390" y="176" width="56" height="44" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="418.0" y="198.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">9</text>
+<text x="462" y="188.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">SIGKILL</text>
+<text x="462" y="211.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">«termina YA», sin limpiar: kill -9 PID</text>
+<rect x="390" y="242" width="56" height="44" rx="10" fill="#2F6FB5" stroke="none" stroke-width="2"/>
+<text x="418.0" y="264.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="462" y="254.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#2F6FB5" text-anchor="start" dominant-baseline="middle">SIGINT</text>
+<text x="462" y="277.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">lo que envía Ctrl+C</text>
+<rect x="390" y="308" width="56" height="44" rx="10" fill="#5A6B85" stroke="none" stroke-width="2"/>
+<text x="418.0" y="330.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">—</text>
+<text x="462" y="320.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">SIGTSTP</text>
+<text x="462" y="343.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Ctrl+Z: pausa (luego fg o bg)</text>
+<text x="390" y="385.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">Primero 15; solo si no responde, 9.</text>
+<text x="840" y="406.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+</svg>

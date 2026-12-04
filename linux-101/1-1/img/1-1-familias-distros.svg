@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-labelledby="t d">
+<title id="t">Familias de distribuciones Linux</title>
+<desc id="d">Tres familias: Debian, de la que salen Ubuntu y Kali Linux; Red Hat, de la que salen Fedora, RHEL y Rocky Linux; y Arch Linux. En este curso usamos Ubuntu.</desc>
+<rect width="760" height="440" fill="#FFFFFF"/>
+<rect x="0" y="0" width="760" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="760" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Familias de distribuciones</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Mismo kernel, distinto “empaque”. En este curso usamos Ubuntu</text>
+<rect x="40" y="100" width="210" height="56" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="145.0" y="118.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Debian</text>
+<text x="145.0" y="141.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">paquetes: apt</text>
+<line x1="145" y1="156" x2="145" y2="250" stroke="#5A6B85" stroke-width="2"/>
+<rect x="65" y="190" width="160" height="44" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="145.0" y="212.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Ubuntu  ★</text>
+<rect x="65" y="250" width="160" height="44" rx="10" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="145.0" y="272.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Kali Linux</text>
+<rect x="280" y="100" width="210" height="56" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="385.0" y="118.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Red Hat</text>
+<text x="385.0" y="141.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">paquetes: dnf</text>
+<line x1="385" y1="156" x2="385" y2="310" stroke="#5A6B85" stroke-width="2"/>
+<rect x="305" y="190" width="160" height="44" rx="10" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="385.0" y="212.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Fedora</text>
+<rect x="305" y="250" width="160" height="44" rx="10" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="385.0" y="272.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">RHEL</text>
+<rect x="305" y="310" width="160" height="44" rx="10" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="385.0" y="332.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Rocky Linux</text>
+<rect x="520" y="100" width="210" height="56" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="625.0" y="118.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Arch</text>
+<text x="625.0" y="141.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">paquetes: pacman</text>
+<line x1="625" y1="156" x2="625" y2="190" stroke="#5A6B85" stroke-width="2"/>
+<rect x="545" y="190" width="160" height="44" rx="10" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="625.0" y="212.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Arch Linux</text>
+<text x="40" y="395.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">★ Ubuntu: la que verás en Killercoda y en la mayoría de servidores en la nube.</text>
+<text x="740" y="426.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+</svg>
