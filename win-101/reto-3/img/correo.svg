@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 382" width="760" height="382" role="img" aria-labelledby="t d">
+<title id="t">Correo recibido por el contador de la distribuidora</title>
+<desc id="d">Correo del 26 de noviembre de 2026 a las 9:14 a. m. para contabilidad@elcibao.example, de «Ferretería Los Hermanos» &lt;facturas@ferre-lh.example&gt;, con el asunto «Factura 8841 vencida: favor de pagar hoy». Dice que la factura está vencida y que la abran para evitar recargos. Adjunto: Factura_8841.zip, 3 KB.</desc>
+<rect width="760" height="382" fill="#FFFFFF"/>
+<rect x="1" y="1" width="758" height="380" rx="12" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="2"/>
+<rect x="1" y="1" width="758" height="40" rx="12" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<rect x="1" y="30" width="758" height="12" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<circle cx="24" cy="21" r="6" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<circle cx="44" cy="21" r="6" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<circle cx="64" cy="21" r="6" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<text x="380.0" y="21.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Correo · Bandeja de entrada</text>
+<text x="30" y="70.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Factura 8841 vencida: favor de pagar hoy</text>
+<circle cx="48" cy="112" r="18" fill="#E2EBF7" stroke="none" stroke-width="2"/>
+<text x="48" y="113.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">F</text>
+<text x="76" y="104.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Ferretería Los Hermanos</text>
+<text x="281.79999999999995" y="104.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">&lt;facturas@ferre-lh.example&gt;</text>
+<text x="76" y="126.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Para: contabilidad@elcibao.example</text>
+<text x="730" y="104.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">26 nov. 2026, 9:14 a. m.</text>
+<rect x="30" y="138" width="700" height="28" rx="6" fill="#FFF4D6" stroke="#E8C468" stroke-width="1"/>
+<text x="44" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#7A5600" text-anchor="start" dominant-baseline="middle">Este mensaje viene de fuera de tu organización. Ten cuidado con los enlaces y los adjuntos.</text>
+<line x1="30" y1="182" x2="730" y2="182" stroke="#C9D3E3" stroke-width="1"/>
+<text x="40" y="210.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Buenos días: les recordamos que la factura 8841 está vencida desde el lunes. Para</text>
+<text x="40" y="231.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">evitar recargos, revísenla en el archivo adjunto y realicen el pago hoy.</text>
+<rect x="40" y="252" width="300" height="42" rx="8" fill="#EEF2F8" stroke="#C9D3E3" stroke-width="1"/>
+<rect x="50" y="260" width="22" height="26" rx="3" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="84" y="273.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Factura_8841.zip · 3 KB</text>
+<text x="40" y="314.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Departamento de Facturación</text>
+<text x="744" y="370.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>
