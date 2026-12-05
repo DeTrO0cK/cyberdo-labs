@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 759 312" width="759" height="312" role="img" aria-labelledby="t d">
+<title id="t">Inventario de equipos de la Ferretería Los Hermanos</title>
+<desc id="d">Seis equipos, en noviembre de 2026. A, CAJA-01: Windows 11 Pro 25H2. B, CAJA-02: Windows 10 Pro 22H2, sin ESU. C, ALMACEN-01: Windows 7 Professional. D, OFICINA-01: Windows 11 Pro 25H2. E, SERVIDOR-01: Windows Server 2012 R2. F, CONTABILIDAD-01: Windows 8.1 Pro.</desc>
+<rect width="759" height="312" fill="#FFFFFF"/>
+<rect x="0" y="0" width="759" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="759" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Inventario · noviembre de 2026</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Ferretería Los Hermanos (ficticia) · Santiago de los Caballeros</text>
+<rect x="20" y="86" width="719.6" height="34" rx="6" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="32" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Equipo</text>
+<text x="103.6" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Nombre</text>
+<text x="243.6" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Sistema</text>
+<text x="490.0" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Uso</text>
+<rect x="20" y="120" width="719.6" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">A</text>
+<text x="103.6" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">CAJA-01</text>
+<text x="243.6" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Windows 11 Pro 25H2</text>
+<text x="490.0" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Caja registradora y facturación</text>
+<rect x="20" y="147" width="719.6" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="161.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">B</text>
+<text x="103.6" y="161.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">CAJA-02</text>
+<text x="243.6" y="161.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Windows 10 Pro 22H2 (sin ESU)</text>
+<text x="490.0" y="161.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Segunda caja</text>
+<rect x="20" y="174" width="719.6" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">C</text>
+<text x="103.6" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">ALMACEN-01</text>
+<text x="243.6" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Windows 7 Professional</text>
+<text x="490.0" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Control de inventario</text>
+<rect x="20" y="201" width="719.6" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="215.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">D</text>
+<text x="103.6" y="215.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">OFICINA-01</text>
+<text x="243.6" y="215.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Windows 11 Pro 25H2</text>
+<text x="490.0" y="215.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Gerencia y correo</text>
+<rect x="20" y="228" width="719.6" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="242.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">E</text>
+<text x="103.6" y="242.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">SERVIDOR-01</text>
+<text x="243.6" y="242.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Windows Server 2012 R2</text>
+<text x="490.0" y="242.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Carpetas compartidas</text>
+<rect x="20" y="255" width="719.6" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="269.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">F</text>
+<text x="103.6" y="269.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">CONTABILIDAD-01</text>
+<text x="243.6" y="269.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Windows 8.1 Pro</text>
+<text x="490.0" y="269.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Programa de contabilidad</text>
+<rect x="20" y="86" width="719.6" height="196" rx="6" fill="none" stroke="#C9D3E3" stroke-width="1"/>
+<text x="743" y="300.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 410" width="830" height="410" role="img" aria-labelledby="t d">
+<title id="t">Editor del Registro en la clave Run del usuario cajero</title>
+<desc id="d">Editor del Registro en Equipo\HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run. Valores: (predeterminado), REG_SZ, sin valor; AudioPanel, REG_SZ, "C:\Program Files\AudioPanel\panel.exe" /min; ImpresoraEtiquetas, REG_SZ, "C:\Program Files (x86)\EtiquetaPro\monitor.exe"; ActualizadorSeguro, REG_SZ, C:\Users\cajero\AppData\Roaming\actsec\actsec.exe; Sincronizar, REG_SZ, powershell.exe -WindowStyle Hidden -EncodedCommand SQBFAFgA...; Teclado, REG_SZ, "C:\Program Files\TecladoRD\tecla.exe".</desc>
+<rect width="830" height="410" fill="#FFFFFF"/>
+<rect x="0" y="0" width="830" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="830" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">La clave Run de CAJA-02</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Caso ficticio · programas que se inician solos al entrar el usuario cajero</text>
+<rect x="20" y="86" width="790" height="290" rx="8" fill="#FFFFFF" stroke="#9AA7BB" stroke-width="1.2"/>
+<rect x="21" y="87" width="788" height="38" rx="7" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<rect x="34" y="99" width="13" height="13" rx="2" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="58" y="106.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Editor del Registro</text>
+<line x1="718" y1="106" x2="728" y2="106" stroke="#0F1B2D" stroke-width="1.4"/>
+<rect x="746" y="100" width="11" height="11" rx="1" fill="none" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="776" y1="100" x2="787" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="787" y1="100" x2="776" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<rect x="34" y="132" width="762" height="28" rx="4" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1"/>
+<text x="44" y="146.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Equipo\HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run</text>
+<line x1="42" y1="198" x2="808.0" y2="198" stroke="#C9D3E3" stroke-width="1.2"/>
+<text x="52" y="182.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Nombre</text>
+<text x="222.0" y="182.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Tipo</text>
+<text x="296.0" y="182.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Datos</text>
+<text x="52" y="212.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">(Predeterminado)</text>
+<text x="222.0" y="212.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">REG_SZ</text>
+<text x="296.0" y="212.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">(valor no establecido)</text>
+<text x="52" y="239.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">AudioPanel</text>
+<text x="222.0" y="239.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">REG_SZ</text>
+<text x="296.0" y="239.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">"C:\Program Files\AudioPanel\panel.exe" /min</text>
+<text x="52" y="266.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">ImpresoraEtiquetas</text>
+<text x="222.0" y="266.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">REG_SZ</text>
+<text x="296.0" y="266.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">"C:\Program Files (x86)\EtiquetaPro\monitor.exe"</text>
+<text x="52" y="293.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">ActualizadorSeguro</text>
+<text x="222.0" y="293.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">REG_SZ</text>
+<text x="296.0" y="293.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">C:\Users\cajero\AppData\Roaming\actsec\actsec.exe</text>
+<text x="52" y="320.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Sincronizar</text>
+<text x="222.0" y="320.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">REG_SZ</text>
+<text x="296.0" y="320.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">powershell.exe -WindowStyle Hidden -EncodedCommand SQBFAFgA...</text>
+<text x="52" y="347.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Teclado</text>
+<text x="222.0" y="347.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">REG_SZ</text>
+<text x="296.0" y="347.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">"C:\Program Files\TecladoRD\tecla.exe"</text>
+<text x="814" y="398.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

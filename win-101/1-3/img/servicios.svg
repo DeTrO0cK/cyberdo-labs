@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 782 316" width="782" height="316" role="img" aria-labelledby="t d">
+<title id="t">Consola de Servicios</title>
+<desc id="d">Ventana Servicios con cuatro filas: Cola de impresión, en ejecución, automático, Sistema local; Windows Update, en ejecución, manual (desencadenado), Sistema local; Registro remoto, detenido, deshabilitado, Servicio local; Escritorio remoto, en ejecución, manual, Servicio de red.</desc>
+<rect width="782" height="316" fill="#FFFFFF"/>
+<rect x="0" y="0" width="782" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="782" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Servicios</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Programas que funcionan en segundo plano, sin ventana, a menudo desde que arranca el equipo</text>
+<rect x="20" y="86" width="742" height="196" rx="8" fill="#FFFFFF" stroke="#9AA7BB" stroke-width="1.2"/>
+<rect x="21" y="87" width="740" height="38" rx="7" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<rect x="34" y="99" width="13" height="13" rx="2" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="58" y="106.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Servicios (locales)</text>
+<line x1="670" y1="106" x2="680" y2="106" stroke="#0F1B2D" stroke-width="1.4"/>
+<rect x="698" y="100" width="11" height="11" rx="1" fill="none" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="728" y1="100" x2="739" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="739" y1="100" x2="728" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="42" y1="158" x2="760.2" y2="158" stroke="#C9D3E3" stroke-width="1.2"/>
+<text x="52" y="142.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Nombre</text>
+<text x="300.0" y="142.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Estado</text>
+<text x="414.8" y="142.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Tipo de inicio</text>
+<text x="603.6" y="142.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Iniciar sesión como</text>
+<text x="52" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Cola de impresión</text>
+<text x="300.0" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">En ejecución</text>
+<text x="414.8" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Automático</text>
+<text x="603.6" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Sistema local</text>
+<text x="52" y="199.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Windows Update</text>
+<text x="300.0" y="199.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">En ejecución</text>
+<text x="414.8" y="199.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Manual (desencadenado)</text>
+<text x="603.6" y="199.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Sistema local</text>
+<text x="52" y="226.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Registro remoto</text>
+<text x="300.0" y="226.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle"></text>
+<text x="414.8" y="226.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Deshabilitado</text>
+<text x="603.6" y="226.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Servicio local</text>
+<text x="52" y="253.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Servicios de Escritorio remoto</text>
+<text x="300.0" y="253.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">En ejecución</text>
+<text x="414.8" y="253.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Manual</text>
+<text x="603.6" y="253.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Servicio de red</text>
+<text x="766" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

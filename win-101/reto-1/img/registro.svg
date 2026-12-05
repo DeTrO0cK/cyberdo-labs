@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 934 356" width="934" height="356" role="img" aria-labelledby="t d">
+<title id="t">Editor del Registro en la clave Run de jvasquez</title>
+<desc id="d">Clave Equipo\HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run de jvasquez. Valores: ContaFacil, "C:\Program Files\ContaFacil\contab.exe" /tray; HostSvc, C:\Users\jvasquez\AppData\Local\Temp\svhost.exe --pool minar.example:4444 --user rdx91 --threads 6 --background; AudioPanel, "C:\Program Files\AudioPanel\panel.exe" /min.</desc>
+<rect width="934" height="356" fill="#FFFFFF"/>
+<rect x="0" y="0" width="934" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="934" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Evidencia 4 · Registro</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">CONTABILIDAD-01 · usuario jvasquez</text>
+<rect x="20" y="86" width="894" height="236" rx="8" fill="#FFFFFF" stroke="#9AA7BB" stroke-width="1.2"/>
+<rect x="21" y="87" width="892" height="38" rx="7" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<rect x="34" y="99" width="13" height="13" rx="2" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="58" y="106.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Editor del Registro</text>
+<line x1="822" y1="106" x2="832" y2="106" stroke="#0F1B2D" stroke-width="1.4"/>
+<rect x="850" y="100" width="11" height="11" rx="1" fill="none" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="880" y1="100" x2="891" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="891" y1="100" x2="880" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<rect x="34" y="132" width="866" height="28" rx="4" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1"/>
+<text x="44" y="146.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Equipo\HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run</text>
+<line x1="42" y1="198" x2="912.0" y2="198" stroke="#C9D3E3" stroke-width="1.2"/>
+<text x="52" y="182.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Nombre</text>
+<text x="206.0" y="182.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Tipo</text>
+<text x="280.0" y="182.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Datos</text>
+<text x="52" y="212.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">(Predeterminado)</text>
+<text x="206.0" y="212.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">REG_SZ</text>
+<text x="280.0" y="212.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">(valor no establecido)</text>
+<text x="52" y="239.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">ContaFacil</text>
+<text x="206.0" y="239.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">REG_SZ</text>
+<text x="280.0" y="239.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">"C:\Program Files\ContaFacil\contab.exe" /tray</text>
+<rect x="42" y="253" width="870.0" height="25" rx="3" fill="#E2EBF7" stroke="none" stroke-width="2"/>
+<text x="52" y="266.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">HostSvc</text>
+<text x="206.0" y="266.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">REG_SZ</text>
+<text x="280.0" y="266.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">C:\Users\jvasquez\AppData\Local\Temp\svhost.exe --pool minar.example:4444 ...</text>
+<text x="52" y="293.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">AudioPanel</text>
+<text x="206.0" y="293.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">REG_SZ</text>
+<text x="280.0" y="293.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">"C:\Program Files\AudioPanel\panel.exe" /min</text>
+<text x="918" y="344.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>
