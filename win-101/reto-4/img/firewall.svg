@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 738" width="900" height="738" role="img" aria-labelledby="t d">
+<title id="t">Perfiles y reglas del firewall de RECEPCION-02</title>
+<desc id="d">Get-NetFirewallProfile: Domain habilitado, Private habilitado, Public deshabilitado. Regla de entrada habilitada «Escritorio remoto - Proveedor de citas»: permitir, TCP 3389, dirección remota Any (cualquiera).</desc>
+<rect width="900" height="738" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Evidencia 3 · Firewall</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">RECEPCION-02 · el proveedor del programa de citas pidió «abrir el escritorio remoto»</text>
+<rect x="20" y="86" width="860" height="618" rx="8" fill="#101826" stroke="#9AA7BB" stroke-width="1.2"/>
+<rect x="21" y="87" width="858" height="38" rx="7" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="36" y="106.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Windows PowerShell</text>
+<line x1="788" y1="106" x2="798" y2="106" stroke="#0F1B2D" stroke-width="1.4"/>
+<rect x="816" y="100" width="11" height="11" rx="1" fill="none" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="846" y1="100" x2="857" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="857" y1="100" x2="846" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<text x="36.0" y="148.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\&gt; Get-NetFirewallProfile | Select-Object Name, Enabled</text>
+<text x="36.0" y="169.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="190.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Name    Enabled</text>
+<text x="36.0" y="211.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">----    -------</text>
+<text x="36.0" y="232.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Domain     True</text>
+<text x="36.0" y="253.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Private    True</text>
+<text x="36.0" y="274.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Public    False</text>
+<text x="36.0" y="295.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="316.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\&gt; $r = Get-NetFirewallRule -DisplayName 'Escritorio remoto - Proveedor de citas'</text>
+<text x="36.0" y="337.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\&gt; $r | Select-Object Enabled, Direction, Action</text>
+<text x="36.0" y="358.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="379.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Enabled Direction Action</text>
+<text x="36.0" y="400.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">------- --------- ------</text>
+<text x="60.39" y="421.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">True   Inbound  Allow</text>
+<text x="36.0" y="442.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="463.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\&gt; $r | Get-NetFirewallPortFilter | Select-Object Protocol, LocalPort</text>
+<text x="36.0" y="484.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="505.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Protocol LocalPort</text>
+<text x="36.0" y="526.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">-------- ---------</text>
+<text x="36.0" y="547.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">TCP      3389</text>
+<text x="36.0" y="568.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="589.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\&gt; $r | Get-NetFirewallAddressFilter | Select-Object RemoteAddress</text>
+<text x="36.0" y="610.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="631.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">RemoteAddress</text>
+<text x="36.0" y="652.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">-------------</text>
+<text x="36.0" y="673.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Any</text>
+<text x="884" y="726.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>
