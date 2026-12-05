@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-labelledby="t d">
+<title id="t">Zonas y cortafuegos</title>
+<desc id="d">El router con tres zonas, lan (cajas), inv (invitados) y wan (Internet). Flechas verdes: de lan a wan, todo; de inv a wan, solo 80 y 443. Flechas rojas tachadas: de inv a lan y de wan a lan.</desc>
+<rect width="900" height="380" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Qué puede atravesar el router</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Todo bloqueado por defecto; solo lo verde está permitido</text>
+<rect x="40" y="100" width="190" height="56" rx="10" fill="#2F6FB5" stroke="none" stroke-width="2"/>
+<text x="135.0" y="128.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">lan · cajas</text>
+<rect x="40" y="290" width="190" height="56" rx="10" fill="#F2B134" stroke="none" stroke-width="2"/>
+<text x="135.0" y="318.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">inv · invitados</text>
+<rect x="360" y="190" width="180" height="70" rx="20" fill="#0B4F8A" stroke="none" stroke-width="2"/>
+<text x="450.0" y="215.7" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">router</text>
+<text x="450.0" y="237.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">policy drop</text>
+<rect x="680" y="196" width="190" height="56" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
+<text x="775.0" y="224.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">wan · Internet</text>
+<defs><marker id="m68685256" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="234" y1="136" x2="356" y2="206" stroke="#1E8E5A" stroke-width="3" marker-end="url(#m68685256)"/>
+<text x="300" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">todo</text>
+<defs><marker id="m38172408" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="234" y1="312" x2="356" y2="248" stroke="#1E8E5A" stroke-width="3" marker-end="url(#m38172408)"/>
+<text x="296" y="302.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">80 y 443</text>
+<defs><marker id="m69638671" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="544" y1="224" x2="676" y2="224" stroke="#1E8E5A" stroke-width="3" marker-end="url(#m69638671)"/>
+<defs><marker id="m58940002" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="135" y1="286" x2="135" y2="160" stroke="#CE1126" stroke-width="3" marker-end="url(#m58940002)"/>
+<line x1="123" y1="211" x2="147" y2="235" stroke="#CE1126" stroke-width="4"/>
+<line x1="123" y1="235" x2="147" y2="211" stroke="#CE1126" stroke-width="4"/>
+<text x="155" y="223.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">inv → lan</text>
+<defs><marker id="m68519122" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="775" y1="192" x2="775" y2="130" stroke="#CE1126" stroke-width="2" marker-end="url(#m68519122)" stroke-dasharray="6 4"/>
+<text x="775" y="116.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#CE1126" text-anchor="middle" dominant-baseline="middle">wan → dentro: solo respuestas</text>
+<text x="880" y="366.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Redes para Ciberseguridad</text>
+</svg>

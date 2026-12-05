@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 428" width="780" height="428" role="img" aria-labelledby="t d">
+<title id="t">Laboratorio 2.3 · Subneteo</title>
+<desc id="d">Un router con tres interfaces (caja, ofi y wifi), cada una en su switch y su subred /26 de 192.168.50.0/24. Cada switch tiene un equipo sin dirección.</desc>
+<rect width="780" height="428" fill="#FFFFFF"/>
+<rect x="0" y="0" width="780" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="780" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Laboratorio 2.3 · Subneteo</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Diagrama de la red del laboratorio</text>
+<line x1="390.0" y1="140" x2="150.0" y2="230" stroke="#002D62" stroke-width="3"/>
+<line x1="150.0" y1="274" x2="150.0" y2="308" stroke="#5A6B85" stroke-width="2"/>
+<line x1="390.0" y1="140" x2="390.0" y2="230" stroke="#002D62" stroke-width="3"/>
+<line x1="390.0" y1="274" x2="390.0" y2="308" stroke="#5A6B85" stroke-width="2"/>
+<line x1="390.0" y1="140" x2="630.0" y2="230" stroke="#002D62" stroke-width="3"/>
+<line x1="630.0" y1="274" x2="630.0" y2="308" stroke="#5A6B85" stroke-width="2"/>
+<rect x="300.0" y="88" width="180" height="52" rx="24" fill="#0B4F8A" stroke="none" stroke-width="2"/>
+<text x="390.0" y="114.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">router</text>
+<rect x="196.4" y="182.8" width="41.6" height="20" rx="5" fill="#FFFFFF" stroke="#2F6FB5" stroke-width="1.2"/>
+<text x="217.20000000000002" y="192.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#2F6FB5" text-anchor="middle" dominant-baseline="middle">caja</text>
+<rect x="159.4" y="204.8" width="115.60000000000001" height="20" rx="5" fill="#FFFFFF" stroke="#2F6FB5" stroke-width="1.2"/>
+<text x="217.20000000000002" y="214.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#2F6FB5" text-anchor="middle" dominant-baseline="middle">1.ª utilizable</text>
+<rect x="45.0" y="230" width="210" height="44" rx="6" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="150.0" y="244.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">sw-caja</text>
+<text x="150.0" y="261.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#002D62" text-anchor="middle" dominant-baseline="middle">subred /26</text>
+<rect x="86.0" y="308" width="128" height="52" rx="8" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="150.0" y="326.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">caja</text>
+<text x="150.0" y="344.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">¿?</text>
+<rect x="372.9" y="182.8" width="34.2" height="20" rx="5" fill="#FFFFFF" stroke="#2F6FB5" stroke-width="1.2"/>
+<text x="390.0" y="192.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#2F6FB5" text-anchor="middle" dominant-baseline="middle">ofi</text>
+<rect x="332.2" y="204.8" width="115.60000000000001" height="20" rx="5" fill="#FFFFFF" stroke="#2F6FB5" stroke-width="1.2"/>
+<text x="390.0" y="214.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#2F6FB5" text-anchor="middle" dominant-baseline="middle">1.ª utilizable</text>
+<rect x="285.0" y="230" width="210" height="44" rx="6" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="390.0" y="244.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">sw-oficina</text>
+<text x="390.0" y="261.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#002D62" text-anchor="middle" dominant-baseline="middle">subred /26</text>
+<rect x="326.0" y="308" width="128" height="52" rx="8" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="390.0" y="326.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">oficina</text>
+<text x="390.0" y="344.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">¿?</text>
+<rect x="542.0" y="182.8" width="41.6" height="20" rx="5" fill="#FFFFFF" stroke="#2F6FB5" stroke-width="1.2"/>
+<text x="562.8" y="192.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#2F6FB5" text-anchor="middle" dominant-baseline="middle">wifi</text>
+<rect x="504.99999999999994" y="204.8" width="115.60000000000001" height="20" rx="5" fill="#FFFFFF" stroke="#2F6FB5" stroke-width="1.2"/>
+<text x="562.8" y="214.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#2F6FB5" text-anchor="middle" dominant-baseline="middle">1.ª utilizable</text>
+<rect x="525.0" y="230" width="210" height="44" rx="6" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="630.0" y="244.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">sw-wifi</text>
+<text x="630.0" y="261.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#002D62" text-anchor="middle" dominant-baseline="middle">subred /26</text>
+<rect x="566.0" y="308" width="128" height="52" rx="8" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="630.0" y="326.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">wifi</text>
+<text x="630.0" y="344.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">¿?</text>
+<text x="760" y="414.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Redes para Ciberseguridad</text>
+</svg>

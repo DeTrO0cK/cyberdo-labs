@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-labelledby="t d">
+<title id="t">Dos redes Wi-Fi</title>
+<desc id="d">Un punto de acceso emite dos redes. «Ferreteria-Oficina» con WPA3/WPA2-AES va al puente de la oficina, que llega a la caja y al servidor. «Ferreteria-Clientes», con aislamiento de clientes, va al puente de invitados, que solo sale a Internet.</desc>
+<rect width="900" height="380" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Un punto de acceso, dos redes separadas</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">La red de clientes no toca la red de la oficina</text>
+<rect x="360" y="96" width="180" height="56" rx="20" fill="#0B4F8A" stroke="none" stroke-width="2"/>
+<text x="450.0" y="115.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">punto de acceso</text>
+<text x="450.0" y="135.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">hostapd</text>
+<rect x="60" y="200" width="300" height="60" rx="10" fill="#2F6FB5" stroke="none" stroke-width="2"/>
+<text x="210.0" y="221.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Ferreteria-Oficina</text>
+<text x="210.0" y="241.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">WPA3 / WPA2-AES · WPS apagado</text>
+<rect x="540" y="200" width="300" height="60" rx="10" fill="#F2B134" stroke="none" stroke-width="2"/>
+<text x="690.0" y="221.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Ferreteria-Clientes</text>
+<text x="690.0" y="241.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">otra clave · ap_isolate=1</text>
+<defs><marker id="m33809942" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6FB5"/></marker></defs>
+<line x1="400" y1="152" x2="230" y2="196" stroke="#2F6FB5" stroke-width="3" marker-end="url(#m33809942)"/>
+<defs><marker id="m35612054" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2B134"/></marker></defs>
+<line x1="500" y1="152" x2="670" y2="196" stroke="#F2B134" stroke-width="3" marker-end="url(#m35612054)"/>
+<rect x="60" y="300" width="300" height="50" rx="10" fill="#EEF2F8" stroke="#2F6FB5" stroke-width="2"/>
+<text x="210.0" y="325.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">br-oficina → caja, servidor</text>
+<rect x="540" y="300" width="300" height="50" rx="10" fill="#EEF2F8" stroke="#F2B134" stroke-width="2"/>
+<text x="690.0" y="325.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">br-invitados → solo Internet</text>
+<line x1="210" y1="260" x2="210" y2="300" stroke="#2F6FB5" stroke-width="3"/>
+<line x1="690" y1="260" x2="690" y2="300" stroke="#F2B134" stroke-width="3"/>
+<text x="880" y="366.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Redes para Ciberseguridad</text>
+</svg>

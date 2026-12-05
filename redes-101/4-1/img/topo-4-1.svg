@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 308" width="760" height="308" role="img" aria-labelledby="t d">
+<title id="t">Laboratorio 4.1 · Capturar tráfico</title>
+<desc id="d">Recepción (10.20.1.100), el DNS (10.20.1.53) y la web (10.20.1.40) en el switch sw-clinica.</desc>
+<rect width="760" height="308" fill="#FFFFFF"/>
+<rect x="0" y="0" width="760" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="760" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Laboratorio 4.1 · Capturar tráfico</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Diagrama de la red del laboratorio</text>
+<line x1="246.66666666666669" y1="154" x2="246.66666666666669" y2="188" stroke="#5A6B85" stroke-width="2"/>
+<line x1="380.00000000000006" y1="154" x2="380.00000000000006" y2="188" stroke="#5A6B85" stroke-width="2"/>
+<line x1="513.3333333333334" y1="154" x2="513.3333333333334" y2="188" stroke="#5A6B85" stroke-width="2"/>
+<rect x="175.0" y="110" width="410" height="44" rx="6" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="380.0" y="124.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">sw-clinica</text>
+<text x="380.0" y="141.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#002D62" text-anchor="middle" dominant-baseline="middle">10.20.1.0/24</text>
+<rect x="186.0" y="188" width="121.33333333333334" height="52" rx="8" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="246.66666666666669" y="206.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">recepcion</text>
+<text x="246.66666666666669" y="224.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">.100</text>
+<rect x="319.33333333333337" y="188" width="121.33333333333334" height="52" rx="8" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="380.00000000000006" y="206.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">dns</text>
+<text x="380.00000000000006" y="224.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">.53</text>
+<rect x="452.6666666666667" y="188" width="121.33333333333334" height="52" rx="8" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="513.3333333333334" y="206.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">web</text>
+<text x="513.3333333333334" y="224.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">.40</text>
+<text x="740" y="294.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Redes para Ciberseguridad</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-labelledby="t d">
+<title id="t">VLAN</title>
+<desc id="d">Un switch con cuatro puertos; caja1 y caja2 en la VLAN 10 (en azul); invitado1 e invitado2 en la VLAN 20 (en verde). Las cajas se comunican entre sí y los invitados también, pero una flecha tachada muestra que un invitado no puede llegar a una caja.</desc>
+<rect width="900" height="380" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Un switch, dos redes lógicas</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">VLAN 10 para las cajas y VLAN 20 para los invitados</text>
+<rect x="40" y="120" width="835" height="50" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="457.5" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">sw-coop</text>
+<line x1="135" y1="170" x2="135" y2="250" stroke="#2F6FB5" stroke-width="4"/>
+<rect x="40" y="250" width="190" height="56" rx="10" fill="#2F6FB5" stroke="none" stroke-width="2"/>
+<text x="135.0" y="269.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">caja1</text>
+<text x="135.0" y="289.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">VLAN 10</text>
+<line x1="350" y1="170" x2="350" y2="250" stroke="#2F6FB5" stroke-width="4"/>
+<rect x="255" y="250" width="190" height="56" rx="10" fill="#2F6FB5" stroke="none" stroke-width="2"/>
+<text x="350.0" y="269.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">caja2</text>
+<text x="350.0" y="289.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">VLAN 10</text>
+<line x1="565" y1="170" x2="565" y2="250" stroke="#1E8E5A" stroke-width="4"/>
+<rect x="470" y="250" width="190" height="56" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
+<text x="565.0" y="269.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">invitado1</text>
+<text x="565.0" y="289.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">VLAN 20</text>
+<line x1="780" y1="170" x2="780" y2="250" stroke="#1E8E5A" stroke-width="4"/>
+<rect x="685" y="250" width="190" height="56" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
+<text x="780.0" y="269.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">invitado2</text>
+<text x="780.0" y="289.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">VLAN 20</text>
+<defs><marker id="m92332197" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="320" y1="340" x2="500" y2="340" stroke="#CE1126" stroke-width="3" marker-end="url(#m92332197)"/>
+<text x="410" y="322.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#CE1126" text-anchor="middle" dominant-baseline="middle">invitado → caja</text>
+<line x1="398" y1="328" x2="422" y2="352" stroke="#CE1126" stroke-width="4"/>
+<line x1="398" y1="352" x2="422" y2="328" stroke="#CE1126" stroke-width="4"/>
+<text x="880" y="366.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Redes para Ciberseguridad</text>
+</svg>

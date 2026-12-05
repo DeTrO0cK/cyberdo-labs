@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-labelledby="t d">
+<title id="t">Bloques de una /27</title>
+<desc id="d">La recta de 0 a 255 del último octeto dividida en bloques de 32; el bloque de 64 a 95 resaltado, con 64 como dirección de red, 95 como broadcast y 65 a 94 como equipos.</desc>
+<rect width="900" height="320" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">172.16.5.77/27: ¿en qué bloque cae?</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Bloques de 32 direcciones (256 − 224)</text>
+<rect x="40" y="120" width="98" height="50" rx="4" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="89.0" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">0–31</text>
+<rect x="142" y="120" width="98" height="50" rx="4" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="191.0" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">32–63</text>
+<rect x="244" y="120" width="98" height="50" rx="4" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="293.0" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">64–95</text>
+<rect x="346" y="120" width="98" height="50" rx="4" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="395.0" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">96–127</text>
+<rect x="448" y="120" width="98" height="50" rx="4" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="497.0" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">128–159</text>
+<rect x="550" y="120" width="98" height="50" rx="4" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="599.0" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">160–191</text>
+<rect x="652" y="120" width="98" height="50" rx="4" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="701.0" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">192–223</text>
+<rect x="754" y="120" width="98" height="50" rx="4" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="803.0" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">224–255</text>
+<defs><marker id="m38214390" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="330" y1="250" x2="270" y2="176" stroke="#CE1126" stroke-width="2.5" marker-end="url(#m38214390)"/>
+<text x="338" y="258.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">77 cae aquí</text>
+<text x="450" y="214.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">red .64  ·  equipos .65 a .94 (30)  ·  broadcast .95</text>
+<text x="880" y="306.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Redes para Ciberseguridad</text>
+</svg>

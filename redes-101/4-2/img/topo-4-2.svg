@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 308" width="760" height="308" role="img" aria-labelledby="t d">
+<title id="t">Laboratorio 4.2 · TCP por dentro</title>
+<desc id="d">El cliente (10.40.0.10) y el servidor (10.40.0.20) en el switch sw-lab.</desc>
+<rect width="760" height="308" fill="#FFFFFF"/>
+<rect x="0" y="0" width="760" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="760" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Laboratorio 4.2 · TCP por dentro</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Diagrama de la red del laboratorio</text>
+<line x1="315.0" y1="154" x2="315.0" y2="188" stroke="#5A6B85" stroke-width="2"/>
+<line x1="445.0" y1="154" x2="445.0" y2="188" stroke="#5A6B85" stroke-width="2"/>
+<rect x="245.0" y="110" width="270" height="44" rx="6" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="380.0" y="124.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">sw-lab</text>
+<text x="380.0" y="141.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#002D62" text-anchor="middle" dominant-baseline="middle">10.40.0.0/24</text>
+<rect x="256.0" y="188" width="118.0" height="52" rx="8" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="315.0" y="206.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">cliente</text>
+<text x="315.0" y="224.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">10.40.0.10</text>
+<rect x="386.0" y="188" width="118.0" height="52" rx="8" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="445.0" y="206.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">servidor</text>
+<text x="445.0" y="224.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">10.40.0.20</text>
+<text x="740" y="294.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Redes para Ciberseguridad</text>
+</svg>

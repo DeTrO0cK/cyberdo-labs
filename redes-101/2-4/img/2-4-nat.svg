@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-labelledby="t d">
+<title id="t">NAT</title>
+<desc id="d">Tres equipos privados (192.168.10.x) salen por el router, que cambia el origen por su IP pública; en Internet todas las conexiones parecen venir de la misma IP, con distintos puertos.</desc>
+<rect width="900" height="360" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">NAT con sobrecarga (PAT)</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Muchos equipos privados, una sola IP pública</text>
+<rect x="30" y="100" width="200" height="54" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="130.0" y="119.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">caja</text>
+<text x="130.0" y="137.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">192.168.10.21:51544</text>
+<defs><marker id="m47192207" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
+<line x1="234" y1="127" x2="356" y2="190" stroke="#5A6B85" stroke-width="2" marker-end="url(#m47192207)"/>
+<defs><marker id="m80619878" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="544" y1="190" x2="666" y2="127" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m80619878)"/>
+<rect x="670" y="100" width="200" height="54" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
+<text x="770.0" y="119.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">200.88.14.5</text>
+<text x="770.0" y="137.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">puerto 40001</text>
+<rect x="30" y="180" width="200" height="54" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="130.0" y="199.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">oficina</text>
+<text x="130.0" y="217.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">192.168.10.40:49822</text>
+<defs><marker id="m94447926" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
+<line x1="234" y1="207" x2="356" y2="190" stroke="#5A6B85" stroke-width="2" marker-end="url(#m94447926)"/>
+<defs><marker id="m63950274" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="544" y1="190" x2="666" y2="207" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m63950274)"/>
+<rect x="670" y="180" width="200" height="54" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
+<text x="770.0" y="199.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">200.88.14.5</text>
+<text x="770.0" y="217.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">puerto 40002</text>
+<rect x="30" y="260" width="200" height="54" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="130.0" y="279.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">laptop</text>
+<text x="130.0" y="297.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">192.168.10.77:55010</text>
+<defs><marker id="m77983422" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
+<line x1="234" y1="287" x2="356" y2="190" stroke="#5A6B85" stroke-width="2" marker-end="url(#m77983422)"/>
+<defs><marker id="m60142964" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="544" y1="190" x2="666" y2="287" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m60142964)"/>
+<rect x="670" y="260" width="200" height="54" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
+<text x="770.0" y="279.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">200.88.14.5</text>
+<text x="770.0" y="297.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">puerto 40003</text>
+<rect x="360" y="150" width="180" height="80" rx="20" fill="#0B4F8A" stroke="none" stroke-width="2"/>
+<text x="450.0" y="180.7" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">router</text>
+<text x="450.0" y="202.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">tabla NAT</text>
+<text x="450" y="330.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Internet solo ve la IP pública del router</text>
+<text x="880" y="346.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Redes para Ciberseguridad</text>
+</svg>

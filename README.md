@@ -17,6 +17,19 @@ Laboratorios prácticos de los cursos de **CYBERDO RD**. Cada laboratorio prepar
 
 ¹ Necesitan **systemd** (y `ufw` en el Módulo 5): funcionan en Killercoda y en una VM, **no** en un contenedor Docker normal.
 
+## Curso: Fundamentos de Redes para Ciberseguridad (`redes-101/`)
+
+| Módulo | Laboratorios |
+|---|---|
+| 1 · Cómo viaja la información | `1-1` `1-2` `1-3` `1-4` · reto `reto-1` |
+| 2 · Direccionamiento IP y subredes | `2-1` `2-2` `2-3` `2-4` · reto `reto-2` |
+| 3 · Enrutamiento y servicios de red | `3-1` `3-2` `3-3` `3-4` · reto `reto-3` |
+| 4 · Análisis de tráfico | `4-1` `4-2` `4-3` `4-4` · reto `reto-4` |
+| 5 · Segmentación y defensa | `5-1` `5-2` `5-3` `5-4` · reto `reto-5` |
+| Cierre | `proyecto-final` |
+
+Cada laboratorio arma una **red virtual dentro de tu máquina de práctica**: los equipos son *network namespaces* de Linux, unidos por cables virtuales (`veth`) y switches virtuales (puentes). Casi todos terminan en `| sudo bash`, porque crear interfaces de red exige permisos de administrador. Instalan lo que falte (`tcpdump`, `nmap`, `dnsmasq`, `nftables`…) y añaden los comandos de ayuda `equipos` y `en EQUIPO comando`. Todo desaparece al reiniciar la máquina, y **nunca** tocan otra red que no sea la del laboratorio.
+
 ## Cómo se usa
 
 En la lección de la plataforma tienes el comando exacto. Tiene esta forma:
@@ -45,13 +58,19 @@ linux-101/<laboratorio>/
 ├── demos/*.cast  grabaciones de terminal (asciinema)
 └── img/          diagramas (.svg) y capturas de terminal (.png)
 linux-101/insignias/   insignias del curso (.svg)
+
+redes-101/<laboratorio>/
+├── setup.sh      arma la red del laboratorio
+├── check.sh      verifica y entrega la flag
+└── img/          diagramas de la red y de los conceptos (.svg)
+redes-101/insignias/   insignias del curso (.svg)
 ```
 
 Las demos se reproducen con [asciinema](https://asciinema.org/): `asciinema play linux-101/1-2/demos/1-2-anatomia-comando.cast`.
 
 ## Probado en
 
-Ubuntu 24.04 LTS limpio, como usuario normal con `sudo` y como `root`, con la semilla por defecto y con otra distinta.
+Ubuntu 24.04 LTS limpio, como usuario normal con `sudo` y como `root`, con la semilla por defecto y con otra distinta. Los de `redes-101`, además, en un contenedor Ubuntu 24.04 con privilegios de red.
 
 ---
 
