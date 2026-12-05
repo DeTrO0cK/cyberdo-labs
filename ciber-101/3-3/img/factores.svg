@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 251" width="900" height="251" role="img" aria-labelledby="t d">
+<title id="t">Los tres tipos de factores</title>
+<desc id="d">Tres tarjetas: algo que sabes (contraseña, PIN), algo que tienes (teléfono con una app, llave de seguridad) y algo que eres (huella, rostro).</desc>
+<rect width="900" height="251" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Verificación en dos pasos (MFA)</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Combinar factores de tipos distintos</text>
+<rect x="20.0" y="90" width="274.6666666666667" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="20.0" y="90" width="8" height="119" rx="4" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="42.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Algo que sabes</text>
+<text x="42.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Contraseña, PIN, respuesta</text>
+<text x="42.0" y="158.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">secreta. Se puede adivinar,</text>
+<text x="42.0" y="177.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">robar o filtrar.</text>
+<rect x="312.6666666666667" y="90" width="274.6666666666667" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="312.6666666666667" y="90" width="8" height="119" rx="4" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="334.6666666666667" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">Algo que tienes</text>
+<text x="334.6666666666667" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Tu teléfono con una app de</text>
+<text x="334.6666666666667" y="158.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">códigos, una llave de seguridad,</text>
+<text x="334.6666666666667" y="177.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">la tarjeta de coordenadas.</text>
+<rect x="605.3333333333334" y="90" width="274.6666666666667" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="605.3333333333334" y="90" width="8" height="119" rx="4" fill="#1E8E5A" stroke="none" stroke-width="2"/>
+<text x="627.3333333333334" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E8E5A" text-anchor="start" dominant-baseline="middle">Algo que eres</text>
+<text x="627.3333333333334" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Tu huella o tu rostro.</text>
+<text x="627.3333333333334" y="158.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Normalmente desbloquea algo que</text>
+<text x="627.3333333333334" y="177.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">tienes (el teléfono o la llave).</text>
+<text x="880" y="237.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Ciberseguridad</text>
+</svg>

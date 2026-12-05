@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 426" width="900" height="426" role="img" aria-labelledby="t d">
+<title id="t">Quién ataca y por qué</title>
+<desc id="d">Seis tarjetas: ciberdelincuentes (dinero), hacktivistas (una causa), internos (venganza, dinero o error), grupos patrocinados por Estados (espionaje), curiosos o principiantes (retos y fama) y competidores (ventaja).</desc>
+<rect width="900" height="426" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Quién ataca y por qué</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Conocer la motivación ayuda a prever el ataque</text>
+<rect x="20.0" y="90" width="274.6666666666667" height="138" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="20.0" y="90" width="8" height="138" rx="4" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="42.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">Ciberdelincuentes</text>
+<text x="42.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Buscan dinero: fraudes, robo de</text>
+<text x="42.0" y="158.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">cuentas, ransomware. Son los más</text>
+<text x="42.0" y="177.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">comunes, también en RD.</text>
+<rect x="312.6666666666667" y="90" width="274.6666666666667" height="138" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="312.6666666666667" y="90" width="8" height="138" rx="4" fill="#F2B134" stroke="none" stroke-width="2"/>
+<text x="334.6666666666667" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#F2B134" text-anchor="start" dominant-baseline="middle">Hacktivistas</text>
+<text x="334.6666666666667" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Atacan por una causa política o</text>
+<text x="334.6666666666667" y="158.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">social: desfiguran páginas y</text>
+<text x="334.6666666666667" y="177.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">publican datos para llamar la</text>
+<text x="334.6666666666667" y="196.7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">atención.</text>
+<rect x="605.3333333333334" y="90" width="274.6666666666667" height="138" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="605.3333333333334" y="90" width="8" height="138" rx="4" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="627.3333333333334" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Internos</text>
+<text x="627.3333333333334" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Empleados o exempleados: por</text>
+<text x="627.3333333333334" y="158.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">venganza, por dinero o por</text>
+<text x="627.3333333333334" y="177.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">error. Ya tienen acceso.</text>
+<rect x="20.0" y="246" width="274.6666666666667" height="138" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="20.0" y="246" width="8" height="138" rx="4" fill="#0F1B2D" stroke="none" stroke-width="2"/>
+<text x="42.0" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Grupos de Estados</text>
+<text x="42.0" y="296.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Espionaje y sabotaje con muchos</text>
+<text x="42.0" y="314.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">recursos y paciencia. Atacan</text>
+<text x="42.0" y="333.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">gobiernos e infraestructura.</text>
+<rect x="312.6666666666667" y="246" width="274.6666666666667" height="138" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="312.6666666666667" y="246" width="8" height="138" rx="4" fill="#1E8E5A" stroke="none" stroke-width="2"/>
+<text x="334.6666666666667" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E8E5A" text-anchor="start" dominant-baseline="middle">Curiosos y principiantes</text>
+<text x="334.6666666666667" y="296.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Usan herramientas hechas por</text>
+<text x="334.6666666666667" y="314.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">otros para probar, por reto o</text>
+<text x="334.6666666666667" y="333.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">por fama. Igual causan daño.</text>
+<rect x="605.3333333333334" y="246" width="274.6666666666667" height="138" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="605.3333333333334" y="246" width="8" height="138" rx="4" fill="#5A6B85" stroke="none" stroke-width="2"/>
+<text x="627.3333333333334" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Competidores</text>
+<text x="627.3333333333334" y="296.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Buscan secretos comerciales o</text>
+<text x="627.3333333333334" y="314.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">dañar la reputación de otra</text>
+<text x="627.3333333333334" y="333.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">empresa.</text>
+<text x="880" y="412.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Ciberseguridad</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 442" width="960" height="442" role="img" aria-labelledby="t d">
+<title id="t">Línea de tiempo del ataque a la Clínica Los Mameyes</title>
+<desc id="d">Línea de tiempo. 14 nov 08:47: en RECEPCION-02 se abre Resultados_Laboratorio.zip y se ejecuta el archivo que traía; el antivirus no lo detecta. 14 nov 08:49: RECEPCION-02 se conecta por primera vez al servidor externo 203.0.113.200. 15 nov 23:10: con una contraseña guardada en el navegador de RECEPCION-02, alguien entra a la cuenta de administración del servidor. 16 nov 03:00: se envían 4.2 GB de expedientes a 203.0.113.200. 18 nov 02:10: el ransomware cifra el servidor, el NAS y las computadoras; la nota pide 3 bitcoin y amenaza con publicar los expedientes. 18 nov 07:30: la recepcionista encuentra las pantallas con la nota.</desc>
+<rect width="960" height="442" fill="#FFFFFF"/>
+<rect x="0" y="0" width="960" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="960" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Reconstrucción del ataque</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Clínica Los Mameyes · noviembre de 2026</text>
+<line x1="150" y1="90" x2="150" y2="402" stroke="#C9D3E3" stroke-width="4"/>
+<text x="130" y="108.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">14 nov 08:47</text>
+<circle cx="150" cy="108" r="9" fill="#CE1126" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="108.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">En RECEPCION-02 (Windows 10 sin soporte) se abre Resultados_Laboratorio.zip y se ejecuta el archivo</text>
+<text x="176" y="126.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">que traía. El antivirus no lo detecta.</text>
+<text x="130" y="170.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">14 nov 08:49</text>
+<circle cx="150" cy="170" r="9" fill="#CE1126" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="170.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">RECEPCION-02 se conecta por primera vez al servidor externo 203.0.113.200.</text>
+<text x="130" y="212.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">15 nov 23:10</text>
+<circle cx="150" cy="212" r="9" fill="#CE1126" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="212.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Con una contraseña guardada en el navegador de RECEPCION-02, alguien entra a la cuenta de</text>
+<text x="176" y="230.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">administración del servidor.</text>
+<text x="130" y="274.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">16 nov 03:00</text>
+<circle cx="150" cy="274" r="9" fill="#CE1126" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="274.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Se envían 4.2 GB de expedientes de pacientes a 203.0.113.200.</text>
+<text x="130" y="316.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">18 nov 02:10</text>
+<circle cx="150" cy="316" r="9" fill="#CE1126" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="316.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">El ransomware cifra el servidor, el NAS y las computadoras. La nota pide 3 bitcoin y amenaza con</text>
+<text x="176" y="334.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">publicar los expedientes.</text>
+<text x="130" y="378.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">18 nov 07:30</text>
+<circle cx="150" cy="378" r="9" fill="#002D62" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="378.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">La recepcionista encuentra todas las pantallas con la nota del rescate.</text>
+<text x="944" y="430.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 493 420" width="493" height="420" role="img" aria-labelledby="t d">
+<title id="t">Diccionario de contraseñas comunes con su hash</title>
+<desc id="d">Diccionario con diez contraseñas comunes y los primeros 16 caracteres de su hash SHA-256: 123456: 8d969eef6ecad3c2; password: 5e884898da280471; qwerty: 65e84be33532fb78; teamo: dc71e742d453ba03; 12345678: ef797c8118f02dfb; santodomingo: e5fa7691c2c9d745; dominicana1: 4418b671e2750e76; carmen2024: 00391c7ae9bb9dfd; abc123: 6ca13d52ca70c883; 111111: bcb15f821479b4d5.</desc>
+<rect width="493" height="420" fill="#FFFFFF"/>
+<rect x="0" y="0" width="493" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="493" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Diccionario del atacante</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Contraseñas muy usadas, con su huella ya calculada</text>
+<rect x="20" y="86" width="453.79999999999995" height="34" rx="6" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="32" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Contraseña</text>
+<text x="156.39999999999998" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Hash SHA-256 (primeros 16 caracteres)</text>
+<rect x="20" y="120" width="453.79999999999995" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="134.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">123456</text>
+<text x="156.39999999999998" y="134.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">8d969eef6ecad3c2</text>
+<rect x="20" y="147" width="453.79999999999995" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="161.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">password</text>
+<text x="156.39999999999998" y="161.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">5e884898da280471</text>
+<rect x="20" y="174" width="453.79999999999995" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="188.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">qwerty</text>
+<text x="156.39999999999998" y="188.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">65e84be33532fb78</text>
+<rect x="20" y="201" width="453.79999999999995" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="215.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">teamo</text>
+<text x="156.39999999999998" y="215.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">dc71e742d453ba03</text>
+<rect x="20" y="228" width="453.79999999999995" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="242.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">12345678</text>
+<text x="156.39999999999998" y="242.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">ef797c8118f02dfb</text>
+<rect x="20" y="255" width="453.79999999999995" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="269.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">santodomingo</text>
+<text x="156.39999999999998" y="269.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">e5fa7691c2c9d745</text>
+<rect x="20" y="282" width="453.79999999999995" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="296.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">dominicana1</text>
+<text x="156.39999999999998" y="296.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">4418b671e2750e76</text>
+<rect x="20" y="309" width="453.79999999999995" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="323.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">carmen2024</text>
+<text x="156.39999999999998" y="323.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">00391c7ae9bb9dfd</text>
+<rect x="20" y="336" width="453.79999999999995" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="350.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">abc123</text>
+<text x="156.39999999999998" y="350.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">6ca13d52ca70c883</text>
+<rect x="20" y="363" width="453.79999999999995" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="377.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">111111</text>
+<text x="156.39999999999998" y="377.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">bcb15f821479b4d5</text>
+<rect x="20" y="86" width="453.79999999999995" height="304" rx="6" fill="none" stroke="#C9D3E3" stroke-width="1"/>
+<text x="477" y="408.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

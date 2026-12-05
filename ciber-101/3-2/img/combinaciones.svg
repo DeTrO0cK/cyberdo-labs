@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 893 312" width="893" height="312" role="img" aria-labelledby="t d">
+<title id="t">Cuántas combinaciones tiene cada tipo de contraseña</title>
+<desc id="d">Tabla comparativa: 8 caracteres de cualquier tipo, unas 6.6 por 10 a la 15 combinaciones; 12 caracteres de cualquier tipo, unas 5.4 por 10 a la 23; 4 palabras al azar de una lista de 7,776, unas 3.7 por 10 a la 15; 5 palabras, unas 2.8 por 10 a la 19; 6 palabras, unas 2.2 por 10 a la 23. Una contraseña que está en una filtración o en un diccionario tiene, en la práctica, muy pocas.</desc>
+<rect width="893" height="312" fill="#FFFFFF"/>
+<rect x="0" y="0" width="893" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="893" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">La longitud manda</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Cada carácter o palabra extra multiplica las combinaciones</text>
+<rect x="20" y="86" width="853.1999999999999" height="34" rx="6" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="32" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Tipo de contraseña</text>
+<text x="407.59999999999997" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Ejemplo</text>
+<text x="692.0" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Combinaciones posibles</text>
+<rect x="20" y="120" width="853.1999999999999" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">8 caracteres de cualquier tipo</text>
+<text x="407.59999999999997" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">q7#Lm2!x</text>
+<text x="692.0" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">≈ 6.6 × 10¹⁵</text>
+<rect x="20" y="147" width="853.1999999999999" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="161.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">12 caracteres de cualquier tipo</text>
+<text x="407.59999999999997" y="161.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">T9!vq2#Lm7&amp;z</text>
+<text x="692.0" y="161.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">≈ 5.4 × 10²³</text>
+<rect x="20" y="174" width="853.1999999999999" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">4 palabras al azar (lista de 7,776)</text>
+<text x="407.59999999999997" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">mango-tambora-lluvia-cuaderno</text>
+<text x="692.0" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">≈ 3.7 × 10¹⁵</text>
+<rect x="20" y="201" width="853.1999999999999" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="215.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">5 palabras al azar</text>
+<text x="407.59999999999997" y="215.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">mango-tambora-lluvia-cuaderno-faro</text>
+<text x="692.0" y="215.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">≈ 2.8 × 10¹⁹</text>
+<rect x="20" y="228" width="853.1999999999999" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="242.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">6 palabras al azar</text>
+<text x="407.59999999999997" y="242.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">…-faro-guayaba</text>
+<text x="692.0" y="242.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">≈ 2.2 × 10²³</text>
+<rect x="20" y="255" width="853.1999999999999" height="27" rx="0" fill="#FDE7EA" stroke="none" stroke-width="2"/>
+<text x="32" y="269.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Una que ya está en un diccionario o filtración</text>
+<text x="407.59999999999997" y="269.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Dominicana2026!</text>
+<text x="692.0" y="269.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Se prueba en segundos</text>
+<rect x="20" y="86" width="853.1999999999999" height="196" rx="6" fill="none" stroke="#C9D3E3" stroke-width="1"/>
+<text x="877" y="300.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

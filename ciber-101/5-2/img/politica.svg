@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 525" width="900" height="525" role="img" aria-labelledby="t d">
+<title id="t">Extracto de la política de seguridad de la cooperativa</title>
+<desc id="d">Cinco reglas. P1, contraseñas: mínimo 14 caracteres, únicas, en el gestor aprobado y nunca compartidas. P2, bloquear la pantalla al levantarse del puesto. P3, celulares personales: solo pueden abrir el correo de la cooperativa si tienen bloqueo de pantalla y la app de gestión, y no se guardan datos de socios en ellos. P4, datos de socios: no se envían por WhatsApp personal ni se llevan en memorias USB sin cifrar. P5, reportar de inmediato cualquier correo sospechoso o incidente a soporte, incluso si ya se hizo clic.</desc>
+<rect width="900" height="525" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Política de seguridad (extracto)</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Cooperativa Valle Verde · aprobada por el Consejo de Administración</text>
+<rect x="20.0" y="90" width="421.0" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="20.0" y="90" width="8" height="119" rx="4" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="42.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">P1 · Contraseñas</text>
+<text x="42.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Mínimo 14 caracteres, únicas, guardadas en el gestor</text>
+<text x="42.0" y="158.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">aprobado. Nunca se comparten, ni con el jefe.</text>
+<rect x="459.0" y="90" width="421.0" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="459.0" y="90" width="8" height="119" rx="4" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="481.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">P2 · Pantalla</text>
+<text x="481.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Bloquea la pantalla (Windows + L) cada vez que te</text>
+<text x="481.0" y="158.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">levantes del puesto.</text>
+<rect x="20.0" y="227" width="421.0" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="20.0" y="227" width="8" height="119" rx="4" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="42.0" y="251.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">P3 · Celulares personales</text>
+<text x="42.0" y="277.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Solo pueden abrir el correo de la cooperativa con</text>
+<text x="42.0" y="295.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">bloqueo de pantalla y la app de gestión. No se</text>
+<text x="42.0" y="314.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">guardan datos de socios en ellos.</text>
+<rect x="459.0" y="227" width="421.0" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="459.0" y="227" width="8" height="119" rx="4" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="481.0" y="251.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">P4 · Datos de socios</text>
+<text x="481.0" y="277.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">No se envían por WhatsApp personal ni se llevan en</text>
+<text x="481.0" y="295.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">memorias USB sin cifrar.</text>
+<rect x="20.0" y="364" width="421.0" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="20.0" y="364" width="8" height="119" rx="4" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="42.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">P5 · Reportar</text>
+<text x="42.0" y="414.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Reporta de inmediato cualquier correo sospechoso o</text>
+<text x="42.0" y="432.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">incidente a soporte@valleverde.example, aunque ya</text>
+<text x="42.0" y="451.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">hayas hecho clic.</text>
+<text x="880" y="511.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Ciberseguridad</text>
+</svg>

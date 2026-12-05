@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 294" width="460" height="294" role="img" aria-labelledby="t d">
+<title id="t">Mensaje B: paquete retenido</title>
+<desc id="d">Mensaje B, SMS del remitente EnviosRD: su paquete está retenido en aduana; pague RD$350 en un enlace a envios-rd-aduana.example antes de 24 horas o será devuelto.</desc>
+<rect width="460" height="294" fill="#FFFFFF"/>
+<rect x="1" y="1" width="458" height="292" rx="18" fill="#F4F6FA" stroke="#C9D3E3" stroke-width="2"/>
+<rect x="1" y="1" width="458" height="66" rx="18" fill="#33415C" stroke="none" stroke-width="2"/>
+<rect x="1" y="50" width="458" height="17" rx="0" fill="#33415C" stroke="none" stroke-width="2"/>
+<circle cx="40" cy="34" r="19" fill="#C9D3E3" stroke="none" stroke-width="2"/>
+<text x="40" y="35.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">E</text>
+<text x="70" y="26.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">EnviosRD</text>
+<text x="70" y="46.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#C9D3E3" text-anchor="start" dominant-baseline="middle">SMS · remitente alfanumérico</text>
+<text x="436" y="34.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D3E3" text-anchor="end" dominant-baseline="middle">SMS</text>
+<rect x="20" y="92" width="330.2" height="106" rx="12" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="34" y="110.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">EnviosRD: Su paquete #RD88213 esta</text>
+<text x="34" y="129.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">retenido en aduana. Pague RD$350 de</text>
+<text x="34" y="148.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">impuestos antes de 24h o sera devuelto:</text>
+<text x="34" y="167.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#1A56B0" text-anchor="start" dominant-baseline="middle" text-decoration="underline">https://envios-rd-aduana.example/pagar</text>
+<text x="340.2" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">13:40</text>
+<rect x="14" y="228" width="432" height="36" rx="18" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1"/>
+<text x="34" y="246.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Escribe un mensaje</text>
+<text x="444" y="282.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

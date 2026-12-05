@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 575 339" width="575" height="339" role="img" aria-labelledby="t d">
+<title id="t">Siete direcciones para revisar</title>
+<desc id="d">Tabla de siete direcciones numeradas. 1: https://bancoambar.example/personas/tarjetas. 2: https://bancoambar.example.seguridad-cliente.example/login. 3: http://bancoarnbar.example/acceso. 4: https://www.bancoambar.example/. 5: https://bancoambar-example.com/acceso. 6: https://login.bancoambar.example/auth?next=/cuentas. 7: https://ambar.example/bancoambar.example/login.</desc>
+<rect width="575" height="339" fill="#FFFFFF"/>
+<rect x="0" y="0" width="575" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="575" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">¿Cuáles llevan de verdad al Banco Ámbar?</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">El sitio oficial del banco es bancoambar.example</text>
+<rect x="20" y="86" width="535.8" height="34" rx="6" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="32" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">#</text>
+<text x="66.2" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Dirección</text>
+<rect x="20" y="120" width="535.8" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="134.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">1</text>
+<text x="66.2" y="134.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">https://bancoambar.example/personas/tarjetas</text>
+<rect x="20" y="147" width="535.8" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="161.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">2</text>
+<text x="66.2" y="161.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">https://bancoambar.example.seguridad-cliente.example/login</text>
+<rect x="20" y="174" width="535.8" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="188.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">3</text>
+<text x="66.2" y="188.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">http://bancoarnbar.example/acceso</text>
+<rect x="20" y="201" width="535.8" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="215.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">4</text>
+<text x="66.2" y="215.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">https://www.bancoambar.example/</text>
+<rect x="20" y="228" width="535.8" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="242.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">5</text>
+<text x="66.2" y="242.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">https://bancoambar-example.com/acceso</text>
+<rect x="20" y="255" width="535.8" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="269.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">6</text>
+<text x="66.2" y="269.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">https://login.bancoambar.example/auth?next=/cuentas</text>
+<rect x="20" y="282" width="535.8" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="296.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">7</text>
+<text x="66.2" y="296.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">https://ambar.example/bancoambar.example/login</text>
+<rect x="20" y="86" width="535.8" height="223" rx="6" fill="none" stroke="#C9D3E3" stroke-width="1"/>
+<text x="559" y="327.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

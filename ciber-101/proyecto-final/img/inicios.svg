@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 312" width="866" height="312" role="img" aria-labelledby="t d">
+<title id="t">Inicios de sesión del correo de la clínica</title>
+<desc id="d">Registro del 9 al 11 de marzo de 2027. 9 mar 07:58: r.hernandez entra desde la clínica (192.0.2.25). 9 mar 08:01: r.hernandez entra desde 203.0.113.150 (extranjero), sin verificación en dos pasos. 9 mar 08:04: desde 203.0.113.150 se crea una regla en el buzón de r.hernandez. 9 mar 13:30: j.batista entra desde la clínica. 10 mar 02:15: r.hernandez entra de nuevo desde 203.0.113.150. 11 mar 01:40: el usuario r.hernandez inicia sesión por escritorio remoto en SERVIDOR-01 desde 203.0.113.150.</desc>
+<rect width="866" height="312" fill="#FFFFFF"/>
+<rect x="0" y="0" width="866" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="866" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Registro de accesos · marzo de 2027</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Clínica Los Mameyes · correo y acceso remoto</text>
+<rect x="20" y="86" width="826.9999999999999" height="34" rx="6" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="32" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Fecha y hora</text>
+<text x="156.39999999999998" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Usuario</text>
+<text x="272.59999999999997" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">IP de origen</text>
+<text x="405.19999999999993" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Ubicación</text>
+<text x="513.1999999999999" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Evento</text>
+<rect x="20" y="120" width="826.9999999999999" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="134.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">09 mar 07:58</text>
+<text x="156.39999999999998" y="134.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">r.hernandez</text>
+<text x="272.59999999999997" y="134.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">192.0.2.25</text>
+<text x="405.19999999999993" y="134.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Clínica</text>
+<text x="513.1999999999999" y="134.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Inicio de sesión en el correo</text>
+<rect x="20" y="147" width="826.9999999999999" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="161.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">09 mar 08:01</text>
+<text x="156.39999999999998" y="161.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">r.hernandez</text>
+<text x="272.59999999999997" y="161.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">203.0.113.150</text>
+<text x="405.19999999999993" y="161.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Extranjero</text>
+<text x="513.1999999999999" y="161.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Inicio de sesión en el correo (sin MFA)</text>
+<rect x="20" y="174" width="826.9999999999999" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="188.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">09 mar 08:04</text>
+<text x="156.39999999999998" y="188.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">r.hernandez</text>
+<text x="272.59999999999997" y="188.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">203.0.113.150</text>
+<text x="405.19999999999993" y="188.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Extranjero</text>
+<text x="513.1999999999999" y="188.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Regla nueva en el buzón</text>
+<rect x="20" y="201" width="826.9999999999999" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="215.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">09 mar 13:30</text>
+<text x="156.39999999999998" y="215.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">j.batista</text>
+<text x="272.59999999999997" y="215.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">192.0.2.25</text>
+<text x="405.19999999999993" y="215.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Clínica</text>
+<text x="513.1999999999999" y="215.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Inicio de sesión en el correo</text>
+<rect x="20" y="228" width="826.9999999999999" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="32" y="242.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">10 mar 02:15</text>
+<text x="156.39999999999998" y="242.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">r.hernandez</text>
+<text x="272.59999999999997" y="242.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">203.0.113.150</text>
+<text x="405.19999999999993" y="242.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Extranjero</text>
+<text x="513.1999999999999" y="242.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Inicio de sesión en el correo</text>
+<rect x="20" y="255" width="826.9999999999999" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="32" y="269.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">11 mar 01:40</text>
+<text x="156.39999999999998" y="269.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">r.hernandez</text>
+<text x="272.59999999999997" y="269.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">203.0.113.150</text>
+<text x="405.19999999999993" y="269.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Extranjero</text>
+<text x="513.1999999999999" y="269.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Escritorio remoto en SERVIDOR-01</text>
+<rect x="20" y="86" width="826.9999999999999" height="196" rx="6" fill="none" stroke="#C9D3E3" stroke-width="1"/>
+<text x="850" y="300.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

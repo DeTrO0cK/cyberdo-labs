@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-labelledby="t d">
+<title id="t">La regla 3-2-1 de las copias de seguridad</title>
+<desc id="d">Tres bloques: 3 copias de los datos (el original y dos copias), en 2 soportes o dispositivos distintos, y 1 copia fuera del lugar. Debajo, la versión moderna 3-2-1-1-0: una copia desconectada o inmutable y cero errores al probar la restauración.</desc>
+<rect width="900" height="330" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">La regla 3-2-1</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">La forma más sencilla de no perderlo todo</text>
+<rect x="40" y="96" width="255" height="130" rx="12" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="90" y="160.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">3</text>
+<text x="135" y="146.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">copias</text>
+<text x="135" y="176.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">el original y dos</text>
+<text x="135" y="194.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">copias</text>
+<rect x="325" y="96" width="255" height="130" rx="12" fill="#EEF2F8" stroke="#CE1126" stroke-width="2"/>
+<text x="375" y="160.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="bold" fill="#CE1126" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="420" y="146.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">soportes</text>
+<text x="420" y="176.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">distintos: p. ej.,</text>
+<text x="420" y="194.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">disco y nube</text>
+<rect x="610" y="96" width="255" height="130" rx="12" fill="#EEF2F8" stroke="#1E8E5A" stroke-width="2"/>
+<text x="660" y="160.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="705" y="146.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">fuera del lugar</text>
+<text x="705" y="176.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">otra casa, otra</text>
+<text x="705" y="194.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">oficina o la nube</text>
+<rect x="40" y="248" width="825" height="56" rx="10" fill="#FFF4D6" stroke="#E8C468" stroke-width="1"/>
+<text x="60" y="268.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#7A5600" text-anchor="start" dominant-baseline="middle">Versión moderna: 3-2-1-1-0</text>
+<text x="60" y="289.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#7A5600" text-anchor="start" dominant-baseline="middle">+1 copia desconectada o inmutable (que el ransomware no pueda tocar) y 0 errores: prueba que se puede restaurar.</text>
+</svg>

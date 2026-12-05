@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-labelledby="t d">
+<title id="t">Bitácora de incidentes del colmado</title>
+<desc id="d">Línea de tiempo con cinco incidentes de una semana en el colmado de Doña Carmen, numerados del 1 al 5, que se describen en el texto del reto.</desc>
+<rect width="900" height="480" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Bitácora de la semana</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Colmado de Doña Carmen · caso ficticio</text>
+<line x1="150" y1="90" x2="150" y2="440" stroke="#C9D3E3" stroke-width="4"/>
+<text x="130" y="108.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">Lun 9:10</text>
+<circle cx="150" cy="108" r="9" fill="#CE1126" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="108.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">① Kelvin, el empleado, conecta a la computadora de la caja una memoria USB que encontró en</text>
+<text x="176" y="126.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">la parada. Desde entonces la computadora va lenta y aparecen ventanas de publicidad.</text>
+<text x="130" y="170.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">Mar 14:30</text>
+<circle cx="150" cy="170" r="9" fill="#CE1126" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="170.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">② La lista de precios que se manda a los clientes por WhatsApp aparece con los precios</text>
+<text x="176" y="188.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">cambiados: alguien entró a la computadora sin contraseña y la editó.</text>
+<text x="130" y="232.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">Mié 19:00</text>
+<circle cx="150" cy="232" r="9" fill="#CE1126" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="232.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">③ El celular de la caja, que no tiene bloqueo de pantalla, desaparece del mostrador. Tenía</text>
+<text x="176" y="250.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">la app del banco con la sesión abierta.</text>
+<text x="130" y="294.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">Jue 11:45</text>
+<circle cx="150" cy="294" r="9" fill="#CE1126" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="294.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">④ Un vecino que conoce la clave del Wi-Fi, que es la misma desde 2019 y se la sabe medio</text>
+<text x="176" y="312.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">barrio, entra a la página del router y la cambia. Nadie en el colmado puede conectarse.</text>
+<text x="130" y="376.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">Sáb 16:20</text>
+<circle cx="150" cy="376" r="9" fill="#CE1126" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="376.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">⑤ Llama alguien que dice ser «del banco»: pide el código que acaba de llegar por SMS «para</text>
+<text x="176" y="394.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">cancelar una compra». Kelvin se lo da. Ese día se hace una transferencia que nadie</text>
+<text x="176" y="413.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">autorizó.</text>
+<text x="884" y="468.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

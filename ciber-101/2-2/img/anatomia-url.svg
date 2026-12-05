@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" role="img" aria-labelledby="t d">
+<title id="t">Anatomía de una dirección web</title>
+<desc id="d">La dirección https://login.bancoambar.example/cuentas?id=7 dividida en partes: protocolo https, subdominio login, dominio registrado bancoambar.example (nombre bancoambar y dominio de nivel superior .example) y ruta /cuentas?id=7. El dominio registrado es lo que decide quién controla el sitio.</desc>
+<rect width="900" height="330" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Anatomía de una dirección web</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">El dueño de un sitio es quien controla el dominio registrado: el que va justo antes de la primera «/»</text>
+<rect x="40" y="120" width="138.0" height="54" rx="6" fill="#EEF2F8" stroke="#5A6B85" stroke-width="2"/>
+<text x="109.0" y="147.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">https://</text>
+<text x="109.0" y="196.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Protocolo</text>
+<rect x="186.0" y="120" width="97.74999999999999" height="54" rx="6" fill="#EEF2F8" stroke="#1E8E5A" stroke-width="2"/>
+<text x="234.875" y="147.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">login.</text>
+<text x="234.875" y="196.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">Subdominio</text>
+<rect x="291.75" y="120" width="166.75" height="54" rx="6" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="375.125" y="147.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">bancoambar</text>
+<text x="375.125" y="196.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Nombre</text>
+<rect x="466.5" y="120" width="138.0" height="54" rx="6" fill="#EEF2F8" stroke="#CE1126" stroke-width="2"/>
+<text x="535.5" y="147.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#CE1126" text-anchor="middle" dominant-baseline="middle">.example</text>
+<text x="535.5" y="196.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#CE1126" text-anchor="middle" dominant-baseline="middle">Dominio de nivel superior</text>
+<rect x="612.5" y="120" width="201.24999999999997" height="54" rx="6" fill="#EEF2F8" stroke="#5A6B85" stroke-width="2"/>
+<text x="713.125" y="147.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="19" font-weight="bold" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">/cuentas?id=7</text>
+<text x="713.125" y="196.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Ruta</text>
+<rect x="291.75" y="222" width="312.75" height="44" rx="8" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="448.125" y="244.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Dominio registrado: bancoambar.example</text>
+<text x="450" y="300.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Lee de derecha a izquierda desde la primera «/»: lo que está a la izquierda del dominio registrado lo puede inventar cualquiera.</text>
+</svg>

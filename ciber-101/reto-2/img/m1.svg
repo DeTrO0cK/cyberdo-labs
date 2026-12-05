@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 384" width="760" height="384" role="img" aria-labelledby="t d">
+<title id="t">Mensaje 1: correo de horarios</title>
+<desc id="d">Mensaje 1. Correo de avisos@bancoambar.example con el asunto «Nuevo horario de sucursales en diciembre». Informa del horario extendido y enlaza a https://www.bancoambar.example/sucursales. No pide datos.</desc>
+<rect width="760" height="384" fill="#FFFFFF"/>
+<rect x="1" y="1" width="758" height="382" rx="12" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="2"/>
+<rect x="1" y="1" width="758" height="40" rx="12" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<rect x="1" y="30" width="758" height="12" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<circle cx="24" cy="21" r="6" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<circle cx="44" cy="21" r="6" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<circle cx="64" cy="21" r="6" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<text x="380.0" y="21.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Correo · Bandeja de entrada</text>
+<text x="30" y="70.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Nuevo horario de sucursales en diciembre</text>
+<circle cx="48" cy="112" r="18" fill="#E2EBF7" stroke="none" stroke-width="2"/>
+<text x="48" y="113.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">B</text>
+<text x="76" y="104.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Banco Ámbar del Caribe</text>
+<text x="273.2" y="104.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">&lt;avisos@bancoambar.example&gt;</text>
+<text x="76" y="126.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Para: cliente@correo.example</text>
+<text x="730" y="104.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">1 dic. 2026, 9:00 a. m.</text>
+<line x1="30" y1="152" x2="730" y2="152" stroke="#C9D3E3" stroke-width="1"/>
+<text x="40" y="180.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Estimado cliente: durante diciembre, nuestras sucursales abrirán de 8:00 a. m. a 6:00</text>
+<text x="40" y="201.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">p. m., también los sábados. Consulte la sucursal más cercana en nuestra página.</text>
+<text x="40" y="222.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Recuerde: nunca le pediremos claves, códigos ni coordenadas por correo, SMS o</text>
+<text x="40" y="243.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">teléfono.</text>
+<rect x="40" y="264" width="374.40000000000003" height="30" rx="4" fill="#0F1B2D" stroke="none" stroke-width="2"/>
+<text x="52" y="279.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">https://www.bancoambar.example/sucursales</text>
+<text x="424.40000000000003" y="279.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle" font-style="italic">← al pasar el ratón</text>
+<text x="40" y="316.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Banco Ámbar del Caribe</text>
+<text x="744" y="372.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

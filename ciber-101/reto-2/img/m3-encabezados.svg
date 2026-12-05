@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-labelledby="t d">
+<title id="t">Encabezados del mensaje 3</title>
+<desc id="d">Encabezados del mensaje 3: el remitente dice bancoambar.example, pero spf=fail, dkim=none y dmarc=fail; lo envió el servidor 198.51.100.61 de envios-masivos.example.</desc>
+<rect width="900" height="240" fill="#FFFFFF"/>
+<rect x="1" y="1" width="898" height="238" rx="10" fill="#0F1B2D" stroke="none" stroke-width="2"/>
+<text x="24" y="26.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#9FB3D1" text-anchor="start" dominant-baseline="middle">Ver original · encabezados del mensaje</text>
+<text x="24" y="58.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#E6EDF7" text-anchor="start" dominant-baseline="middle">Return-Path: &lt;rebote@srv12.envios-masivos.example&gt;</text>
+<text x="24" y="78.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#E6EDF7" text-anchor="start" dominant-baseline="middle">Received: from srv12.envios-masivos.example ([198.51.100.61]) by mx.correo.example; Wed, 2 Dec 2026</text>
+<text x="24" y="98.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#E6EDF7" text-anchor="start" dominant-baseline="middle">    05:55:02 -0400</text>
+<rect x="14" y="107" width="872" height="21" rx="3" fill="#3A3110" stroke="none" stroke-width="2"/>
+<text x="24" y="118.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#F6E7A8" text-anchor="start" dominant-baseline="middle">Authentication-Results: mx.correo.example; spf=fail smtp.mailfrom=envios-masivos.example; dkim=none;</text>
+<rect x="14" y="127" width="872" height="21" rx="3" fill="#3A3110" stroke="none" stroke-width="2"/>
+<text x="24" y="138.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#F6E7A8" text-anchor="start" dominant-baseline="middle">    dmarc=fail (p=reject) header.from=bancoambar.example</text>
+<text x="24" y="158.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#E6EDF7" text-anchor="start" dominant-baseline="middle">From: "Banco Ámbar del Caribe" &lt;seguridad@bancoambar.example&gt;</text>
+<text x="24" y="178.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#E6EDF7" text-anchor="start" dominant-baseline="middle">Subject: Actualización obligatoria de datos</text>
+<text x="884" y="228.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

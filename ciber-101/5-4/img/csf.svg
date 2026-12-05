@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 388" width="900" height="388" role="img" aria-labelledby="t d">
+<title id="t">Las seis funciones del NIST CSF 2.0</title>
+<desc id="d">Seis tarjetas: Gobernar (GV), estrategia, roles y políticas; Identificar (ID), conocer activos y riesgos; Proteger (PR), controles para prevenir; Detectar (DE), descubrir los ataques a tiempo; Responder (RS), actuar ante un incidente; Recuperar (RC), volver a la normalidad.</desc>
+<rect width="900" height="388" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">NIST CSF 2.0: seis funciones</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Un idioma común para organizar la seguridad</text>
+<rect x="20.0" y="90" width="274.6666666666667" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="20.0" y="90" width="8" height="119" rx="4" fill="#0F1B2D" stroke="none" stroke-width="2"/>
+<text x="42.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">1 · Gobernar (GV)</text>
+<text x="42.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Estrategia, responsables,</text>
+<text x="42.0" y="158.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">políticas y gestión del riesgo.</text>
+<text x="42.0" y="177.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">La dirección se involucra.</text>
+<rect x="312.6666666666667" y="90" width="274.6666666666667" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="312.6666666666667" y="90" width="8" height="119" rx="4" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="334.6666666666667" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">2 · Identificar (ID)</text>
+<text x="334.6666666666667" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Conocer los activos, los datos,</text>
+<text x="334.6666666666667" y="158.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">los proveedores y los riesgos.</text>
+<rect x="605.3333333333334" y="90" width="274.6666666666667" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="605.3333333333334" y="90" width="8" height="119" rx="4" fill="#1E8E5A" stroke="none" stroke-width="2"/>
+<text x="627.3333333333334" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E8E5A" text-anchor="start" dominant-baseline="middle">3 · Proteger (PR)</text>
+<text x="627.3333333333334" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Controles para prevenir:</text>
+<text x="627.3333333333334" y="158.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">accesos, MFA, capacitación,</text>
+<text x="627.3333333333334" y="177.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">copias, cifrado.</text>
+<rect x="20.0" y="227" width="274.6666666666667" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="20.0" y="227" width="8" height="119" rx="4" fill="#F2B134" stroke="none" stroke-width="2"/>
+<text x="42.0" y="251.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#F2B134" text-anchor="start" dominant-baseline="middle">4 · Detectar (DE)</text>
+<text x="42.0" y="277.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Vigilar para descubrir los</text>
+<text x="42.0" y="295.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">ataques a tiempo: alertas,</text>
+<text x="42.0" y="314.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">registros, monitoreo.</text>
+<rect x="312.6666666666667" y="227" width="274.6666666666667" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="312.6666666666667" y="227" width="8" height="119" rx="4" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="334.6666666666667" y="251.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">5 · Responder (RS)</text>
+<text x="334.6666666666667" y="277.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Actuar ante un incidente:</text>
+<text x="334.6666666666667" y="295.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">contener, analizar, comunicar.</text>
+<rect x="605.3333333333334" y="227" width="274.6666666666667" height="119" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="605.3333333333334" y="227" width="8" height="119" rx="4" fill="#5A6B85" stroke="none" stroke-width="2"/>
+<text x="627.3333333333334" y="251.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">6 · Recuperar (RC)</text>
+<text x="627.3333333333334" y="277.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Restaurar los servicios y volver</text>
+<text x="627.3333333333334" y="295.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">a la normalidad.</text>
+<text x="880" y="374.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Ciberseguridad</text>
+</svg>

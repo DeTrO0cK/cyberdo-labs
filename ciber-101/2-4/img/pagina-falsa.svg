@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 514" width="820" height="514" role="img" aria-labelledby="t d">
+<title id="t">Página falsa del Banco Ámbar con candado</title>
+<desc id="d">Ventana de navegador en https://bancoambar.example.inicio-seguro.example/acceso con candado. La página copia el nombre del banco y pide usuario, contraseña y el código de la tarjeta de coordenadas. La marca 1 señala la dirección.</desc>
+<rect width="820" height="514" fill="#FFFFFF"/>
+<rect x="1" y="1" width="818" height="512" rx="12" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="2"/>
+<rect x="1" y="1" width="818" height="72" rx="12" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<rect x="1" y="60" width="818" height="13" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<circle cx="22" cy="20" r="5" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<circle cx="40" cy="20" r="5" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<circle cx="58" cy="20" r="5" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<text x="84" y="21.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">←   →   ⟳</text>
+<rect x="20" y="34" width="780" height="30" rx="15" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1"/>
+<path d="M38 46 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#5A6B85" stroke-width="2"/>
+<rect x="35" y="46" width="16" height="11" rx="2" fill="#5A6B85" stroke="none" stroke-width="2"/>
+<text x="60" y="50" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" dominant-baseline="middle"><tspan fill="#5A6B85">https://</tspan><tspan fill="#0F1B2D" font-weight="bold">bancoambar.example.inicio-seguro.example</tspan><tspan fill="#5A6B85">/acceso</tspan></text>
+<rect x="1" y="74" width="818" height="56" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="410.0" y="102.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Banco Ámbar del Caribe</text>
+<text x="410.0" y="154.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Banca en línea · Verificación de seguridad</text>
+<text x="210.0" y="190.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Usuario</text>
+<rect x="210.0" y="202" width="400" height="34" rx="6" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<text x="210.0" y="254.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Contraseña</text>
+<rect x="210.0" y="266" width="400" height="34" rx="6" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<text x="210.0" y="318.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Coordenada B4 de su tarjeta</text>
+<rect x="210.0" y="330" width="400" height="34" rx="6" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="210.0" y="380" width="400" height="42" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="410.0" y="401.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Continuar</text>
+<text x="410.0" y="448.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">© Banco Ámbar del Caribe</text>
+<circle cx="547.5" cy="49" r="13" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="547.5" y="50.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="804" y="502.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-labelledby="t d">
+<title id="t">Cómo se comprueba una contraseña guardada como hash</title>
+<desc id="d">Al crear la cuenta, la contraseña pasa por la función hash y solo se guarda la huella. Al iniciar sesión, la contraseña escrita pasa por la misma función y se compara la huella con la guardada: si coinciden, se permite la entrada. El sitio nunca guarda la contraseña en claro.</desc>
+<rect width="900" height="400" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">El sitio no guarda tu contraseña: guarda su huella</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Al iniciar sesión se compara la huella, no la contraseña</text>
+<text x="30" y="112.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Al crear la cuenta</text>
+<rect x="30" y="130" width="200" height="54" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="130.0" y="157.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">carmen2024</text>
+<defs><marker id="m86429652" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="236" y1="157" x2="316" y2="157" stroke="#002D62" stroke-width="2.5" marker-end="url(#m86429652)"/>
+<text x="276.0" y="145.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">hash</text>
+<rect x="322" y="130" width="300" height="54" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
+<text x="472.0" y="157.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">00391c7ae9bb9dfd431470b6…</text>
+<defs><marker id="m39457254" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="628" y1="157" x2="700" y2="157" stroke="#002D62" stroke-width="2.5" marker-end="url(#m39457254)"/>
+<text x="664.0" y="145.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">se guarda</text>
+<rect x="706" y="120" width="170" height="74" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="791.0" y="148.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Base de datos</text>
+<text x="791.0" y="168.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">solo la huella</text>
+<text x="30" y="236.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#1E8E5A" text-anchor="start" dominant-baseline="middle">Al iniciar sesión</text>
+<rect x="30" y="254" width="200" height="54" rx="10" fill="#EEF2F8" stroke="#1E8E5A" stroke-width="2"/>
+<text x="130.0" y="281.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">carmen2024</text>
+<defs><marker id="m31583809" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="236" y1="281" x2="316" y2="281" stroke="#1E8E5A" stroke-width="2.5" marker-end="url(#m31583809)"/>
+<text x="276.0" y="269.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">hash</text>
+<rect x="322" y="254" width="300" height="54" rx="10" fill="#EEF2F8" stroke="#1E8E5A" stroke-width="2"/>
+<text x="472.0" y="281.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">00391c7ae9bb9dfd431470b6…</text>
+<defs><marker id="m2542950" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="628" y1="281" x2="700" y2="281" stroke="#1E8E5A" stroke-width="2.5" marker-end="url(#m2542950)"/>
+<text x="664.0" y="269.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">¿igual?</text>
+<rect x="706" y="254" width="170" height="54" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
+<text x="791.0" y="281.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Coinciden → entra</text>
+<line x1="791" y1="196" x2="791" y2="252" stroke="#C9D3E3" stroke-width="2" stroke-dasharray="5,4"/>
+<text x="450" y="352.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Con un buen sistema se añade además una «sal» distinta para cada usuario y una función lenta (bcrypt, Argon2).</text>
+<text x="450" y="376.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Así, dos personas con la misma contraseña tienen huellas distintas y probar millones de contraseñas cuesta mucho más.</text>
+</svg>

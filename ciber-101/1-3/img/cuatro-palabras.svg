@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="t d">
+<title id="t">Activo, amenaza, vulnerabilidad y riesgo</title>
+<desc id="d">Diagrama: una amenaza (un ladrón de cuentas) aprovecha una vulnerabilidad (la clave anotada en la pared) para dañar un activo (la cuenta del banco). El riesgo es la combinación de lo probable que es y del daño que causaría.</desc>
+<rect width="900" height="300" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Las cuatro palabras básicas</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Una amenaza aprovecha una vulnerabilidad para dañar un activo</text>
+<rect x="30" y="110" width="230" height="90" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="145.0" y="145.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Amenaza</text>
+<text x="145.0" y="168.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Quien o qué puede hacer daño</text>
+<rect x="335" y="110" width="230" height="90" rx="10" fill="#F2B134" stroke="none" stroke-width="2"/>
+<text x="450.0" y="145.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">Vulnerabilidad</text>
+<text x="450.0" y="168.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">La debilidad que se aprovecha</text>
+<rect x="640" y="110" width="230" height="90" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="755.0" y="145.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Activo</text>
+<text x="755.0" y="168.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Lo que tiene valor</text>
+<defs><marker id="m69403030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F1B2D"/></marker></defs>
+<line x1="262" y1="155" x2="332" y2="155" stroke="#0F1B2D" stroke-width="2.5" marker-end="url(#m69403030)"/>
+<text x="297.0" y="143.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">aprovecha</text>
+<defs><marker id="m55477404" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F1B2D"/></marker></defs>
+<line x1="567" y1="155" x2="637" y2="155" stroke="#0F1B2D" stroke-width="2.5" marker-end="url(#m55477404)"/>
+<text x="602.0" y="143.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">para dañar</text>
+<text x="145" y="225.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Ej.: un estafador</text>
+<text x="450" y="225.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Ej.: la clave en la pared</text>
+<text x="755" y="225.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Ej.: la cuenta del banco</text>
+<rect x="180" y="248" width="540" height="36" rx="8" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="450" y="266.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Riesgo = probabilidad × impacto</text>
+</svg>

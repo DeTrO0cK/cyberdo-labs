@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" role="img" aria-labelledby="t d">
+<title id="t">Mensaje 6: página de reactivación</title>
+<desc id="d">Mensaje 6. Página en https://ambar-token.example/acceso con candado, titulada Banco Ámbar del Caribe, que pide cédula, contraseña y las 30 coordenadas de la tarjeta.</desc>
+<rect width="820" height="520" fill="#FFFFFF"/>
+<rect x="1" y="1" width="818" height="518" rx="12" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="2"/>
+<rect x="1" y="1" width="818" height="72" rx="12" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<rect x="1" y="60" width="818" height="13" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<circle cx="22" cy="20" r="5" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<circle cx="40" cy="20" r="5" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<circle cx="58" cy="20" r="5" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<text x="84" y="21.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">←   →   ⟳</text>
+<rect x="20" y="34" width="780" height="30" rx="15" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1"/>
+<path d="M38 46 v-4 a5 5 0 0 1 10 0 v4" fill="none" stroke="#5A6B85" stroke-width="2"/>
+<rect x="35" y="46" width="16" height="11" rx="2" fill="#5A6B85" stroke="none" stroke-width="2"/>
+<text x="60" y="50" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" dominant-baseline="middle"><tspan fill="#5A6B85">https://</tspan><tspan fill="#0F1B2D" font-weight="bold">ambar-token.example</tspan><tspan fill="#5A6B85">/acceso</tspan></text>
+<rect x="1" y="74" width="818" height="56" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="410.0" y="102.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Banco Ámbar del Caribe</text>
+<rect x="150.0" y="142" width="520" height="34" rx="6" fill="#FDE7EA" stroke="#CE1126" stroke-width="1"/>
+<text x="410.0" y="159.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#CE1126" text-anchor="middle" dominant-baseline="middle">Su token está desactivado: complete el formulario</text>
+<text x="410.0" y="200.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Reactivación del token digital</text>
+<text x="210.0" y="236.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Cédula</text>
+<rect x="210.0" y="248" width="400" height="34" rx="6" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<text x="210.0" y="300.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Contraseña de la banca en línea</text>
+<rect x="210.0" y="312" width="400" height="34" rx="6" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<text x="210.0" y="364.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Las 30 coordenadas de su tarjeta</text>
+<rect x="210.0" y="376" width="400" height="34" rx="6" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
+<rect x="210.0" y="426" width="400" height="42" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="410.0" y="447.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Reactivar token</text>
+<text x="804" y="508.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

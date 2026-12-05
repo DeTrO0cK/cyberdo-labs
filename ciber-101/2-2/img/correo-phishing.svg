@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 526" width="760" height="526" role="img" aria-labelledby="t d">
+<title id="t">Correo falso del Banco Ámbar</title>
+<desc id="d">Correo con el asunto «Acceso inusual: su cuenta será suspendida». El remitente se muestra como Banco Ámbar del Caribe, pero la dirección es notificaciones@bancoambar-alertas.example. Pide verificar los datos en 24 horas con un botón «Verificar mi cuenta»; al pasar el ratón, el enlace es http://bancoambar.verificacion-segura.example/login. Tres marcas numeradas señalan el remitente, el asunto y el enlace.</desc>
+<rect width="760" height="526" fill="#FFFFFF"/>
+<rect x="1" y="1" width="758" height="524" rx="12" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="2"/>
+<rect x="1" y="1" width="758" height="40" rx="12" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<rect x="1" y="30" width="758" height="12" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<circle cx="24" cy="21" r="6" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<circle cx="44" cy="21" r="6" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<circle cx="64" cy="21" r="6" fill="#E0E6EF" stroke="#C9D3E3" stroke-width="1"/>
+<text x="380.0" y="21.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Correo · Bandeja de entrada</text>
+<text x="30" y="70.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Acceso inusual: su cuenta será suspendida</text>
+<circle cx="48" cy="112" r="18" fill="#E2EBF7" stroke="none" stroke-width="2"/>
+<text x="48" y="113.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">B</text>
+<text x="76" y="104.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Banco Ámbar del Caribe</text>
+<text x="273.2" y="104.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">&lt;notificaciones@bancoambar-alertas.example&gt;</text>
+<text x="76" y="126.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Para: carmen.perez@correo.example</text>
+<text x="730" y="104.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">Hoy, 6:12 a. m.</text>
+<rect x="30" y="138" width="700" height="28" rx="6" fill="#FFF4D6" stroke="#E8C468" stroke-width="1"/>
+<text x="44" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#7A5600" text-anchor="start" dominant-baseline="middle">Este mensaje viene de fuera de tu organización. Ten cuidado con los enlaces y los adjuntos.</text>
+<line x1="30" y1="182" x2="730" y2="182" stroke="#C9D3E3" stroke-width="1"/>
+<text x="40" y="210.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Estimado cliente:</text>
+<text x="40" y="231.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Hemos detectado un acceso inusual a su banca en línea desde un dispositivo no</text>
+<text x="40" y="252.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">reconocido. Por su seguridad, su cuenta será suspendida en las próximas 24 horas si</text>
+<text x="40" y="273.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">no confirma sus datos.</text>
+<text x="40" y="294.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Para evitar la suspensión, haga clic en el botón y complete el formulario de</text>
+<text x="40" y="315.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">verificación.</text>
+<rect x="40" y="350" width="230" height="42" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="155.0" y="371.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Verificar mi cuenta</text>
+<rect x="40" y="406" width="458.40000000000003" height="30" rx="4" fill="#0F1B2D" stroke="none" stroke-width="2"/>
+<text x="52" y="421.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">http://bancoambar.verificacion-segura.example/login</text>
+<text x="508.40000000000003" y="421.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle" font-style="italic">← al pasar el ratón</text>
+<text x="40" y="458.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Departamento de Seguridad · Banco Ámbar del Caribe</text>
+<circle cx="651.8" cy="104" r="13" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="651.8" y="105.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">1</text>
+<circle cx="730" cy="70" r="13" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="730" y="71.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">2</text>
+<circle cx="494.40000000000003" cy="421" r="13" fill="#CE1126" stroke="none" stroke-width="2"/>
+<text x="494.40000000000003" y="422.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">3</text>
+<text x="744" y="514.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

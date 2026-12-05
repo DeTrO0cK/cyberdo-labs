@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 422" width="960" height="422" role="img" aria-labelledby="t d">
+<title id="t">Alertas del antivirus empresarial (EDR) en el servidor</title>
+<desc id="d">Alertas del 11 de marzo. 01:40: inicio de sesión por escritorio remoto en SERVIDOR-01 con la cuenta de r.hernandez, que usa la misma contraseña que su correo. 01:52: se desactiva la protección en tiempo real (bloqueado por la política del EDR). 01:55: un programa llamado actualizador.exe empieza a renombrar archivos a .mameyes en SERVIDOR-01. 01:55: el EDR detecta el comportamiento de ransomware, detiene el programa y aísla SERVIDOR-01 de la red. 01:56: 37 archivos quedaron cifrados; el resto, intacto. 07:10: el técnico revisa la alerta.</desc>
+<rect width="960" height="422" fill="#FFFFFF"/>
+<rect x="0" y="0" width="960" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="960" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Alertas del EDR · 11 de marzo de 2027</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Clínica Los Mameyes · SERVIDOR-01</text>
+<line x1="150" y1="90" x2="150" y2="382" stroke="#C9D3E3" stroke-width="4"/>
+<text x="130" y="108.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">01:40</text>
+<circle cx="150" cy="108" r="9" fill="#002D62" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="108.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Inicio de sesión por escritorio remoto en SERVIDOR-01 con la cuenta r.hernandez (la misma</text>
+<text x="176" y="126.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">contraseña que su correo). El escritorio remoto está abierto a Internet.</text>
+<text x="130" y="170.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">01:52</text>
+<circle cx="150" cy="170" r="9" fill="#F2B134" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="170.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Intento de desactivar la protección en tiempo real. BLOQUEADO por la política del EDR.</text>
+<text x="130" y="212.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">01:55</text>
+<circle cx="150" cy="212" r="9" fill="#CE1126" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="212.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">El programa actualizador.exe empieza a renombrar archivos a .mameyes en SERVIDOR-01.</text>
+<text x="130" y="254.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">01:55</text>
+<circle cx="150" cy="254" r="9" fill="#1E8E5A" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="254.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">El EDR detecta comportamiento de ransomware: detiene actualizador.exe y AÍSLA SERVIDOR-01 de la</text>
+<text x="176" y="272.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">red.</text>
+<text x="130" y="316.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">01:56</text>
+<circle cx="150" cy="316" r="9" fill="#1E8E5A" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="316.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Resultado: 37 archivos cifrados; el resto del servidor, intacto. Ningún otro equipo afectado.</text>
+<text x="130" y="358.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="end" dominant-baseline="middle">07:10</text>
+<circle cx="150" cy="358" r="9" fill="#002D62" stroke="#FFFFFF" stroke-width="3"/>
+<text x="176" y="358.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">El técnico revisa la alerta y avisa a la administración.</text>
+<text x="944" y="410.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>
