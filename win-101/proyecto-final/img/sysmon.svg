@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 381" width="960" height="381" role="img" aria-labelledby="t d">
+<title id="t">Evento 1 de Sysmon en CONTA-01</title>
+<desc id="d">Evento de Sysmon con id. 1, creación de proceso, del 30 de noviembre de 2026 a las 8:52:19 a. m. hora local, en CONTA-01, usuario BRISA\ycabrera. Image: powershell.exe. CommandLine: powershell -nop -w hidden -enc seguido de un texto en Base64 (completo en la lección). ParentImage: C:\Program Files\Microsoft Office\root\Office16\EXCEL.EXE. ParentCommandLine: EXCEL.EXE C:\Users\ycabrera\Downloads\Cotizacion_Samana.xlsm.</desc>
+<rect width="960" height="381" fill="#FFFFFF"/>
+<rect x="0" y="0" width="960" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="960" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Evidencia 2 · Sysmon</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">CONTA-01 · el texto completo después de -enc está en la lección</text>
+<rect x="20" y="86" width="920" height="261" rx="8" fill="#101826" stroke="#9AA7BB" stroke-width="1.2"/>
+<rect x="21" y="87" width="918" height="38" rx="7" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="36" y="106.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Visor de eventos · detalle</text>
+<line x1="848" y1="106" x2="858" y2="106" stroke="#0F1B2D" stroke-width="1.4"/>
+<rect x="876" y="100" width="11" height="11" rx="1" fill="none" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="906" y1="100" x2="917" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="917" y1="100" x2="906" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<text x="36.0" y="148.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Registro: Microsoft-Windows-Sysmon/Operational   Id. del evento: 1</text>
+<text x="36.0" y="169.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Process Create:</text>
+<text x="36.0" y="190.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">UtcTime: 2026-11-30 12:52:19.208</text>
+<text x="36.0" y="211.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Computer: CONTA-01</text>
+<text x="36.0" y="232.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">User: BRISA\ycabrera</text>
+<text x="36.0" y="253.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Image: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</text>
+<text x="36.0" y="274.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">CommandLine: powershell -nop -w hidden -enc JABkAD0AIgAkAGUAbgB2ADoAQQBQAFAARABB...</text>
+<text x="36.0" y="295.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">ParentImage: C:\Program Files\Microsoft Office\root\Office16\EXCEL.EXE</text>
+<text x="36.0" y="316.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">ParentCommandLine: EXCEL.EXE C:\Users\ycabrera\Downloads\Cotizacion_Samana.xlsm</text>
+<text x="944" y="369.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>

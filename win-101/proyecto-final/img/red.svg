@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-labelledby="t d">
+<title id="t">Sigcheck y tcpvcon en CONTA-01</title>
+<desc id="d">sigcheck64 sobre %APPDATA%\Microsoft\Sync\syshost.exe: Verified: Unsigned; Publisher: n/a; Description: Host Process for Sync. tcpvcon64 -c syshost.exe: TCP, syshost.exe, PID 6604, ESTABLISHED, de 192.0.2.31:49822 a 203.0.113.99:443.</desc>
+<rect width="900" height="360" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Evidencia 4 · Sysinternals</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">CONTA-01 · revisión en vivo del 1 de diciembre de 2026</text>
+<rect x="20" y="86" width="860" height="240" rx="8" fill="#101826" stroke="#9AA7BB" stroke-width="1.2"/>
+<rect x="21" y="87" width="858" height="38" rx="7" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="36" y="106.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Símbolo del sistema (administrador)</text>
+<line x1="788" y1="106" x2="798" y2="106" stroke="#0F1B2D" stroke-width="1.4"/>
+<rect x="816" y="100" width="11" height="11" rx="1" fill="none" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="846" y1="100" x2="857" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="857" y1="100" x2="846" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<text x="36.0" y="148.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">C:\Herramientas&gt; sigcheck64 -nobanner %APPDATA%\Microsoft\Sync\syshost.exe</text>
+<text x="36.0" y="169.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">c:\users\ycabrera\appdata\roaming\microsoft\sync\syshost.exe:</text>
+<text x="101.04" y="190.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Verified:       Unsigned</text>
+<text x="101.04" y="211.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Publisher:      n/a</text>
+<text x="101.04" y="232.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Description:    Host Process for Sync</text>
+<text x="36.0" y="253.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="274.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">C:\Herramientas&gt; tcpvcon64 -nobanner -c syshost.exe</text>
+<text x="36.0" y="295.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">TCP,syshost.exe,6604,ESTABLISHED,192.0.2.31:49822,203.0.113.99:443</text>
+<text x="884" y="348.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>
