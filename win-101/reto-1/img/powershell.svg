@@ -13,24 +13,24 @@
 <rect x="916" y="100" width="11" height="11" rx="1" fill="none" stroke="#0F1B2D" stroke-width="1.4"/>
 <line x1="946" y1="100" x2="957" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
 <line x1="957" y1="100" x2="946" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
-<text x="36" y="148.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\Users\jvasquez&gt; Get-Item $env:TEMP\svhost.exe | Select-Object Name, CreationTime, Length</text>
-<text x="36" y="169.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
-<text x="36" y="190.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Name       CreationTime              Length</text>
-<text x="36" y="211.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">----       ------------              ------</text>
+<text x="36.0" y="148.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\Users\jvasquez&gt; Get-Item $env:TEMP\svhost.exe | Select-Object Name, CreationTime, Length</text>
+<text x="36.0" y="169.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="190.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Name       CreationTime              Length</text>
+<text x="36.0" y="211.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">----       ------------              ------</text>
 <rect x="28" y="221" width="944" height="21" rx="2" fill="#3A3410" stroke="none" stroke-width="2"/>
-<text x="36" y="232.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#F2D16B" text-anchor="start" dominant-baseline="middle">svhost.exe 21/11/2026 4:52:13 p. m.  6348800</text>
-<text x="36" y="253.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
-<text x="36" y="274.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\Users\jvasquez&gt; Get-AuthenticodeSignature $env:TEMP\svhost.exe | Select-Object Status</text>
-<text x="36" y="295.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
-<text x="36" y="316.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Status</text>
-<text x="36" y="337.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">------</text>
+<text x="36.0" y="232.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#F2D16B" text-anchor="start" dominant-baseline="middle">svhost.exe 21/11/2026 4:52:13 p. m.  6348800</text>
+<text x="36.0" y="253.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="274.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\Users\jvasquez&gt; Get-AuthenticodeSignature $env:TEMP\svhost.exe | Select-Object Status</text>
+<text x="36.0" y="295.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="316.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Status</text>
+<text x="36.0" y="337.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">------</text>
 <rect x="28" y="347" width="944" height="21" rx="2" fill="#3A3410" stroke="none" stroke-width="2"/>
-<text x="36" y="358.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#F2D16B" text-anchor="start" dominant-baseline="middle">NotSigned</text>
-<text x="36" y="379.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
-<text x="36" y="400.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\Users\jvasquez&gt; Get-AuthenticodeSignature C:\Windows\System32\svchost.exe | Select-Object Status</text>
-<text x="36" y="421.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
-<text x="36" y="442.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Status</text>
-<text x="36" y="463.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">------</text>
-<text x="36" y="484.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"> Valid</text>
+<text x="36.0" y="358.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#F2D16B" text-anchor="start" dominant-baseline="middle">NotSigned</text>
+<text x="36.0" y="379.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="400.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\Users\jvasquez&gt; Get-AuthenticodeSignature C:\Windows\System32\svchost.exe | Select-Object Status</text>
+<text x="36.0" y="421.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="442.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Status</text>
+<text x="36.0" y="463.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">------</text>
+<text x="44.13" y="484.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Valid</text>
 <text x="984" y="537.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
 </svg>

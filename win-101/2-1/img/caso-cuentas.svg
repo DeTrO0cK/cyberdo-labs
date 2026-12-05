@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 612" width="820" height="612" role="img" aria-labelledby="t d">
+<title id="t">Cuentas locales de la PC CAJA-03 de la cooperativa</title>
+<desc id="d">Get-LocalUser: Administrador, deshabilitada, sin inicio de sesión; caja1, habilitada, último inicio 30/11/2026; DefaultAccount, deshabilitada; Invitado, HABILITADA, último inicio 02/11/2026; mildred, habilitada, 28/11/2026; pgomez, habilitada, último inicio 10/04/2026; soporte, habilitada, 15/11/2026. Get-LocalGroupMember Administradores: CAJA-03\Administrador, CAJA-03\caja1, CAJA-03\mildred, CAJA-03\soporte. Nota de Recursos Humanos: Pedro Gómez (pgomez) dejó la cooperativa en abril de 2026; caja1 es la cuenta de la cajera; mildred es la gerente; soporte, el técnico.</desc>
+<rect width="820" height="612" fill="#FFFFFF"/>
+<rect x="0" y="0" width="820" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="820" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">CAJA-03 · cuentas locales</text>
+<text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Caso ficticio · Cooperativa Valle Verde, sucursal de Constanza</text>
+<rect x="20" y="86" width="780" height="492" rx="8" fill="#101826" stroke="#9AA7BB" stroke-width="1.2"/>
+<rect x="21" y="87" width="778" height="38" rx="7" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="36" y="106.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Windows PowerShell</text>
+<line x1="708" y1="106" x2="718" y2="106" stroke="#0F1B2D" stroke-width="1.4"/>
+<rect x="736" y="100" width="11" height="11" rx="1" fill="none" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="766" y1="100" x2="777" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<line x1="777" y1="100" x2="766" y2="111" stroke="#0F1B2D" stroke-width="1.4"/>
+<text x="36.0" y="148.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\&gt; Get-LocalUser | Select-Object Name, Enabled, LastLogon</text>
+<text x="36.0" y="169.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="190.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Name           Enabled LastLogon</text>
+<text x="36.0" y="211.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">----           ------- ---------</text>
+<text x="36.0" y="232.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Administrador  False</text>
+<text x="36.0" y="253.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">caja1          True    30/11/2026 8:02:11 a. m.</text>
+<text x="36.0" y="274.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">DefaultAccount False</text>
+<text x="36.0" y="295.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Invitado       True    02/11/2026 9:47:30 p. m.</text>
+<text x="36.0" y="316.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">mildred        True    28/11/2026 4:15:09 p. m.</text>
+<text x="36.0" y="337.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">pgomez         True    10/04/2026 5:58:44 p. m.</text>
+<text x="36.0" y="358.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">soporte        True    15/11/2026 10:21:37 a. m.</text>
+<text x="36.0" y="379.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="400.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#8FD3FF" text-anchor="start" dominant-baseline="middle">PS C:\&gt; Get-LocalGroupMember Administradores | Select-Object Name</text>
+<text x="36.0" y="421.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle"></text>
+<text x="36.0" y="442.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">Name</text>
+<text x="36.0" y="463.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">----</text>
+<text x="36.0" y="484.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">CAJA-03\Administrador</text>
+<text x="36.0" y="505.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">CAJA-03\caja1</text>
+<text x="36.0" y="526.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">CAJA-03\mildred</text>
+<text x="36.0" y="547.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13.5" font-weight="normal" fill="#E6EDF5" text-anchor="start" dominant-baseline="middle">CAJA-03\soporte</text>
+<text x="804" y="600.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+</svg>
