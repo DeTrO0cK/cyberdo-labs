@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 476" width="880" height="476" role="img" aria-labelledby="t d">
 <title id="t">Anatomía de un script de Bash</title>
 <desc id="d">Un script de ejemplo, línea por línea: el shebang indica el intérprete; un comentario explica; una variable guarda el primer argumento; un if comprueba si falta y sale con código 1; un for repite un comando por cada elemento; y exit 0 indica que todo salió bien. Se le da permiso con chmod +x y se ejecuta con ./script.sh argumento.</desc>
-<rect width="880" height="460" fill="#FFFFFF"/>
+<rect width="880" height="476" fill="#FFFFFF"/>
 <rect x="0" y="0" width="880" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
 <rect x="0" y="6" width="880" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Anatomía de un script</text>
@@ -18,24 +18,24 @@
 <text x="68" y="325.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#E8EEF7" text-anchor="start" dominant-baseline="middle">echo "Revisando $objetivo.$n"</text>
 <text x="50" y="350.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#E8EEF7" text-anchor="start" dominant-baseline="middle">done</text>
 <text x="50" y="375.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="normal" fill="#E8EEF7" text-anchor="start" dominant-baseline="middle">exit 0</text>
-<defs><marker id="m39304925" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
-<line x1="505" y1="120" x2="545" y2="120" stroke="#CE1126" stroke-width="2" marker-end="url(#m39304925)"/>
+<defs><marker id="m95382978" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="505" y1="120" x2="545" y2="120" stroke="#CE1126" stroke-width="2" marker-end="url(#m95382978)"/>
 <text x="552" y="125.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">Shebang: qué intérprete lo ejecuta</text>
-<defs><marker id="m48018122" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6FB5"/></marker></defs>
-<line x1="505" y1="170" x2="545" y2="170" stroke="#2F6FB5" stroke-width="2" marker-end="url(#m48018122)"/>
+<defs><marker id="m99785066" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6FB5"/></marker></defs>
+<line x1="505" y1="170" x2="545" y2="170" stroke="#2F6FB5" stroke-width="2" marker-end="url(#m99785066)"/>
 <text x="552" y="175.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#2F6FB5" text-anchor="start" dominant-baseline="middle">Variable: $1 es el primer argumento</text>
-<defs><marker id="m47933524" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="505" y1="195" x2="545" y2="195" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m47933524)"/>
+<defs><marker id="m25264018" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="505" y1="195" x2="545" y2="195" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m25264018)"/>
 <text x="552" y="200.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E8E5A" text-anchor="start" dominant-baseline="middle">if: decide; [ -z ] = «está vacío»</text>
-<defs><marker id="m35177183" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
-<line x1="505" y1="245" x2="545" y2="245" stroke="#CE1126" stroke-width="2" marker-end="url(#m35177183)"/>
+<defs><marker id="m95595661" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="505" y1="245" x2="545" y2="245" stroke="#CE1126" stroke-width="2" marker-end="url(#m95595661)"/>
 <text x="552" y="250.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">exit 1: terminó con error</text>
-<defs><marker id="m26441543" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2B134"/></marker></defs>
-<line x1="505" y1="295" x2="545" y2="295" stroke="#F2B134" stroke-width="2" marker-end="url(#m26441543)"/>
+<defs><marker id="m88566482" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2B134"/></marker></defs>
+<line x1="505" y1="295" x2="545" y2="295" stroke="#F2B134" stroke-width="2" marker-end="url(#m88566482)"/>
 <text x="552" y="300.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#F2B134" text-anchor="start" dominant-baseline="middle">for: repite por cada elemento</text>
-<defs><marker id="m22057799" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="505" y1="370" x2="545" y2="370" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m22057799)"/>
+<defs><marker id="m39640823" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="505" y1="370" x2="545" y2="370" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m39640823)"/>
 <text x="552" y="375.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#1E8E5A" text-anchor="start" dominant-baseline="middle">exit 0: todo bien ($? lo muestra)</text>
 <text x="265" y="422.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">chmod +x script.sh   ·   ./script.sh 10.0.0</text>
-<text x="860" y="446.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+<text x="860" y="464.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
 </svg>

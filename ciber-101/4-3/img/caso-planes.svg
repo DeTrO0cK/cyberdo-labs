@@ -1,26 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1163 258" width="1163" height="258" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 276" width="900" height="276" role="img" aria-labelledby="t d">
 <title id="t">Planes de copias de seguridad de cuatro negocios</title>
 <desc id="d">Cuatro planes. A: original en el servidor, una copia en un disco USB siempre conectado al servidor y otra copia en otra carpeta del mismo servidor. B: original en la computadora, copia diaria en un NAS de la oficina y copia semanal cifrada en un servicio en la nube. C: original en la computadora y una carpeta sincronizada con la nube, que copia al instante todos los cambios y borrados. D: original en el servidor, copia diaria en un disco externo que se desconecta y se guarda en la caja fuerte, y copia semanal en otro disco que la dueña se lleva a su casa.</desc>
-<rect width="1163" height="258" fill="#FFFFFF"/>
-<rect x="0" y="0" width="1163" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
-<rect x="0" y="6" width="1163" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
+<rect width="900" height="276" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
+<rect x="0" y="6" width="900" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">¿Quién cumple la regla 3-2-1?</text>
 <text x="30" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Cuatro negocios ficticios</text>
-<rect x="20" y="86" width="1123.6" height="34" rx="6" fill="#002D62" stroke="none" stroke-width="2"/>
+<rect x="20" y="86" width="860" height="34" rx="6" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="32" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Plan</text>
-<text x="248.0" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Dónde están los datos</text>
-<rect x="20" y="120" width="1123.6" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="262" y="103.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="start" dominant-baseline="middle">Dónde están los datos</text>
+<rect x="20" y="120" width="860" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
 <text x="32" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">A · Farmacia Ozama</text>
-<text x="248.0" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Servidor + disco USB siempre conectado al servidor + otra carpeta del mismo servidor</text>
-<rect x="20" y="147" width="1123.6" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="262" y="134.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Servidor + disco USB siempre conectado al servidor + otra carpeta del mismo servidor</text>
+<rect x="20" y="147" width="860" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
 <text x="32" y="161.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">B · Óptica Cibao</text>
-<text x="248.0" y="161.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Computadora + copia diaria en un NAS de la oficina + copia semanal cifrada en la nube</text>
-<rect x="20" y="174" width="1123.6" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
+<text x="262" y="161.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Computadora + copia diaria en un NAS de la oficina + copia semanal cifrada en la nube</text>
+<rect x="20" y="174" width="860" height="27" rx="0" fill="#EEF2F8" stroke="none" stroke-width="2"/>
 <text x="32" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">C · Taller Hermanos Díaz</text>
-<text x="248.0" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Computadora + carpeta sincronizada con la nube (copia al instante cambios y borrados)</text>
-<rect x="20" y="201" width="1123.6" height="27" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="262" y="188.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Computadora + carpeta sincronizada con la nube (copia al instante cambios y borrados)</text>
+<rect x="20" y="201" width="860" height="45" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/>
 <text x="32" y="215.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">D · Consultorio Dra. Peña</text>
-<text x="248.0" y="215.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Servidor + disco externo diario que se desconecta y va a la caja fuerte + disco semanal que la dueña lleva a su casa</text>
-<rect x="20" y="86" width="1123.6" height="142" rx="6" fill="none" stroke="#C9D3E3" stroke-width="1"/>
-<text x="1147" y="246.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+<text x="262" y="215.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Servidor + disco externo diario que se desconecta y va a la caja fuerte + disco semanal</text>
+<text x="262" y="233.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">que la dueña lleva a su casa</text>
+<rect x="20" y="86" width="860" height="160" rx="6" fill="none" stroke="#C9D3E3" stroke-width="1"/>
+<text x="884" y="264.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
 </svg>

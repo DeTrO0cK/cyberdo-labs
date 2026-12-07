@@ -28,20 +28,20 @@
 <text x="170.0" y="416.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">cables, señales</text>
 <rect x="540" y="96" width="280" height="138" rx="6" fill="#2F6FB5" stroke="none" stroke-width="2"/>
 <text x="680.0" y="165.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Aplicación</text>
-<defs><marker id="m45319059" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
-<line x1="306" y1="165.0" x2="534" y2="165.0" stroke="#5A6B85" stroke-width="2" marker-end="url(#m45319059)"/>
+<defs><marker id="m4437986" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
+<line x1="306" y1="165.0" x2="534" y2="165.0" stroke="#5A6B85" stroke-width="2" marker-end="url(#m4437986)"/>
 <rect x="540" y="240" width="280" height="42" rx="6" fill="#1E8E5A" stroke="none" stroke-width="2"/>
 <text x="680.0" y="261.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Transporte</text>
-<defs><marker id="m16861031" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
-<line x1="306" y1="261.0" x2="534" y2="261.0" stroke="#5A6B85" stroke-width="2" marker-end="url(#m16861031)"/>
+<defs><marker id="m10836783" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
+<line x1="306" y1="261.0" x2="534" y2="261.0" stroke="#5A6B85" stroke-width="2" marker-end="url(#m10836783)"/>
 <rect x="540" y="288" width="280" height="42" rx="6" fill="#F2B134" stroke="none" stroke-width="2"/>
 <text x="680.0" y="309.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Internet</text>
-<defs><marker id="m29607152" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
-<line x1="306" y1="309.0" x2="534" y2="309.0" stroke="#5A6B85" stroke-width="2" marker-end="url(#m29607152)"/>
+<defs><marker id="m88726079" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
+<line x1="306" y1="309.0" x2="534" y2="309.0" stroke="#5A6B85" stroke-width="2" marker-end="url(#m88726079)"/>
 <rect x="540" y="336" width="280" height="90" rx="6" fill="#CE1126" stroke="none" stroke-width="2"/>
 <text x="680.0" y="381.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Acceso a la red</text>
-<defs><marker id="m64526994" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
-<line x1="306" y1="381.0" x2="534" y2="381.0" stroke="#5A6B85" stroke-width="2" marker-end="url(#m64526994)"/>
+<defs><marker id="m70551242" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
+<line x1="306" y1="381.0" x2="534" y2="381.0" stroke="#5A6B85" stroke-width="2" marker-end="url(#m70551242)"/>
 <text x="170" y="452.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">OSI</text>
 <text x="680" y="452.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">TCP/IP</text>
 <text x="840" y="486.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Redes para Ciberseguridad</text>

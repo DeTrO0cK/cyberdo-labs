@@ -20,29 +20,29 @@
 <text x="755.0" y="127.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">servidor</text>
 <line x1="535" y1="144" x2="535" y2="350" stroke="#B8C4D6" stroke-width="2" stroke-dasharray="5 4"/>
 <line x1="755" y1="144" x2="755" y2="350" stroke="#B8C4D6" stroke-width="2" stroke-dasharray="5 4"/>
-<defs><marker id="m32053686" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
-<line x1="105" y1="172" x2="317" y2="172" stroke="#002D62" stroke-width="2.2" marker-end="url(#m32053686)"/>
+<defs><marker id="m91806964" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="105" y1="172" x2="317" y2="172" stroke="#002D62" stroke-width="2.2" marker-end="url(#m91806964)"/>
 <text x="215" y="162.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">SYN</text>
-<defs><marker id="m11826352" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
-<line x1="325" y1="208" x2="113" y2="208" stroke="#002D62" stroke-width="2.2" marker-end="url(#m11826352)"/>
+<defs><marker id="m52073074" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="325" y1="208" x2="113" y2="208" stroke="#002D62" stroke-width="2.2" marker-end="url(#m52073074)"/>
 <text x="215" y="198.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">SYN-ACK</text>
-<defs><marker id="m70977605" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
-<line x1="105" y1="244" x2="317" y2="244" stroke="#002D62" stroke-width="2.2" marker-end="url(#m70977605)"/>
+<defs><marker id="m78820733" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="105" y1="244" x2="317" y2="244" stroke="#002D62" stroke-width="2.2" marker-end="url(#m78820733)"/>
 <text x="215" y="234.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">ACK</text>
-<defs><marker id="m83397684" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="105" y1="280" x2="317" y2="280" stroke="#1E8E5A" stroke-width="2.2" marker-end="url(#m83397684)"/>
+<defs><marker id="m16266735" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="105" y1="280" x2="317" y2="280" stroke="#1E8E5A" stroke-width="2.2" marker-end="url(#m16266735)"/>
 <text x="215" y="270.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">datos</text>
-<defs><marker id="m70219259" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
-<line x1="325" y1="316" x2="113" y2="316" stroke="#5A6B85" stroke-width="2.2" marker-end="url(#m70219259)"/>
+<defs><marker id="m29338186" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
+<line x1="325" y1="316" x2="113" y2="316" stroke="#5A6B85" stroke-width="2.2" marker-end="url(#m29338186)"/>
 <text x="215" y="306.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">ACK</text>
-<defs><marker id="m61971140" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="535" y1="172" x2="747" y2="172" stroke="#1E8E5A" stroke-width="2.2" marker-end="url(#m61971140)"/>
+<defs><marker id="m10472063" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="535" y1="172" x2="747" y2="172" stroke="#1E8E5A" stroke-width="2.2" marker-end="url(#m10472063)"/>
 <text x="645" y="162.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">datos</text>
-<defs><marker id="m75611253" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="535" y1="208" x2="747" y2="208" stroke="#1E8E5A" stroke-width="2.2" marker-end="url(#m75611253)"/>
+<defs><marker id="m91519696" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="535" y1="208" x2="747" y2="208" stroke="#1E8E5A" stroke-width="2.2" marker-end="url(#m91519696)"/>
 <text x="645" y="198.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">datos</text>
-<defs><marker id="m36762019" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="535" y1="244" x2="747" y2="244" stroke="#1E8E5A" stroke-width="2.2" marker-end="url(#m36762019)"/>
+<defs><marker id="m86433695" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="535" y1="244" x2="747" y2="244" stroke="#1E8E5A" stroke-width="2.2" marker-end="url(#m86433695)"/>
 <text x="645" y="234.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">datos</text>
 <text x="645" y="300.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">sin saludo · sin confirmación</text>
 <text x="645" y="322.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">DNS, DHCP, voz, video, juegos</text>

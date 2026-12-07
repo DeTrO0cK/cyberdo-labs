@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 416" width="880" height="416" role="img" aria-labelledby="t d">
 <title id="t">Autenticación SSH con claves</title>
 <desc id="d">En tu equipo, ssh-keygen crea un par de claves: la privada se queda contigo con permisos 600 y la pública se copia al servidor, en ~/.ssh/authorized_keys. Al conectar, el servidor comprueba que tienes la privada sin que esta viaje nunca por la red.</desc>
-<rect width="880" height="400" fill="#FFFFFF"/>
+<rect width="880" height="416" fill="#FFFFFF"/>
 <rect x="0" y="0" width="880" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
 <rect x="0" y="6" width="880" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">SSH con claves: la privada nunca sale de tu equipo</text>
@@ -20,15 +20,15 @@
 <rect x="545" y="190" width="280" height="70" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
 <text x="685.0" y="216.8" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">~/.ssh/authorized_keys</text>
 <text x="685.0" y="236.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">claves públicas autorizadas (600)</text>
-<defs><marker id="m60366941" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="340" y1="248" x2="540" y2="225" stroke="#1E8E5A" stroke-width="2.5" marker-end="url(#m60366941)"/>
+<defs><marker id="m28828088" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="340" y1="248" x2="540" y2="225" stroke="#1E8E5A" stroke-width="2.5" marker-end="url(#m28828088)"/>
 <text x="440" y="270.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">se copia 1 vez</text>
 <text x="440" y="288.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">(ssh-copy-id)</text>
-<defs><marker id="m56802158" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
-<line x1="360" y1="160" x2="515" y2="160" stroke="#002D62" stroke-width="2.5" marker-end="url(#m56802158)"/>
-<defs><marker id="m24418298" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
-<line x1="515" y1="172" x2="360" y2="172" stroke="#002D62" stroke-width="2.5" marker-end="url(#m24418298)"/>
+<defs><marker id="m88457258" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="360" y1="160" x2="515" y2="160" stroke="#002D62" stroke-width="2.5" marker-end="url(#m88457258)"/>
+<defs><marker id="m92763198" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="515" y1="172" x2="360" y2="172" stroke="#002D62" stroke-width="2.5" marker-end="url(#m92763198)"/>
 <text x="440" y="148.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">reto / firma</text>
 <text x="450" y="372.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">ssh usuario@servidor   ·   scp archivo usuario@servidor:ruta   ·   puerto distinto: -p 2220</text>
-<text x="860" y="386.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+<text x="860" y="404.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
 </svg>

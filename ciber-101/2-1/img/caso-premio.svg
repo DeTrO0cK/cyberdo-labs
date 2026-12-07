@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 726" width="520" height="726" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 707" width="520" height="707" role="img" aria-labelledby="t d">
 <title id="t">Chat del falso premio de Supermercados La Cosecha</title>
 <desc id="d">Conversación de un número desconocido con cinco frases numeradas. 1: ¡Felicidades! Su número fue seleccionado para ganar una nevera y RD$25,000. 2: Le escribe el Lic. Manuel Herrera, gerente regional del Departamento Legal de La Cosecha. 3: Ya 47 clientes de su sector reclamaron su premio esta semana. 4: Solo tiene 30 minutos para reclamarlo; después se le asigna a otro ganador. 5: Si no paga el impuesto de RD$1,500, su cédula quedará reportada y podría tener problemas legales.</desc>
-<rect width="520" height="726" fill="#FFFFFF"/>
-<rect x="1" y="1" width="518" height="724" rx="18" fill="#EFEAE2" stroke="#C9D3E3" stroke-width="2"/>
+<rect width="520" height="707" fill="#FFFFFF"/>
+<rect x="1" y="1" width="518" height="705" rx="18" fill="#EFEAE2" stroke="#C9D3E3" stroke-width="2"/>
 <rect x="1" y="1" width="518" height="66" rx="18" fill="#002D62" stroke="none" stroke-width="2"/>
 <rect x="1" y="50" width="518" height="17" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <circle cx="40" cy="34" r="19" fill="#C9D3E3" stroke="none" stroke-width="2"/>
@@ -12,33 +12,32 @@
 <text x="496" y="34.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D3E3" text-anchor="end" dominant-baseline="middle">Mensajes</text>
 <rect x="126.19999999999999" y="92" width="267.6" height="30" rx="8" fill="#FFF4D6" stroke="none" stroke-width="2"/>
 <text x="260.0" y="106.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#7A5600" text-anchor="middle" dominant-baseline="middle">Este número no está en tus contactos</text>
-<rect x="20" y="134" width="363.0" height="87" rx="12" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<text x="34" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">① ¡Felicidades! Su número fue seleccionado en</text>
-<text x="34" y="171.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">el sorteo aniversario para ganar una nevera y</text>
+<rect x="20" y="134" width="344.43999999999994" height="87" rx="12" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="34" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">① ¡Felicidades! Su número fue seleccionado en el</text>
+<text x="34" y="171.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">sorteo aniversario para ganar una nevera y</text>
 <text x="34" y="190.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">RD$25,000</text>
-<text x="373.0" y="211.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">11:02</text>
-<rect x="20" y="231" width="355.6" height="87" rx="12" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="354.43999999999994" y="211.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">11:02</text>
+<rect x="20" y="231" width="364.3199999999998" height="87" rx="12" fill="#FFFFFF" stroke="none" stroke-width="2"/>
 <text x="34" y="249.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">② Le escribe el Lic. Manuel Herrera, gerente</text>
-<text x="34" y="268.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">regional del Departamento Legal de</text>
-<text x="34" y="287.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Supermercados La Cosecha</text>
-<text x="365.6" y="308.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">11:02</text>
-<rect x="20" y="328" width="348.2" height="68" rx="12" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<text x="34" y="346.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">③ Ya 47 clientes de su sector reclamaron su</text>
-<text x="34" y="365.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">premio esta semana</text>
-<text x="358.2" y="386.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">11:03</text>
-<rect x="218.39999999999998" y="406" width="281.6" height="49" rx="12" fill="#DCEFD9" stroke="none" stroke-width="2"/>
-<text x="232.39999999999998" y="424.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">¿En serio? Yo no participé en nada</text>
+<text x="34" y="268.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">regional del Departamento Legal de Supermercados</text>
+<text x="34" y="287.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">La Cosecha</text>
+<text x="374.3199999999998" y="308.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">11:02</text>
+<rect x="20" y="328" width="363.19999999999993" height="68" rx="12" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="34" y="346.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">③ Ya 47 clientes de su sector reclamaron su premio</text>
+<text x="34" y="365.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">esta semana</text>
+<text x="373.19999999999993" y="386.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">11:03</text>
+<rect x="245.16000000000003" y="406" width="254.83999999999997" height="49" rx="12" fill="#DCEFD9" stroke="none" stroke-width="2"/>
+<text x="259.16" y="424.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">¿En serio? Yo no participé en nada</text>
 <text x="490.0" y="445.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">11:05</text>
-<rect x="20" y="465" width="326.0" height="68" rx="12" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<text x="34" y="483.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">④ Solo tiene 30 minutos para reclamarlo;</text>
-<text x="34" y="502.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">después se le asigna a otro ganador</text>
-<text x="336.0" y="523.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">11:05</text>
-<rect x="20" y="543" width="355.6" height="87" rx="12" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<text x="34" y="561.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">⑤ Si no paga hoy el impuesto de RD$1,500, su</text>
-<text x="34" y="580.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">cédula quedará reportada y podría tener</text>
-<text x="34" y="599.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">problemas legales</text>
-<text x="365.6" y="620.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">11:06</text>
-<rect x="14" y="660" width="492" height="36" rx="18" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1"/>
-<text x="34" y="678.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Escribe un mensaje</text>
-<text x="504" y="714.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
+<rect x="20" y="465" width="367.3999999999999" height="68" rx="12" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="34" y="483.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">④ Solo tiene 30 minutos para reclamarlo; después se</text>
+<text x="34" y="502.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">le asigna a otro ganador</text>
+<text x="377.3999999999999" y="523.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">11:05</text>
+<rect x="20" y="543" width="365.7199999999999" height="68" rx="12" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="34" y="561.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">⑤ Si no paga hoy el impuesto de RD$1,500, su cédula</text>
+<text x="34" y="580.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">quedará reportada y podría tener problemas legales</text>
+<text x="375.7199999999999" y="601.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">11:06</text>
+<rect x="14" y="641" width="492" height="36" rx="18" fill="#FFFFFF" stroke="#C9D3E3" stroke-width="1"/>
+<text x="34" y="659.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Escribe un mensaje</text>
+<text x="504" y="695.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle" font-style="italic">Evidencia ficticia creada para el curso · CYBERDO RD</text>
 </svg>

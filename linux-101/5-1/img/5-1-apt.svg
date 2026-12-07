@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 416" width="880" height="416" role="img" aria-labelledby="t d">
 <title id="t">Cómo funciona apt</title>
 <desc id="d">Los repositorios de Ubuntu guardan los paquetes firmados. sudo apt update descarga la lista de lo disponible; sudo apt install instala un paquete y sus dependencias; sudo apt upgrade aplica las actualizaciones; apt remove quita el programa y apt purge también su configuración; apt autoremove limpia dependencias que ya nadie usa.</desc>
-<rect width="880" height="400" fill="#FFFFFF"/>
+<rect width="880" height="416" fill="#FFFFFF"/>
 <rect x="0" y="0" width="880" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
 <rect x="0" y="6" width="880" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Paquetes con apt</text>
@@ -11,29 +11,29 @@
 <text x="135" y="172.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">archive.ubuntu.com</text>
 <text x="135" y="192.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">security.ubuntu.com</text>
 <text x="135" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#F2B134" text-anchor="middle" dominant-baseline="middle">paquetes firmados</text>
-<defs><marker id="m72212235" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
-<line x1="245" y1="175" x2="340" y2="175" stroke="#002D62" stroke-width="2.5" marker-end="url(#m72212235)"/>
+<defs><marker id="m49780276" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="245" y1="175" x2="340" y2="175" stroke="#002D62" stroke-width="2.5" marker-end="url(#m49780276)"/>
 <text x="292.5" y="163.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">apt update</text>
 <rect x="345" y="135" width="180" height="80" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
 <text x="435.0" y="166.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Lista local</text>
 <text x="435.0" y="187.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#002D62" text-anchor="middle" dominant-baseline="middle">qué hay y en qué versión</text>
-<defs><marker id="m3601401" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="530" y1="175" x2="600" y2="118" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m3601401)"/>
+<defs><marker id="m80931895" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="530" y1="175" x2="600" y2="118" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m80931895)"/>
 <rect x="605" y="96" width="250" height="44" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
 <text x="730.0" y="118.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">apt install pkg</text>
 <text x="730" y="156.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">instala con sus dependencias</text>
-<defs><marker id="m28073579" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6FB5"/></marker></defs>
-<line x1="530" y1="175" x2="600" y2="188" stroke="#2F6FB5" stroke-width="2" marker-end="url(#m28073579)"/>
+<defs><marker id="m79840523" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6FB5"/></marker></defs>
+<line x1="530" y1="175" x2="600" y2="188" stroke="#2F6FB5" stroke-width="2" marker-end="url(#m79840523)"/>
 <rect x="605" y="166" width="250" height="44" rx="10" fill="#2F6FB5" stroke="none" stroke-width="2"/>
 <text x="730.0" y="188.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">apt upgrade</text>
 <text x="730" y="226.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">aplica las actualizaciones</text>
-<defs><marker id="m46152601" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2B134"/></marker></defs>
-<line x1="530" y1="175" x2="600" y2="258" stroke="#F2B134" stroke-width="2" marker-end="url(#m46152601)"/>
+<defs><marker id="m25523954" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2B134"/></marker></defs>
+<line x1="530" y1="175" x2="600" y2="258" stroke="#F2B134" stroke-width="2" marker-end="url(#m25523954)"/>
 <rect x="605" y="236" width="250" height="44" rx="10" fill="#F2B134" stroke="none" stroke-width="2"/>
 <text x="730.0" y="258.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">apt remove pkg</text>
 <text x="730" y="296.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">quita el programa (deja config)</text>
-<defs><marker id="m41433734" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
-<line x1="530" y1="175" x2="600" y2="328" stroke="#CE1126" stroke-width="2" marker-end="url(#m41433734)"/>
+<defs><marker id="m89339110" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="530" y1="175" x2="600" y2="328" stroke="#CE1126" stroke-width="2" marker-end="url(#m89339110)"/>
 <rect x="605" y="306" width="250" height="44" rx="10" fill="#CE1126" stroke="none" stroke-width="2"/>
 <text x="730.0" y="328.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">apt purge pkg</text>
 <text x="730" y="366.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">quita programa y configuración</text>
@@ -41,5 +41,5 @@
 <text x="278" y="304.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">Consultar sin cambiar nada</text>
 <text x="278" y="330.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">apt list --upgradable  ·  apt-cache policy pkg</text>
 <text x="278" y="354.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">apt show pkg  ·  dpkg -l  ·  dpkg -S /ruta</text>
-<text x="860" y="386.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+<text x="860" y="404.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
 </svg>

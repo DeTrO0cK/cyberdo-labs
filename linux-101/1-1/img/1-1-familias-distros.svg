@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 456" width="760" height="456" role="img" aria-labelledby="t d">
 <title id="t">Familias de distribuciones Linux</title>
 <desc id="d">Tres familias: Debian, de la que salen Ubuntu y Kali Linux; Red Hat, de la que salen Fedora, RHEL y Rocky Linux; y Arch Linux. En este curso usamos Ubuntu.</desc>
-<rect width="760" height="440" fill="#FFFFFF"/>
+<rect width="760" height="456" fill="#FFFFFF"/>
 <rect x="0" y="0" width="760" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
 <rect x="0" y="6" width="760" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Familias de distribuciones</text>
@@ -31,5 +31,5 @@
 <rect x="545" y="190" width="160" height="44" rx="10" fill="#EEF2F8" stroke="none" stroke-width="2"/>
 <text x="625.0" y="212.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Arch Linux</text>
 <text x="40" y="395.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">★ Ubuntu: la que verás en Killercoda y en la mayoría de servidores en la nube.</text>
-<text x="740" y="426.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+<text x="740" y="444.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
 </svg>

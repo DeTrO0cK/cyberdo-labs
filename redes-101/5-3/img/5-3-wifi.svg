@@ -15,10 +15,10 @@
 <rect x="540" y="200" width="300" height="60" rx="10" fill="#F2B134" stroke="none" stroke-width="2"/>
 <text x="690.0" y="221.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Ferreteria-Clientes</text>
 <text x="690.0" y="241.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">otra clave · ap_isolate=1</text>
-<defs><marker id="m33809942" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6FB5"/></marker></defs>
-<line x1="400" y1="152" x2="230" y2="196" stroke="#2F6FB5" stroke-width="3" marker-end="url(#m33809942)"/>
-<defs><marker id="m35612054" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2B134"/></marker></defs>
-<line x1="500" y1="152" x2="670" y2="196" stroke="#F2B134" stroke-width="3" marker-end="url(#m35612054)"/>
+<defs><marker id="m42917533" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6FB5"/></marker></defs>
+<line x1="400" y1="152" x2="230" y2="196" stroke="#2F6FB5" stroke-width="3" marker-end="url(#m42917533)"/>
+<defs><marker id="m363267" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2B134"/></marker></defs>
+<line x1="500" y1="152" x2="670" y2="196" stroke="#F2B134" stroke-width="3" marker-end="url(#m363267)"/>
 <rect x="60" y="300" width="300" height="50" rx="10" fill="#EEF2F8" stroke="#2F6FB5" stroke-width="2"/>
 <text x="210.0" y="325.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">br-oficina → caja, servidor</text>
 <rect x="540" y="300" width="300" height="50" rx="10" fill="#EEF2F8" stroke="#F2B134" stroke-width="2"/>

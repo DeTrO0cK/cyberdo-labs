@@ -9,30 +9,30 @@
 <rect x="30" y="100" width="200" height="54" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="130.0" y="119.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">caja</text>
 <text x="130.0" y="137.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">192.168.10.21:51544</text>
-<defs><marker id="m47192207" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
-<line x1="234" y1="127" x2="356" y2="190" stroke="#5A6B85" stroke-width="2" marker-end="url(#m47192207)"/>
-<defs><marker id="m80619878" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="544" y1="190" x2="666" y2="127" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m80619878)"/>
+<defs><marker id="m88073280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
+<line x1="234" y1="127" x2="356" y2="190" stroke="#5A6B85" stroke-width="2" marker-end="url(#m88073280)"/>
+<defs><marker id="m3815592" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="544" y1="190" x2="666" y2="127" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m3815592)"/>
 <rect x="670" y="100" width="200" height="54" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
 <text x="770.0" y="119.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">200.88.14.5</text>
 <text x="770.0" y="137.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">puerto 40001</text>
 <rect x="30" y="180" width="200" height="54" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="130.0" y="199.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">oficina</text>
 <text x="130.0" y="217.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">192.168.10.40:49822</text>
-<defs><marker id="m94447926" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
-<line x1="234" y1="207" x2="356" y2="190" stroke="#5A6B85" stroke-width="2" marker-end="url(#m94447926)"/>
-<defs><marker id="m63950274" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="544" y1="190" x2="666" y2="207" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m63950274)"/>
+<defs><marker id="m46433147" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
+<line x1="234" y1="207" x2="356" y2="190" stroke="#5A6B85" stroke-width="2" marker-end="url(#m46433147)"/>
+<defs><marker id="m96819325" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="544" y1="190" x2="666" y2="207" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m96819325)"/>
 <rect x="670" y="180" width="200" height="54" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
 <text x="770.0" y="199.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">200.88.14.5</text>
 <text x="770.0" y="217.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">puerto 40002</text>
 <rect x="30" y="260" width="200" height="54" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="130.0" y="279.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">laptop</text>
 <text x="130.0" y="297.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">192.168.10.77:55010</text>
-<defs><marker id="m77983422" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
-<line x1="234" y1="287" x2="356" y2="190" stroke="#5A6B85" stroke-width="2" marker-end="url(#m77983422)"/>
-<defs><marker id="m60142964" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="544" y1="190" x2="666" y2="287" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m60142964)"/>
+<defs><marker id="m37102349" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A6B85"/></marker></defs>
+<line x1="234" y1="287" x2="356" y2="190" stroke="#5A6B85" stroke-width="2" marker-end="url(#m37102349)"/>
+<defs><marker id="m41844810" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="544" y1="190" x2="666" y2="287" stroke="#1E8E5A" stroke-width="2" marker-end="url(#m41844810)"/>
 <rect x="670" y="260" width="200" height="54" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
 <text x="770.0" y="279.3" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">200.88.14.5</text>
 <text x="770.0" y="297.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">puerto 40003</text>

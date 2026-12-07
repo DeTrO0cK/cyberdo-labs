@@ -10,8 +10,8 @@
 <text x="105.0" y="135.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">recepción</text>
 <rect x="720" y="110" width="150" height="50" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="795.0" y="135.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">servidor</text>
-<defs><marker id="m34477497" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
-<line x1="184" y1="135" x2="716" y2="135" stroke="#CE1126" stroke-width="3" marker-end="url(#m34477497)"/>
+<defs><marker id="m26451104" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="184" y1="135" x2="716" y2="135" stroke="#CE1126" stroke-width="3" marker-end="url(#m26451104)"/>
 <text x="450" y="118.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#CE1126" text-anchor="middle" dominant-baseline="middle">usuario=ana&amp;clave=Mameyes1234!</text>
 <text x="105" y="98.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#CE1126" text-anchor="middle" dominant-baseline="middle">HTTP · puerto 80</text>
 <rect x="380" y="154" width="140" height="40" rx="6" fill="#EEF2F8" stroke="#CE1126" stroke-width="2"/>
@@ -22,8 +22,8 @@
 <text x="105.0" y="255.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">recepción</text>
 <rect x="720" y="230" width="150" height="50" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="795.0" y="255.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">servidor</text>
-<defs><marker id="m31448068" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
-<line x1="184" y1="255" x2="716" y2="255" stroke="#1E8E5A" stroke-width="3" marker-end="url(#m31448068)"/>
+<defs><marker id="m82947145" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1E8E5A"/></marker></defs>
+<line x1="184" y1="255" x2="716" y2="255" stroke="#1E8E5A" stroke-width="3" marker-end="url(#m82947145)"/>
 <text x="450" y="238.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">17 03 03 00 4a 9f c2 e1 7b …</text>
 <text x="105" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">HTTPS · puerto 443</text>
 <rect x="380" y="274" width="140" height="40" rx="6" fill="#EEF2F8" stroke="#1E8E5A" stroke-width="2"/>

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 486" width="760" height="486" role="img" aria-labelledby="t d">
 <title id="t">Las capas de un sistema Linux</title>
 <desc id="d">Pila de cuatro capas: abajo el hardware; encima el kernel Linux; encima la shell; arriba tú y tus aplicaciones. Cada capa solo habla con la de al lado.</desc>
-<rect width="760" height="470" fill="#FFFFFF"/>
+<rect width="760" height="486" fill="#FFFFFF"/>
 <rect x="0" y="0" width="760" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
 <rect x="0" y="6" width="760" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Las capas de un sistema Linux</text>
@@ -9,18 +9,18 @@
 <rect x="90" y="100" width="420" height="70" rx="10" fill="#EEF2F8" stroke="#002D62" stroke-width="2"/>
 <text x="300.0" y="125.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Tú y tus aplicaciones</text>
 <text x="300.0" y="148.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#002D62" text-anchor="middle" dominant-baseline="middle">navegador, editor, herramientas de seguridad</text>
-<defs><marker id="m8092635" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
-<line x1="300" y1="170" x2="300" y2="184" stroke="#CE1126" stroke-width="2" marker-end="url(#m8092635)"/>
+<defs><marker id="m84910359" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="300" y1="170" x2="300" y2="184" stroke="#CE1126" stroke-width="2" marker-end="url(#m84910359)"/>
 <rect x="90" y="184" width="420" height="70" rx="10" fill="#DCE6F5" stroke="none" stroke-width="2"/>
 <text x="300.0" y="209.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Shell (bash)</text>
 <text x="300.0" y="232.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#002D62" text-anchor="middle" dominant-baseline="middle">traduce lo que escribes en órdenes</text>
-<defs><marker id="m97933313" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
-<line x1="300" y1="254" x2="300" y2="268" stroke="#CE1126" stroke-width="2" marker-end="url(#m97933313)"/>
+<defs><marker id="m18615309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="300" y1="254" x2="300" y2="268" stroke="#CE1126" stroke-width="2" marker-end="url(#m18615309)"/>
 <rect x="90" y="268" width="420" height="70" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="300.0" y="293.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Kernel Linux</text>
 <text x="300.0" y="316.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">reparte CPU, memoria, discos y red</text>
-<defs><marker id="m66850435" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
-<line x1="300" y1="338" x2="300" y2="352" stroke="#CE1126" stroke-width="2" marker-end="url(#m66850435)"/>
+<defs><marker id="m26152559" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="300" y1="338" x2="300" y2="352" stroke="#CE1126" stroke-width="2" marker-end="url(#m26152559)"/>
 <rect x="90" y="352" width="420" height="70" rx="10" fill="#0F1B2D" stroke="none" stroke-width="2"/>
 <text x="300.0" y="377.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Hardware</text>
 <text x="300.0" y="400.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">procesador, memoria, disco, tarjeta de red</text>
@@ -33,5 +33,5 @@
 <text x="635" y="272.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">+ programas elegidos</text>
 <text x="635" y="320.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Todas comparten</text>
 <text x="635" y="340.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">el mismo kernel.</text>
-<text x="740" y="456.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+<text x="740" y="474.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
 </svg>

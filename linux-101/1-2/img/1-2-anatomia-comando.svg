@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" width="760" height="346" role="img" aria-labelledby="t d">
 <title id="t">Anatomía de un comando</title>
 <desc id="d">El comando ls -la /etc dividido en tres partes: ls es el comando (qué hacer), -la son las opciones (cómo hacerlo) y /etc es el argumento (sobre qué).</desc>
-<rect width="760" height="330" fill="#FFFFFF"/>
+<rect width="760" height="346" fill="#FFFFFF"/>
 <rect x="0" y="0" width="760" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
 <rect x="0" y="6" width="760" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Anatomía de un comando</text>
@@ -11,20 +11,20 @@
 <text x="235.0" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="32" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">ls</text>
 <text x="345.0" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="32" font-weight="bold" fill="#F2B134" text-anchor="middle" dominant-baseline="middle">-la</text>
 <text x="490.0" y="145.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="32" font-weight="bold" fill="#8AB4F8" text-anchor="middle" dominant-baseline="middle">/etc</text>
-<defs><marker id="m69442327" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
-<line x1="235" y1="185" x2="235" y2="222" stroke="#002D62" stroke-width="2.5" marker-end="url(#m69442327)"/>
+<defs><marker id="m42514831" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="235" y1="185" x2="235" y2="222" stroke="#002D62" stroke-width="2.5" marker-end="url(#m42514831)"/>
 <text x="235" y="240.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Comando</text>
 <text x="235" y="274.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">¿qué hacer?</text>
 <text x="235" y="289.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">(listar)</text>
-<defs><marker id="m30696262" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B8860B"/></marker></defs>
-<line x1="345" y1="185" x2="345" y2="222" stroke="#B8860B" stroke-width="2.5" marker-end="url(#m30696262)"/>
+<defs><marker id="m17669795" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B8860B"/></marker></defs>
+<line x1="345" y1="185" x2="345" y2="222" stroke="#B8860B" stroke-width="2.5" marker-end="url(#m17669795)"/>
 <text x="345" y="240.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#B8860B" text-anchor="middle" dominant-baseline="middle">Opciones</text>
 <text x="345" y="274.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">¿cómo hacerlo?</text>
 <text x="345" y="289.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">(-l detalle, -a ocultos)</text>
-<defs><marker id="m4423122" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6FB5"/></marker></defs>
-<line x1="490" y1="185" x2="490" y2="222" stroke="#2F6FB5" stroke-width="2.5" marker-end="url(#m4423122)"/>
+<defs><marker id="m11671126" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F6FB5"/></marker></defs>
+<line x1="490" y1="185" x2="490" y2="222" stroke="#2F6FB5" stroke-width="2.5" marker-end="url(#m11671126)"/>
 <text x="490" y="240.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="bold" fill="#2F6FB5" text-anchor="middle" dominant-baseline="middle">Argumento</text>
 <text x="490" y="274.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">¿sobre qué?</text>
 <text x="490" y="289.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">(la carpeta /etc)</text>
-<text x="740" y="316.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+<text x="740" y="334.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
 </svg>

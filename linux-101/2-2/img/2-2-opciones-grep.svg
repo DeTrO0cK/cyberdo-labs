@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 436" width="820" height="436" role="img" aria-labelledby="t d">
 <title id="t">Las cinco opciones esenciales de grep</title>
 <desc id="d">Tarjetas con las opciones de grep: -i ignora mayúsculas, -r busca en carpetas completas, -n muestra el número de línea, -v invierte la búsqueda y muestra lo que no coincide, -c cuenta las líneas que coinciden.</desc>
-<rect width="820" height="420" fill="#FFFFFF"/>
+<rect width="820" height="436" fill="#FFFFFF"/>
 <rect x="0" y="0" width="820" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
 <rect x="0" y="6" width="820" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">grep: las cinco opciones esenciales</text>
@@ -49,5 +49,5 @@
 <text x="716" y="269.2" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="12" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">auth.log</text>
 <text x="716" y="320.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="bold" fill="#1E8E5A" text-anchor="middle" dominant-baseline="middle">312</text>
 <text x="410" y="392.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Se combinan: grep -rni 'clave' notas/  busca en todas las notas, sin importar mayúsculas, con número de línea.</text>
-<text x="800" y="406.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+<text x="800" y="424.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
 </svg>

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 436" width="860" height="436" role="img" aria-labelledby="t d">
 <title id="t">Árbol de procesos y señales</title>
 <desc id="d">A la izquierda, el árbol de procesos: systemd con PID 1 es el padre de todo; de él cuelgan sshd y otros servicios; de sshd, tu bash; de bash, los comandos que lanzas. A la derecha, las señales: 15 SIGTERM pide terminar (la de kill por defecto), 9 SIGKILL obliga a terminar, 2 SIGINT es Ctrl+C y Ctrl+Z pausa un proceso.</desc>
-<rect width="860" height="420" fill="#FFFFFF"/>
+<rect width="860" height="436" fill="#FFFFFF"/>
 <rect x="0" y="0" width="860" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
 <rect x="0" y="6" width="860" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Procesos y señales</text>
@@ -46,5 +46,5 @@
 <text x="462" y="320.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">SIGTSTP</text>
 <text x="462" y="343.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Ctrl+Z: pausa (luego fg o bg)</text>
 <text x="390" y="385.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">Primero 15; solo si no responde, 9.</text>
-<text x="840" y="406.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+<text x="840" y="424.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
 </svg>

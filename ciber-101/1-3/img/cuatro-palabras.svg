@@ -15,12 +15,12 @@
 <rect x="640" y="110" width="230" height="90" rx="10" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="755.0" y="145.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Activo</text>
 <text x="755.0" y="168.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Lo que tiene valor</text>
-<defs><marker id="m69403030" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F1B2D"/></marker></defs>
-<line x1="262" y1="155" x2="332" y2="155" stroke="#0F1B2D" stroke-width="2.5" marker-end="url(#m69403030)"/>
-<text x="297.0" y="143.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">aprovecha</text>
-<defs><marker id="m55477404" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F1B2D"/></marker></defs>
-<line x1="567" y1="155" x2="637" y2="155" stroke="#0F1B2D" stroke-width="2.5" marker-end="url(#m55477404)"/>
-<text x="602.0" y="143.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">para dañar</text>
+<defs><marker id="m2658645" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F1B2D"/></marker></defs>
+<line x1="262" y1="155" x2="332" y2="155" stroke="#0F1B2D" stroke-width="2.5" marker-end="url(#m2658645)"/>
+<text x="297.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">aprovecha</text>
+<defs><marker id="m83415729" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F1B2D"/></marker></defs>
+<line x1="567" y1="155" x2="637" y2="155" stroke="#0F1B2D" stroke-width="2.5" marker-end="url(#m83415729)"/>
+<text x="602.0" y="140.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">para dañar</text>
 <text x="145" y="225.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Ej.: un estafador</text>
 <text x="450" y="225.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Ej.: la clave en la pared</text>
 <text x="755" y="225.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">Ej.: la cuenta del banco</text>

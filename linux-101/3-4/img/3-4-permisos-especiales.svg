@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 416" width="860" height="416" role="img" aria-labelledby="t d">
 <title id="t">Permisos especiales: SUID, SGID y sticky bit</title>
 <desc id="d">Tres tarjetas. SUID aparece como s en el lugar de la x del dueño: el programa se ejecuta con los permisos de su dueño, por ejemplo passwd. SGID aparece como s en la x del grupo: en una carpeta, lo nuevo hereda el grupo. Sticky bit aparece como t en la x de otros: en /tmp cada quien solo borra lo suyo.</desc>
-<rect width="860" height="400" fill="#FFFFFF"/>
+<rect width="860" height="416" fill="#FFFFFF"/>
 <rect x="0" y="0" width="860" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
 <rect x="0" y="6" width="860" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Permisos especiales</text>
@@ -36,5 +36,5 @@
 <text x="712" y="271.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="normal" fill="#0F1B2D" text-anchor="middle" dominant-baseline="middle">LO SUYO.</text>
 <text x="712" y="318.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">ej.: /tmp</text>
 <text x="712" y="348.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="middle" dominant-baseline="middle">+t · 1777</text>
-<text x="840" y="386.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+<text x="840" y="404.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
 </svg>

@@ -18,6 +18,6 @@
   <rect x="188" y="200" width="44" height="9" rx="4" fill="#F2B134"/><rect x="186" y="242" width="28" height="14" fill="#002D62"/><rect x="170" y="254" width="60" height="7" rx="3" fill="#002D62"/>
 <path d="M28 330 h344 l-18 26 l18 26 h-344 l18 -26 z" fill="#CE1126"/>
 <path d="M28 382 l26 -8 v8 z" fill="#8E0C1A"/><path d="M372 382 l-26 -8 v8 z" fill="#8E0C1A"/>
-<text x="200" y="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">COMANDANTE DE POWERSHELL</text>
+<text x="200" y="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="17.4" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">COMANDANTE DE POWERSHELL</text>
 <text x="200" y="374" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Módulo 3 · CMD y PowerShell</text>
 </svg>

@@ -15,7 +15,7 @@
 <text x="76" y="104.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">Banco Ámbar del Caribe</text>
 <text x="273.2" y="104.0" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="14" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">&lt;notificaciones@bancoambar-alertas.example&gt;</text>
 <text x="76" y="126.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="start" dominant-baseline="middle">Para: carmen.perez@correo.example</text>
-<text x="730" y="104.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">Hoy, 6:12 a. m.</text>
+<text x="730" y="126.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">Hoy, 6:12 a. m.</text>
 <rect x="30" y="138" width="700" height="28" rx="6" fill="#FFF4D6" stroke="#E8C468" stroke-width="1"/>
 <text x="44" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#7A5600" text-anchor="start" dominant-baseline="middle">Este mensaje viene de fuera de tu organización. Ten cuidado con los enlaces y los adjuntos.</text>
 <line x1="30" y1="182" x2="730" y2="182" stroke="#C9D3E3" stroke-width="1"/>

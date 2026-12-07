@@ -67,7 +67,7 @@
 <text x="615" y="490.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">5</text>
 <text x="100" y="126.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">5</text>
 <text x="395" y="515.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Probabilidad →</text>
-<text x="58" y="280.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Impacto ↑</text>
+<text x="48" y="280" transform="rotate(-90 48 280)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">Impacto →</text>
 <rect x="120" y="532" width="18" height="16" rx="3" fill="#CFEBD9" stroke="none" stroke-width="2"/>
 <text x="145" y="540.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="normal" fill="#0F1B2D" text-anchor="start" dominant-baseline="middle">1–4 bajo</text>
 <rect x="260" y="532" width="18" height="16" rx="3" fill="#FCEBB6" stroke="none" stroke-width="2"/>

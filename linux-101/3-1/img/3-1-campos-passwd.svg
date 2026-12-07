@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" width="860" height="430" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 446" width="860" height="446" role="img" aria-labelledby="t d">
 <title id="t">Los siete campos de /etc/passwd y los rangos de UID</title>
 <desc id="d">La línea ana:x:1001:1003:Ana Polanco:/home/ana:/bin/bash separada en siete campos: usuario, x (la contraseña está en /etc/shadow), UID, GID, comentario, carpeta personal y shell. Debajo, los rangos de UID: 0 es root, de 1 a 999 cuentas del sistema y de 1000 en adelante personas.</desc>
-<rect width="860" height="430" fill="#FFFFFF"/>
+<rect width="860" height="446" fill="#FFFFFF"/>
 <rect x="0" y="0" width="860" height="6" rx="0" fill="#CE1126" stroke="none" stroke-width="2"/>
 <rect x="0" y="6" width="860" height="4" rx="0" fill="#002D62" stroke="none" stroke-width="2"/>
 <text x="30" y="40.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="bold" fill="#002D62" text-anchor="start" dominant-baseline="middle">Una línea de /etc/passwd</text>
@@ -53,5 +53,5 @@
 <text x="707.0" y="325.1" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">UID 1000+</text>
 <text x="707.0" y="348.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">personas (ana, estudiante…)</text>
 <text x="20" y="400.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">🛑 Cualquier usuario con UID 0 es root, se llame como se llame.</text>
-<text x="840" y="416.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
+<text x="840" y="434.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Introducción a Linux para Ciberseguridad</text>
 </svg>

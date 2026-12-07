@@ -18,17 +18,17 @@
 <rect x="690" y="180" width="180" height="56" rx="10" fill="#1E8E5A" stroke="none" stroke-width="2"/>
 <text x="780.0" y="199.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">Internet</text>
 <text x="780.0" y="219.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="normal" fill="#FFFFFF" text-anchor="middle" dominant-baseline="middle">203.0.113.80</text>
-<defs><marker id="m14186073" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
-<line x1="214" y1="148" x2="356" y2="190" stroke="#002D62" stroke-width="2.5" marker-end="url(#m14186073)"/>
-<defs><marker id="m27745883" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
-<line x1="544" y1="190" x2="686" y2="200" stroke="#002D62" stroke-width="2.5" marker-end="url(#m27745883)"/>
+<defs><marker id="m35612265" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="214" y1="148" x2="356" y2="190" stroke="#002D62" stroke-width="2.5" marker-end="url(#m35612265)"/>
+<defs><marker id="m16375523" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#002D62"/></marker></defs>
+<line x1="544" y1="190" x2="686" y2="200" stroke="#002D62" stroke-width="2.5" marker-end="url(#m16375523)"/>
 <text x="615" y="168.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">origen = IP pública</text>
 <text x="285" y="150.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#002D62" text-anchor="middle" dominant-baseline="middle">SNAT (postrouting)</text>
-<defs><marker id="m37555036" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
-<line x1="686" y1="224" x2="544" y2="232" stroke="#CE1126" stroke-width="2.5" marker-end="url(#m37555036)"/>
+<defs><marker id="m98068356" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="686" y1="224" x2="544" y2="232" stroke="#CE1126" stroke-width="2.5" marker-end="url(#m98068356)"/>
 <text x="615" y="254.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#CE1126" text-anchor="middle" dominant-baseline="middle">destino :8080</text>
-<defs><marker id="m88755007" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
-<line x1="356" y1="236" x2="214" y2="266" stroke="#CE1126" stroke-width="2.5" marker-end="url(#m88755007)"/>
+<defs><marker id="m99194911" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#CE1126"/></marker></defs>
+<line x1="356" y1="236" x2="214" y2="266" stroke="#CE1126" stroke-width="2.5" marker-end="url(#m99194911)"/>
 <text x="225" y="312.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="bold" fill="#CE1126" text-anchor="start" dominant-baseline="middle">DNAT → .20:80 (prerouting)</text>
 <text x="880" y="346.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="normal" fill="#5A6B85" text-anchor="end" dominant-baseline="middle">CYBERDO RD · Fundamentos de Redes para Ciberseguridad</text>
 </svg>
