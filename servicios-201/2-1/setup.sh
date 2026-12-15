@@ -204,6 +204,65 @@ dhcp_servidor(){ # dhcp_servidor EQUIPO PUERTA_DE_ENLACE RETRASO   → dnsmasq s
     --dhcp-range=10.20.0.100,10.20.0.150,255.255.255.0,1h --dhcp-option=3,"$2" --dhcp-option=6,"$2" \
     --dhcp-reply-delay="$3" --dhcp-leasefile="$RED/$1.leases" --log-dhcp
 }
+smtp_sim(){ # smtp_sim EQUIPO IP NOMBRE USUARIOS(coma) FLAG_RELAY  →  servidor SMTP de práctica (VRFY activo y relay abierto)
+  mkdir -p /usr/local/lib/cyberdo
+  cat > /usr/local/lib/cyberdo/smtp_sim.py <<'PY'
+# Servidor SMTP mínimo de práctica: imita a un Postfix mal configurado (VRFY activo y relay abierto).
+import socket, sys, threading
+ip, nombre, usuarios, flag = sys.argv[1], sys.argv[2], set(sys.argv[3].split(",")), sys.argv[4]
+dominio = nombre.split(".", 1)[1]
+def atender(c):
+    f = c.makefile("rwb"); w = lambda t: (f.write((t + "\r\n").encode()), f.flush())
+    w(f"220 {nombre} ESMTP Postfix (Ubuntu)"); externo = False; rcpt = False
+    try:
+        for linea in f:
+            l = linea.decode(errors="ignore").strip(); cmd = l.upper()
+            if cmd.startswith(("HELO", "EHLO")): w(f"250-{nombre}\r\n250-PIPELINING\r\n250-VRFY\r\n250 8BITMIME" if cmd.startswith("EHLO") else f"250 {nombre}")
+            elif cmd.startswith("VRFY"):
+                u = l[4:].strip().split("@")[0].lower()
+                w(f"252 2.0.0 {u}" if u in usuarios else f"550 5.1.1 <{u}>: Recipient address rejected: User unknown")
+            elif cmd.startswith("MAIL FROM"): w("250 2.1.0 Ok")
+            elif cmd.startswith("RCPT TO"):
+                dest = l.split(":", 1)[1].strip(" <>").lower(); rcpt = True
+                if not dest.endswith("@" + dominio): externo = True
+                w("250 2.1.5 Ok")
+            elif cmd == "DATA":
+                if not rcpt: w("503 5.5.1 Error: need RCPT command"); continue
+                w("354 End data with <CR><LF>.<CR><LF>")
+                for d in f:
+                    if d.strip() == b".": break
+                w(f"250 2.0.0 Ok: queued as {flag}" if externo else "250 2.0.0 Ok: queued as 4F2A91C")
+            elif cmd == "QUIT": w("221 2.0.0 Bye"); break
+            elif cmd in ("RSET", "NOOP"): w("250 2.0.0 Ok")
+            else: w("502 5.5.2 Error: command not recognized")
+    except OSError: pass
+    c.close()
+s = socket.socket(); s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1); s.bind((ip, 25)); s.listen(8)
+while True:
+    c, _ = s.accept(); threading.Thread(target=atender, args=(c,), daemon=True).start()
+PY
+  servicio "$1" python3 /usr/local/lib/cyberdo/smtp_sim.py "$2" "$3" "$4" "$5"
+}
+samba_servidor(){ # samba_servidor EQUIPO IP  →  smbd con su configuración en $RED/samba/smb.conf (las secciones las añade el laboratorio)
+  local d="$RED/samba"; mkdir -p "$d"/{private,lock,state,cache,pid,ncalrpc} /run/samba/ncalrpc
+  cat > "$d/smb.conf" <<CONF
+[global]
+  workgroup = FERRETERIA
+  server string = Servidor de archivos
+  interfaces = $2/24
+  bind interfaces only = yes
+  map to guest = Bad User
+  server signing = disabled
+  private dir = $d/private
+  lock directory = $d/lock
+  state directory = $d/state
+  cache directory = $d/cache
+  pid directory = $d/pid
+  ncalrpc dir = $d/ncalrpc
+  log file = $d/log.%m
+  passdb backend = tdbsam:$d/private/passdb.tdb
+CONF
+}
 
 # ---------------------------------------------------------------
 # Laboratorio 2.1 · DHCP y un servidor DHCP falso.
