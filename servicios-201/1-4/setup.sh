@@ -189,6 +189,21 @@ ssh_servidor(){ # ssh_servidor EQUIPO IP PUERTO  →  un OpenSSH real dentro del
   printf 'Port %s\nListenAddress %s\nHostKey %s/clave\nPidFile %s/sshd.pid\nPasswordAuthentication no\nKbdInteractiveAuthentication no\nUsePAM no\n' "$3" "$2" "$d" "$d" > "$d/sshd_config"
   servicio "$1" /usr/sbin/sshd -D -f "$d/sshd_config"
 }
+desconectar_cmd(){ # instala «desconectar EQUIPO»: desenchufa el cable del equipo en el switch (como en un switch real)
+  cat > /usr/local/bin/desconectar <<'SH'
+#!/bin/bash
+[ "$(id -u)" -eq 0 ] || exec sudo "$0" "$@"
+[ $# -eq 1 ] && grep -qx "$1" /run/cyberdo-red/equipos 2>/dev/null || { echo "Uso: desconectar EQUIPO"; exit 1; }
+for c in $(ip -o link show | awk -F': ' '{print $2}' | cut -d@ -f1 | grep "^${1:0:9}-"); do ip link set "$c" down; done
+echo "Cable de «$1» desconectado del switch."
+SH
+  chmod 755 /usr/local/bin/desconectar
+}
+dhcp_servidor(){ # dhcp_servidor EQUIPO PUERTA_DE_ENLACE RETRASO   → dnsmasq solo DHCP (rango .100–.150)
+  servicio "$1" dnsmasq -k --port=0 -C /dev/null --interface=eth0 --bind-interfaces \
+    --dhcp-range=10.20.0.100,10.20.0.150,255.255.255.0,1h --dhcp-option=3,"$2" --dhcp-option=6,"$2" \
+    --dhcp-reply-delay="$3" --dhcp-leasefile="$RED/$1.leases" --log-dhcp
+}
 
 # ---------------------------------------------------------------
 # Laboratorio 1.4 · netcat y banner grabbing: leer lo que cada servicio dice de sí mismo y conversar con uno.
