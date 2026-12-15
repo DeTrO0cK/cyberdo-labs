@@ -47,6 +47,8 @@ limpiar_red(){ # borra los equipos y switches de un laboratorio anterior
   local n
   for n in $(cat "$RED/equipos" 2>/dev/null); do
     ip netns pids "$n" 2>/dev/null | xargs -r kill 2>/dev/null
+    local i; for i in $(seq 1 20); do [ -z "$(ip netns pids "$n" 2>/dev/null)" ] && break; sleep 0.5; done
+    ip netns pids "$n" 2>/dev/null | xargs -r kill -9 2>/dev/null; sleep 0.3
     ip netns del "$n" 2>/dev/null
     rm -rf "/etc/netns/$n"
   done
@@ -262,6 +264,18 @@ samba_servidor(){ # samba_servidor EQUIPO IP  →  smbd con su configuración en
   log file = $d/log.%m
   passdb backend = tdbsam:$d/private/passdb.tdb
 CONF
+}
+mariadb_servidor(){ # mariadb_servidor EQUIPO IP SQL  →  MariaDB escuchando en IP:3306 con el SQL inicial dado
+  local d="$RED/mysql"; rm -rf "$d"; mkdir -p "$d/datos" "$d/run"; chown -R mysql:mysql "$d"
+  mariadb-install-db --user=mysql --datadir="$d/datos" --auth-root-authentication-method=normal >/dev/null 2>&1
+  printf '%s\n' "$3" > "$d/inicio.sql"; chown mysql:mysql "$d/inicio.sql"
+  servicio "$1" mariadbd --user=mysql --datadir="$d/datos" --socket="$d/run/mysqld.sock" --pid-file="$d/run/mysqld.pid" --bind-address="$2" --port=3306 --skip-name-resolve --init-file="$d/inicio.sql"
+  local i; for i in $(seq 1 30); do [ -S "$d/run/mysqld.sock" ] && break; sleep 1; done; sleep 1
+}
+redis_servidor(){ # redis_servidor EQUIPO IP  →  Redis sin contraseña en IP:6379 (modo protegido desactivado)
+  local d="$RED/redis"; rm -rf "$d"; mkdir -p "$d"
+  servicio "$1" redis-server --bind "$2" --port 6379 --protected-mode no --dir "$d" --save ""
+  local i; for i in $(seq 1 15); do redis-cli -h "$2" ping >/dev/null 2>&1 && break; sleep 1; done
 }
 
 # ---------------------------------------------------------------
