@@ -277,6 +277,53 @@ redis_servidor(){ # redis_servidor EQUIPO IP  →  Redis sin contraseña en IP:6
   servicio "$1" redis-server --bind "$2" --port 6379 --protected-mode no --dir "$d" --save ""
   local i; for i in $(seq 1 15); do redis-cli -h "$2" ping >/dev/null 2>&1 && break; sleep 1; done
 }
+modbus_ayudantes(){ # instala modbus_plc.py (servidor Modbus/TCP mínimo) y modbus_cliente.py (lee o escribe en bucle)
+  mkdir -p /usr/local/lib/cyberdo
+  cat > /usr/local/lib/cyberdo/modbus_plc.py <<'PY'
+# Servidor Modbus/TCP mínimo de práctica (funciones 3 y 6) que registra cada petición en un archivo.
+import socket, struct, sys, threading, time
+ip, registro = sys.argv[1], sys.argv[2]
+regs = [20, 20, 75, 1, 0, 0, 0, 0, 0, 0]          # 0 cloro_mg_l x10? (dosis), 1 dosis de cloro, 2 nivel del tanque, 3 bomba
+cerrojo = threading.Lock()
+def anotar(origen, fc):
+    with cerrojo, open(registro, "a") as f: f.write(f"{time.time():.1f} {origen} {fc}\n")
+def atender(c, origen):
+    try:
+        while True:
+            cab = c.recv(7)
+            if len(cab) < 7: break
+            tid, pid, largo, unidad = struct.unpack(">HHHB", cab)
+            pdu = c.recv(largo - 1); fc = pdu[0]; anotar(origen, fc)
+            if fc == 3:
+                ini, cant = struct.unpack(">HH", pdu[1:5]); datos = regs[ini:ini + cant]
+                resp = bytes([3, 2 * len(datos)]) + b"".join(struct.pack(">H", v) for v in datos)
+            elif fc == 6:
+                dir_, val = struct.unpack(">HH", pdu[1:5])
+                if dir_ < len(regs): regs[dir_] = val
+                resp = pdu[:5]
+            else: resp = bytes([fc | 0x80, 1])
+            c.sendall(struct.pack(">HHHB", tid, 0, len(resp) + 1, unidad) + resp)
+    except OSError: pass
+    c.close()
+s = socket.socket(); s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1); s.bind((ip, 502)); s.listen(8)
+while True:
+    c, a = s.accept(); threading.Thread(target=atender, args=(c, a[0]), daemon=True).start()
+PY
+  cat > /usr/local/lib/cyberdo/modbus_cliente.py <<'PY'
+# modbus_cliente.py IP leer|escribir REGISTRO [VALOR] PAUSA  →  repite la petición cada PAUSA segundos
+import socket, struct, sys, time
+ip, modo, reg = sys.argv[1], sys.argv[2], int(sys.argv[3]); val = int(sys.argv[4]) if modo == "escribir" else 0
+pausa = float(sys.argv[-1]); tid = 0
+while True:
+    try:
+        s = socket.create_connection((ip, 502), timeout=2)
+        tid = (tid + 1) % 65536
+        pdu = struct.pack(">BHH", 6, reg, val) if modo == "escribir" else struct.pack(">BHH", 3, reg, 4)
+        s.sendall(struct.pack(">HHHB", tid, 0, len(pdu) + 1, 1) + pdu); s.recv(64); s.close()
+    except OSError: pass
+    time.sleep(pausa)
+PY
+}
 
 # ---------------------------------------------------------------
 # Reto 2 · Envenenado en la oficina: en la red pasan varias cosas a la vez (DHCP falso, ARP falso y consultas LLMNR).
