@@ -317,7 +317,7 @@ log(f"Abrió {url} → código {s}")
 hizo_algo = False
 cods = codigos(cuerpo)
 if cods and bloquea_inline(cab, cuerpo):
-    log("La página tiene código incrustado, pero su Content-Security-Policy NO permite ejecutarlo. Bloqueado ✔"); cods = []; hizo_algo = True
+    log("La página tiene código incrustado, pero su Content-Security-Policy NO permite ejecutarlo. Bloqueado."); cods = []; hizo_algo = True
 for cod in cods:
     hizo_algo = True
     if "document.cookie" in cod:
@@ -359,7 +359,7 @@ for m in re.finditer(r"<iframe[^>]*src=[\"']?([^\"'\s>]+)", cuerpo, re.I):
     s3, c3h, c3, _ = pedir(destino, cookies=gs)
     xfo = c3h.get("x-frame-options", "").upper(); fa = re.search(r"frame-ancestors\s+([^;]+)", c3h.get("content-security-policy", ""))
     if xfo in ("DENY", "SAMEORIGIN") or (fa and "*" not in fa.group(1)):
-        log(f"La página intentó meter {destino} en un marco invisible, pero la tienda lo prohíbe ({'X-Frame-Options' if xfo else 'frame-ancestors'}). Bloqueado ✔"); continue
+        log(f"La página intentó meter {destino} en un marco invisible, pero la tienda lo prohíbe ({'X-Frame-Options' if xfo else 'frame-ancestors'}). Bloqueado."); continue
     log(f"La tienda se cargó dentro de un marco invisible. Cookies que viajaron: {', '.join(gs) or 'ninguna (SameSite)'}")
     f = re.search(r"<form([^>]*)>(.*?)</form>", c3, re.I | re.S)
     if not f: continue
