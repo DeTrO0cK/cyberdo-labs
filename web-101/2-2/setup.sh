@@ -278,16 +278,20 @@ def pedir(url, metodo="GET", datos=None, cookies=None):
     ruta = urllib.parse.quote(u.path or "/", safe="/%") + ("?" + urllib.parse.quote(u.query, safe="=&%+") if u.query else "")
     c.request(metodo, ruta, body=datos, headers=cab)
     r = c.getresponse(); cuerpo = r.read().decode(errors="ignore")
-    return r.status, {k.lower(): val for k, val in r.getheaders()}, cuerpo, r.msg.get_all("Set-Cookie") or []
+    sc = r.msg.get_all("Set-Cookie") or []
+    if u.hostname == TIENDA and "jarra" in globals(): guardar(sc)    # el navegador guarda las cookies nuevas
+    return r.status, {k.lower(): val for k, val in r.getheaders()}, cuerpo, sc
+def guardar(sc):
+    for linea in sc:
+        ck = http.cookies.SimpleCookie(); ck.load(linea)
+        for nombre, m in ck.items():
+            jarra[nombre] = {"valor": m.value, "httponly": bool(m["httponly"]), "samesite": (m["samesite"] or "Lax").capitalize(), "ruta": m["path"] or "/"}
 # 1) El administrador entra a la tienda (como cada mañana).
 try:
     s, h, _, sc = pedir(f"http://{TIENDA}:8080/entrar", "POST", urllib.parse.urlencode({"usuario": v["usuario"], "clave": v["clave"]}))
 except OSError: sys.exit("✘ La tienda no responde. Prueba: tienda reiniciar")
 jarra = {}
-for linea in sc:
-    ck = http.cookies.SimpleCookie(); ck.load(linea)
-    for nombre, m in ck.items():
-        jarra[nombre] = {"valor": m.value, "httponly": bool(m["httponly"]), "samesite": (m["samesite"] or "Lax").capitalize(), "ruta": m["path"] or "/"}
+guardar(sc)
 if not jarra: sys.exit("✘ El administrador no pudo entrar a la tienda (¿cambiaste el inicio de sesión?).")
 log(f"El administrador entró a la tienda. Cookies en su navegador: {', '.join(jarra)}")
 def galletas(contexto):
@@ -366,7 +370,7 @@ for m in re.finditer(r"<iframe[^>]*src=[\"']?([^\"'\s>]+)", cuerpo, re.I):
     accion = urllib.parse.urljoin(destino, (re.search(r'action=["\']?([^"\'\s>]+)', f.group(1)) or [None, destino])[1])
     campos = {x.group(1): html.unescape(x.group(2)) for x in re.finditer(r'<input[^>]*name=["\']?([^"\'\s>]+)["\']?[^>]*value=["\']([^"\']*)', f.group(2), re.I)}
     log(f"El administrador creyó hacer clic en «¡Ganaste!» y en realidad pulsó el botón del formulario de {accion}.")
-    s4, _, c4, _ = pedir(accion, "POST", urllib.parse.urlencode(campos), gs)
+    s4, _, c4, _ = pedir(accion, "POST", urllib.parse.urlencode(campos), galletas("otro"))   # con las cookies ya actualizadas
     log(f"La tienda respondió {s4}."); mostrar_banderas(c4)
 if not hizo_algo: log("El administrador miró la página y no pasó nada raro.")
 PY
