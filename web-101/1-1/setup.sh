@@ -72,6 +72,10 @@ def crear_app():
     app = Flask(__name__)
     with open(os.path.join(DATOS, "clave_secreta")) as f:
         app.secret_key = f.read().strip()
+    @app.route("/favicon.ico")
+    def _icono():
+        svg = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='#0b3d91'/><text x='32' y='45' font-size='36' text-anchor='middle'>🛒</text></svg>"
+        return svg, 200, {"Content-Type": "image/svg+xml"}
     @app.teardown_appcontext
     def _cerrar(_):
         con = g.pop("con", None)
@@ -91,13 +95,26 @@ def hash_clave(clave, sal):
     return hashlib.pbkdf2_hmac("sha256", clave.encode(), sal.encode(), 120_000).hex()
 
 ESTILO = """
-body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;background:#f6f3ea;color:#1d2433}
-header{background:#0b3d91;color:#fff;padding:14px 28px;display:flex;gap:24px;align-items:center}
-header b{font-size:20px} header a{color:#ffd66b;text-decoration:none}
-main{max-width:920px;margin:24px auto;padding:0 20px}
-.card{background:#fff;border-radius:10px;padding:16px 20px;margin:12px 0;box-shadow:0 1px 3px #0002}
-.precio{color:#c8102e;font-weight:700} .aviso{background:#fff4d6;border-left:4px solid #e0a100;padding:10px 14px}
-input,textarea,select{font:inherit;padding:6px 8px;margin:4px 0} button{font:inherit;padding:6px 14px;background:#c8102e;color:#fff;border:0;border-radius:6px}
+*{box-sizing:border-box}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;margin:0;background:#f4f1ea;color:#1d2433;font-size:16px;line-height:1.5}
+.cinta{background:#c8102e;color:#fff;text-align:center;font-size:13px;padding:5px;letter-spacing:.3px}
+header{background:linear-gradient(90deg,#0b3d91,#1552b8);color:#fff;padding:14px 32px;display:flex;gap:26px;align-items:center;box-shadow:0 2px 6px #0003}
+header b{font-size:21px;letter-spacing:.2px;margin-right:12px} header a{color:#ffe08a;text-decoration:none;font-weight:600}
+header a:hover{text-decoration:underline}
+main{max-width:980px;margin:28px auto;padding:0 24px}
+h1{font-size:28px;margin:0 0 12px;color:#0b3d91} h2{color:#0b3d91;font-size:21px}
+a{color:#0b5bd3}
+.card{background:#fff;border-radius:12px;padding:16px 22px;margin:12px 0;box-shadow:0 1px 3px #0002,0 4px 14px #0b3d9110;border:1px solid #e9e3d6}
+.precio{color:#c8102e;font-weight:700;float:right}
+.aviso{background:#fff4d6;border-left:5px solid #e0a100;padding:12px 16px;border-radius:6px;margin:12px 0}
+.ok{background:#e3f6ec;border-left:5px solid #1f9d55;padding:12px 16px;border-radius:6px;margin:12px 0}
+form.card label{display:block;font-weight:600;font-size:14px;margin-top:8px;color:#3a4357}
+input,textarea,select{font:inherit;padding:8px 10px;margin:4px 0;border:1px solid #c9c2b2;border-radius:8px;background:#fff;min-width:260px}
+input:focus,textarea:focus{outline:3px solid #2f6bff55;border-color:#2f6bff}
+button{font:inherit;font-weight:600;padding:8px 18px;background:#c8102e;color:#fff;border:0;border-radius:8px;cursor:pointer;margin-top:6px}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:10px;overflow:hidden}
+th,td{padding:8px 12px;border-bottom:1px solid #eee5d3;text-align:left} th{background:#0b3d91;color:#fff}
+code{background:#efe9dc;padding:1px 6px;border-radius:4px}
 footer{text-align:center;color:#778;font-size:13px;margin:40px 0}
 """
 
@@ -105,6 +122,7 @@ def pagina(titulo, cuerpo, usuario=None):
     quien = f"Hola, {esc(usuario)} · <a href='/salir'>Salir</a>" if usuario else "<a href='/entrar'>Entrar</a>"
     return f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><title>{esc(titulo)} · Colmado La Esquina</title>
 <style>{ESTILO}</style></head><body>
+<div class="cinta">🛵 Envío gratis en Villa Mella en pedidos desde RD$ 500</div>
 <header><b>🛒 Colmado La Esquina Online</b><a href="/">Inicio</a><a href="/buscar">Buscar</a><span style="margin-left:auto">{quien}</span></header>
 <main><h1>{esc(titulo)}</h1>{cuerpo}</main>
 <footer>Villa Mella, Santo Domingo Norte · Tienda ficticia de práctica de CYBERDO RD</footer></body></html>"""
@@ -227,6 +245,132 @@ PY
 }
 
 # ---------------------------------------------------------------
+# Nombres del laboratorio: la tienda y una página «del atacante» en otro sitio (otro dominio = otro sitio
+# para el navegador, aunque las dos estén en esta misma máquina).
+nombres_lab(){
+  grep -v -E 'tienda\.colmado\.test|ofertas-malas\.test' /etc/hosts > /tmp/hosts.$$; cat /tmp/hosts.$$ > /etc/hosts; rm -f /tmp/hosts.$$
+  printf '127.0.0.1 tienda.colmado.test\n127.0.0.1 ofertas-malas.test\n' >> /etc/hosts
+}
+
+# victima USUARIO CLAVE  →  instala «visita-admin»: un navegador SIMULADO con la sesión del administrador.
+# Abre la URL que le des y aplica las reglas de un navegador real: ejecuta los <script> y atributos on…=
+# que encuentre sin escapar (salvo que una CSP lo impida), respeta HttpOnly, SameSite y las cabeceras
+# que prohíben meter la página en un marco. No ejecuta JavaScript de verdad: reconoce lo que el código pide.
+victima(){
+  nombres_lab
+  printf '{"usuario": "%s", "clave": "%s"}\n' "$1" "$2" > "$TIENDA_DATOS/victima.json"; chmod 600 "$TIENDA_DATOS/victima.json"
+  cat > /usr/local/bin/visita-admin <<'PY'
+#!/usr/bin/env python3
+# visita-admin URL  →  el administrador de la tienda (con su sesión abierta) visita esa página.
+# Simulación de CYBERDO RD para los laboratorios de XSS, CSRF y clickjacking.
+import html, http.client, http.cookies, json, re, sys, urllib.parse
+if len(sys.argv) != 2: sys.exit("Uso: visita-admin URL   (por ejemplo: visita-admin 'http://tienda.colmado.test:8080/buscar?q=…')")
+TIENDA = "tienda.colmado.test"
+v = json.load(open("/var/lib/colmado/victima.json"))
+def log(t): print("\033[1;34m🕵\033[0m", t)
+def pedir(url, metodo="GET", datos=None, cookies=None):
+    u = urllib.parse.urlsplit(url)
+    c = http.client.HTTPConnection(u.hostname, u.port or 80, timeout=8)
+    cab = {"User-Agent": "NavegadorDelAdmin/1.0"}
+    if cookies: cab["Cookie"] = "; ".join(f"{k}={x['valor']}" for k, x in cookies.items())
+    if datos is not None: cab["Content-Type"] = "application/x-www-form-urlencoded"
+    c.request(metodo, (u.path or "/") + ("?" + u.query if u.query else ""), body=datos, headers=cab)
+    r = c.getresponse(); cuerpo = r.read().decode(errors="ignore")
+    return r.status, {k.lower(): val for k, val in r.getheaders()}, cuerpo, r.msg.get_all("Set-Cookie") or []
+# 1) El administrador entra a la tienda (como cada mañana).
+try:
+    s, h, _, sc = pedir(f"http://{TIENDA}:8080/entrar", "POST", urllib.parse.urlencode({"usuario": v["usuario"], "clave": v["clave"]}))
+except OSError: sys.exit("✘ La tienda no responde. Prueba: tienda reiniciar")
+jarra = {}
+for linea in sc:
+    ck = http.cookies.SimpleCookie(); ck.load(linea)
+    for nombre, m in ck.items():
+        jarra[nombre] = {"valor": m.value, "httponly": bool(m["httponly"]), "samesite": (m["samesite"] or "Lax").capitalize()}
+if not jarra: sys.exit("✘ El administrador no pudo entrar a la tienda (¿cambiaste el inicio de sesión?).")
+log(f"El administrador entró a la tienda. Cookies en su navegador: {', '.join(jarra)}")
+def galletas(contexto):
+    # misma web: todas · navegación de primer nivel desde otro sitio (GET): Lax y None · marcos o POST desde otro sitio: solo None
+    if contexto == "mismo": return jarra
+    if contexto == "nav-get": return {k: x for k, x in jarra.items() if x["samesite"] in ("Lax", "None")}
+    return {k: x for k, x in jarra.items() if x["samesite"] == "None"}
+def es_tienda(url): return urllib.parse.urlsplit(url).hostname == TIENDA
+def bloquea_inline(cab, cuerpo):
+    csp = cab.get("content-security-policy", "")
+    m = re.search(r'<meta[^>]+http-equiv=["\']?content-security-policy["\']?[^>]+content=["\']([^"\']+)', cuerpo, re.I)
+    if m: csp += ";" + m.group(1)
+    for directiva in ("script-src", "default-src"):
+        d = re.search(directiva + r"\s+([^;]+)", csp)
+        if d: return "'unsafe-inline'" not in d.group(1)
+    return False
+def codigos(cuerpo):
+    out = [m.group(1) for m in re.finditer(r"<script(?![^>]*\bsrc=)[^>]*>(.*?)</script>", cuerpo, re.I | re.S)]
+    out += [html.unescape(m.group(2)) for m in re.finditer(r"<[a-z][^>]*?\s(on[a-z]+)\s*=\s*(\"[^\"]*\"|'[^']*'|[^\s>]+)", cuerpo, re.I)]
+    return [c.strip("\"'") for c in out]
+def mostrar_banderas(t):
+    for f in sorted(set(re.findall(r"FLAG\{[^}]+\}", t))): print("   ", f)
+url = sys.argv[1]
+if not url.startswith("http"): sys.exit("✘ La URL debe empezar por http://")
+s, cab, cuerpo, _ = pedir(url, cookies=galletas("mismo" if es_tienda(url) else "ninguna") if es_tienda(url) else None)
+log(f"Abrió {url} → código {s}")
+hizo_algo = False
+cods = codigos(cuerpo)
+if cods and bloquea_inline(cab, cuerpo):
+    log("La página tiene código incrustado, pero su Content-Security-Policy NO permite ejecutarlo. Bloqueado ✔"); cods = []; hizo_algo = True
+for cod in cods:
+    hizo_algo = True
+    if "document.cookie" in cod:
+        if es_tienda(url):
+            visibles = {k: x["valor"] for k, x in jarra.items() if not x["httponly"]}
+            ocultas = [k for k, x in jarra.items() if x["httponly"]]
+            if visibles:
+                log("¡Se ejecutó tu código en el navegador del administrador! document.cookie le entregó:")
+                for k, val in visibles.items(): print(f"    {k}={val}")
+            if ocultas: log(f"Estas cookies son HttpOnly y el código NO las pudo leer: {', '.join(ocultas)}")
+        else:
+            log("Se ejecutó código, pero en la página del atacante: document.cookie solo ve las cookies de ESE sitio, no las de la tienda.")
+    elif re.search(r"alert\s*\(", cod):
+        m = re.search(r"alert\s*\(\s*['\"]?([^)'\"]*)", cod); log(f"Se ejecutó tu código: apareció una alerta que dice «{m.group(1) if m else ''}».")
+    elif ".submit()" not in cod:
+        log(f"Se ejecutó código: {cod[:80]}")
+# Formularios que se envían solos hacia la tienda (CSRF)
+auto = any(".submit()" in c for c in cods) or re.search(r"<body[^>]*onload", cuerpo, re.I)
+for f in re.finditer(r"<form([^>]*)>(.*?)</form>", cuerpo, re.I | re.S):
+    attrs, dentro = f.group(1), f.group(2)
+    accion = (re.search(r'action=["\']?([^"\'\s>]+)', attrs) or [None, url])[1]
+    accion = urllib.parse.urljoin(url, accion); metodo = (re.search(r'method=["\']?(\w+)', attrs, re.I) or [None, "get"])[1].upper()
+    if not (auto and es_tienda(accion) and not es_tienda(url)): continue
+    hizo_algo = True
+    campos = {m.group(1): html.unescape(m.group(2)) for m in re.finditer(r'<input[^>]*name=["\']?([^"\'\s>]+)["\']?[^>]*value=["\']([^"\']*)', dentro, re.I)}
+    contexto = "nav-get" if metodo == "GET" else "otro"
+    gs = galletas(contexto)
+    log(f"La página envió sola un formulario {metodo} a {accion}. Cookies que el navegador adjuntó: {', '.join(gs) or 'ninguna (SameSite)'}")
+    datos = urllib.parse.urlencode(campos)
+    s2, _, c2, _ = pedir(accion + ("?" + datos if metodo == "GET" else ""), metodo, datos if metodo != "GET" else None, gs)
+    log(f"La tienda respondió {s2}."); mostrar_banderas(c2)
+# Marcos (clickjacking): la página del atacante mete la tienda en un <iframe> invisible
+for m in re.finditer(r"<iframe[^>]*src=[\"']?([^\"'\s>]+)", cuerpo, re.I):
+    destino = urllib.parse.urljoin(url, m.group(1))
+    if not es_tienda(destino) or es_tienda(url): continue
+    hizo_algo = True
+    gs = galletas("otro")
+    s3, c3h, c3, _ = pedir(destino, cookies=gs)
+    xfo = c3h.get("x-frame-options", "").upper(); fa = re.search(r"frame-ancestors\s+([^;]+)", c3h.get("content-security-policy", ""))
+    if xfo in ("DENY", "SAMEORIGIN") or (fa and "*" not in fa.group(1)):
+        log(f"La página intentó meter {destino} en un marco invisible, pero la tienda lo prohíbe ({'X-Frame-Options' if xfo else 'frame-ancestors'}). Bloqueado ✔"); continue
+    log(f"La tienda se cargó dentro de un marco invisible. Cookies que viajaron: {', '.join(gs) or 'ninguna (SameSite)'}")
+    f = re.search(r"<form([^>]*)>(.*?)</form>", c3, re.I | re.S)
+    if not f: continue
+    accion = urllib.parse.urljoin(destino, (re.search(r'action=["\']?([^"\'\s>]+)', f.group(1)) or [None, destino])[1])
+    campos = {x.group(1): html.unescape(x.group(2)) for x in re.finditer(r'<input[^>]*name=["\']?([^"\'\s>]+)["\']?[^>]*value=["\']([^"\']*)', f.group(2), re.I)}
+    log(f"El administrador creyó hacer clic en «¡Ganaste!» y en realidad pulsó el botón del formulario de {accion}.")
+    s4, _, c4, _ = pedir(accion, "POST", urllib.parse.urlencode(campos), gs)
+    log(f"La tienda respondió {s4}."); mostrar_banderas(c4)
+if not hizo_algo: log("El administrador miró la página y no pasó nada raro.")
+PY
+  chmod 755 /usr/local/bin/visita-admin
+}
+
+# ---------------------------------------------------------------
 # Laboratorio 1.1 · De la URL a la página
 # El nombre tienda.colmado.test se resuelve a 127.0.0.1 (como haría un DNS). La tienda sirve dos «sitios»
 # en la misma IP y el mismo puerto, y decide cuál mostrar por la cabecera Host (hosting virtual).
@@ -278,7 +422,7 @@ Laboratorio 1.1 · De la URL a la página
                                                        curl http://almacen.colmado.test:8080/
      ¿Por qué la respuesta es distinta? Pista: mira la cabecera «Host» del paso 2.
   4. En esta máquina hay otro servicio web en un puerto entre 9100 y 9899.
-     Descúbrelo:   ss -ltnp     y pídelo con curl http://localhost:PUERTO/
+     Descúbrelo:   ss -ltn      y pídelo con curl http://localhost:PUERTO/
 
 Respuestas en la plataforma: la IP, el código del almacén y el código del servicio de respaldos.
 TXT
