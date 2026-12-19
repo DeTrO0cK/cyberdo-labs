@@ -263,18 +263,20 @@ victima(){
 #!/usr/bin/env python3
 # visita-admin URL  →  el administrador de la tienda (con su sesión abierta) visita esa página.
 # Simulación de CYBERDO RD para los laboratorios de XSS, CSRF y clickjacking.
-import html, http.client, http.cookies, json, re, sys, urllib.parse
+import html, http.client, http.cookies, json, os, re, sys, urllib.parse
+if os.geteuid() != 0: os.execvp("sudo", ["sudo", sys.argv[0]] + sys.argv[1:])
 if len(sys.argv) != 2: sys.exit("Uso: visita-admin URL   (por ejemplo: visita-admin 'http://tienda.colmado.test:8080/buscar?q=…')")
 TIENDA = "tienda.colmado.test"
 v = json.load(open("/var/lib/colmado/victima.json"))
-def log(t): print("\033[1;34m🕵\033[0m", t)
+def log(t): print("\033[1;34m▸\033[0m", t)
 def pedir(url, metodo="GET", datos=None, cookies=None):
     u = urllib.parse.urlsplit(url)
     c = http.client.HTTPConnection(u.hostname, u.port or 80, timeout=8)
     cab = {"User-Agent": "NavegadorDelAdmin/1.0"}
     if cookies: cab["Cookie"] = "; ".join(f"{k}={x['valor']}" for k, x in cookies.items())
     if datos is not None: cab["Content-Type"] = "application/x-www-form-urlencoded"
-    c.request(metodo, (u.path or "/") + ("?" + u.query if u.query else ""), body=datos, headers=cab)
+    ruta = urllib.parse.quote(u.path or "/", safe="/%") + ("?" + urllib.parse.quote(u.query, safe="=&%+") if u.query else "")
+    c.request(metodo, ruta, body=datos, headers=cab)
     r = c.getresponse(); cuerpo = r.read().decode(errors="ignore")
     return r.status, {k.lower(): val for k, val in r.getheaders()}, cuerpo, r.msg.get_all("Set-Cookie") or []
 # 1) El administrador entra a la tienda (como cada mañana).
@@ -285,7 +287,7 @@ jarra = {}
 for linea in sc:
     ck = http.cookies.SimpleCookie(); ck.load(linea)
     for nombre, m in ck.items():
-        jarra[nombre] = {"valor": m.value, "httponly": bool(m["httponly"]), "samesite": (m["samesite"] or "Lax").capitalize()}
+        jarra[nombre] = {"valor": m.value, "httponly": bool(m["httponly"]), "samesite": (m["samesite"] or "Lax").capitalize(), "ruta": m["path"] or "/"}
 if not jarra: sys.exit("✘ El administrador no pudo entrar a la tienda (¿cambiaste el inicio de sesión?).")
 log(f"El administrador entró a la tienda. Cookies en su navegador: {', '.join(jarra)}")
 def galletas(contexto):
@@ -320,7 +322,8 @@ for cod in cods:
     hizo_algo = True
     if "document.cookie" in cod:
         if es_tienda(url):
-            visibles = {k: x["valor"] for k, x in jarra.items() if not x["httponly"]}
+            ruta = urllib.parse.urlsplit(url).path or "/"
+            visibles = {k: x["valor"] for k, x in jarra.items() if not x["httponly"] and ruta.startswith(x["ruta"])}
             ocultas = [k for k, x in jarra.items() if x["httponly"]]
             if visibles:
                 log("¡Se ejecutó tu código en el navegador del administrador! document.cookie le entregó:")
@@ -368,6 +371,22 @@ for m in re.finditer(r"<iframe[^>]*src=[\"']?([^\"'\s>]+)", cuerpo, re.I):
 if not hizo_algo: log("El administrador miró la página y no pasó nada raro.")
 PY
   chmod 755 /usr/local/bin/visita-admin
+}
+
+# pagina_atacante → instala «pagina-atacante»: sirve una carpeta en http://ofertas-malas.test:9000/
+# (otro sitio para el navegador) para practicar CSRF y clickjacking contra la tienda del laboratorio.
+pagina_atacante(){
+  nombres_lab
+  cat > /usr/local/bin/pagina-atacante <<'SH'
+#!/bin/bash
+# pagina-atacante [CARPETA]  →  publica CARPETA (por defecto la actual) en http://ofertas-malas.test:9000/
+D="$(realpath "${1:-.}")"
+pkill -f "http.server 9000" 2>/dev/null; sleep 0.3
+setsid python3 -m http.server 9000 --bind 0.0.0.0 --directory "$D" >/tmp/pagina-atacante.log 2>&1 < /dev/null &
+sleep 0.6
+echo "✔ Publicando $D en http://ofertas-malas.test:9000/"
+SH
+  chmod 755 /usr/local/bin/pagina-atacante
 }
 
 # ---------------------------------------------------------------
