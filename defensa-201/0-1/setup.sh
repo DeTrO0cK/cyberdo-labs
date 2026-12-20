@@ -39,7 +39,7 @@ instalar_herramientas(){ # instalar_herramientas comando:paquete ...
 # ---------------------------------------------------------------
 # El SIEM del laboratorio: Grafana Loki (guarda y busca registros) + Grafana (la pantalla).
 # Se instala desde el repositorio oficial de Grafana (apt.grafana.com) y corre como el usuario «siem»,
-# sin privilegios. Grafana:  http://localhost:3000  (sin contraseña: entras directo a «Explore»)
+# sin privilegios. Grafana:  http://localhost:3000  (en español y sin contraseña: entras directo)
 # Loki: http://localhost:3100   ·   desde la terminal: logcli query '{job="auth"}'
 SIEM_DIR=/var/lib/cyberdo-siem
 SOC_LIB=/usr/local/lib/cyberdo/soc
@@ -103,6 +103,7 @@ news_feed_enabled = false
 disable_plugins = $apagar
 [users]
 default_theme = dark
+default_language = es-ES
 [log]
 level = warn
 INI
@@ -338,8 +339,9 @@ Laboratorio 0.1 · Tu primera alerta en 5 minutos            SOC Caribe · turno
 
 ALERTA: «Muchos intentos SSH fallidos» en hotel-web01 (Hotel Bahía Samaná).
 
-1. Abre el SIEM: http://localhost:3000  →  menú ☰  →  Explore  (la fuente ya es «Loki»).
-   Cambia el rango de tiempo arriba a la derecha a «Last 3 hours».
+1. Abre el SIEM: http://localhost:3000  →  menú de la izquierda  →  «Explorar» (la fuente ya es «Loki»).
+   En el editor elige «Code» (no «Builder») para escribir la consulta, y arriba a la derecha
+   pon el rango de tiempo en «Últimas 3 horas». Ejecuta con el botón azul o Mayús+Intro.
 2. Mira todo lo que dejó el servidor:          {job="auth", host="hotel-web01"}
 3. Quédate con los fallos:                      {job="auth"} |= "Failed password"
    ¿Qué IP se repite? Esa es la del atacante.
