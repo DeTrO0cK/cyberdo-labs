@@ -101,6 +101,8 @@ check_for_plugin_updates = false
 news_feed_enabled = false
 [plugins]
 disable_plugins = $apagar
+[date_formats]
+default_timezone = America/Santo_Domingo
 [users]
 default_theme = dark
 default_language = es-ES
@@ -169,10 +171,12 @@ class Caso:
     def add(self, seg, etiquetas, linea, archivo=None):
         self.eventos.append((self.t0 + seg, dict(etiquetas), linea, archivo)); return linea
     # Formatos reales
-    def syslog(self, seg, host, prog, pid, msg, **et):
+    def syslog(self, seg, host, prog, pid, msg, archivo=None, **et):
+        """Línea de syslog. job="auth" (por defecto) va a auth.log; cualquier otro job, a syslog."""
         h = self.hora(seg)
         linea = f"{h:%b} {h.day:2d} {h:%H:%M:%S} {host} {prog}{f'[{pid}]' if pid else ''}: {msg}"
-        return self.add(seg, {"job": "auth", "host": host, **et}, linea, et.pop("archivo", None) or f"{host}/auth.log")
+        et = {"job": "auth", "host": host, **et}
+        return self.add(seg, et, linea, archivo or f"{host}/{'auth.log' if et['job'] == 'auth' else 'syslog'}")
     def nginx(self, seg, host, ip, metodo, ruta, estado, bytes_=512, agente="Mozilla/5.0", ref="-", **et):
         h = self.hora(seg)
         linea = f'{ip} - - [{h:%d/%b/%Y:%H:%M:%S %z}] "{metodo} {ruta} HTTP/1.1" {estado} {bytes_} "{ref}" "{agente}"'
