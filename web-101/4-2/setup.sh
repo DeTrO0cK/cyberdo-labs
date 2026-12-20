@@ -465,8 +465,13 @@ usuario_tienda maria "María Rosario" "colmado2026" cliente maria@correo.test
 ADMIN_CLAVE="$(huella clave-admin)"
 usuario_tienda don_chepe "José «Chepe» Almonte" "$ADMIN_CLAVE" admin chepe@colmado.test
 chown colmado:colmado "$TIENDA_DATOS/tienda.db"
+# La "cookie robada": don Chepe entra, el XSS se lleva su sid y después él cierra sesión (/salir).
+ROBADA="$(curl -si -d "usuario=don_chepe&clave=$ADMIN_CLAVE" http://localhost:8080/entrar | grep -oiP 'sid=\K[^;]+' | head -1)"
+[ -n "$ROBADA" ] || { mal "No pude preparar la sesión de don Chepe"; exit 1; }
+curl -s -o /dev/null -b "sid=$ROBADA" http://localhost:8080/salir
+printf '%s\n' "$ROBADA" > "$LAB/robada.txt"
 comprobador 4-2 "$FLAG_DEFENSA" <<'PY'
-import re
+import re, secrets
 def sid_de(h):
     for c in h.get_all("Set-Cookie") or []:
         m = re.match(r"sid=([^;]+)", c)
@@ -481,7 +486,7 @@ if linea and re.search(r"(Max-Age|Expires)", linea, re.I): ok("La cookie de sesi
 else: mal("La cookie de sesión no tiene Max-Age ni Expires: no caduca")
 # Fijación: el atacante fija un sid conocido ANTES de que la víctima entre.
 op2, _ = cliente()
-atacante = "sid-del-atacante-123456"
+atacante = "sid-del-atacante-" + secrets.token_hex(8)   # distinto en cada ejecución: no lo dejan válido pruebas anteriores
 s, c, h = pedir(op2, "/entrar", {"usuario": "maria", "clave": "colmado2026"}, {"Cookie": f"sid={atacante}"})
 limpio, _ = cliente()      # cliente nuevo: así solo viaja el sid del atacante, no el que guardó el login
 s2, c2, _ = pedir(limpio, "/", cabeceras={"Cookie": f"sid={atacante}"})
@@ -500,15 +505,13 @@ cat > "$LAB/mision.txt" <<TXT
 Laboratorio 4.2 · Sesiones: caducar, regenerar y cerrar
 
 Imagina que conseguiste la cookie de sesión de don Chepe (con un XSS del módulo 3, por ejemplo).
-La guardas en el archivo robada.txt y juegas con curl -b "sid=...".
+Está en ~/labs/4-2/robada.txt. Después del robo, don Chepe CERRÓ SESIÓN (/salir).
 
 ATAQUE
-  1. Entra como don_chepe, copia su cookie sid y ciérrale la sesión (/salir).
-  2. Usa esa misma cookie otra vez. ¿Sigues dentro? La tienda no la invalidó. Entra a / y copia la flag
-     de la caja fuerte.
-        S=\$(curl -si -d 'usuario=don_chepe&clave=...' http://localhost:8080/entrar | grep -oP 'sid=\\K[^;]+')
-        curl -s -b "sid=\$S" http://localhost:8080/salir -o /dev/null
-        curl -s -b "sid=\$S" http://localhost:8080/        # ¡sigue abierta!
+  1. Mira la cookie robada:          cat ~/labs/4-2/robada.txt
+  2. Úsala aunque él ya cerró sesión. ¿Sigues dentro? La tienda no la invalidó. Copia la flag de la caja fuerte:
+        curl -s -b "sid=\$(cat ~/labs/4-2/robada.txt)" http://localhost:8080/
+     (En el navegador: F12 → Aplicación → Cookies → crea «sid» con ese valor y recarga.)
 
 DEFENSA (tres arreglos en ~/labs/4-2/tienda/app.py)
   3. /salir: borra la fila de la tabla (DELETE FROM sesiones WHERE sid = ?).
