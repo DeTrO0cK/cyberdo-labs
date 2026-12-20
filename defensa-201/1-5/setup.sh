@@ -72,6 +72,8 @@ common:
 schema_config:
   configs: [ { from: 2020-10-24, store: tsdb, object_store: filesystem, schema: v13, index: { prefix: index_, period: 24h } } ]
 limits_config: { reject_old_samples: false, max_query_lookback: 0s, max_entries_limit_per_query: 20000 }
+querier: { query_ingesters_within: 0s }       # los casos traen horas de hace más de 3 h:
+ingester: { query_store_max_look_back_period: 8760h }# que se puedan buscar enteros desde el primer momento
 query_range: { results_cache: { cache: { embedded_cache: { enabled: true, max_size_mb: 50 } } } }
 analytics: { reporting_enabled: false }
 YML
@@ -169,7 +171,8 @@ class Caso:
         self.eventos = []          # (epoch, etiquetas(dict), línea, archivo)
     def hora(self, seg): return dt.datetime.fromtimestamp(self.t0 + seg, ZONA)
     def add(self, seg, etiquetas, linea, archivo=None):
-        self.eventos.append((self.t0 + seg, dict(etiquetas), linea, archivo)); return linea
+        """etiquetas vacías ({}) = la línea solo queda en el archivo de evidencia, no llega al SIEM."""
+        self.eventos.append((self.t0 + seg, dict(etiquetas or {}), linea, archivo)); return linea
     # Formatos reales
     def syslog(self, seg, host, prog, pid, msg, archivo=None, **et):
         """Línea de syslog. job="auth" (por defecto) va a auth.log; cualquier otro job, a syslog."""
@@ -196,6 +199,7 @@ class Caso:
         """Empuja todo a Loki (API /loki/api/v1/push), agrupado por etiquetas."""
         flujos = {}
         for ts, et, linea, _ in sorted(self.eventos, key=lambda e: e[0]):
+            if not et: continue
             clave = tuple(sorted(et.items()))
             flujos.setdefault(clave, []).append([str(int(ts * 1e9)), linea])
         cuerpo = {"streams": [{"stream": dict(k), "values": v} for k, v in flujos.items()]}
@@ -203,7 +207,116 @@ class Caso:
         with urllib.request.urlopen(r, timeout=20) as resp: assert resp.status in (200, 204)
         return sum(len(v) for v in flujos.values())
     def rango(self, margen=600):
-        ts = [e[0] for e in self.eventos]; return min(ts) - margen, max(ts) + margen
+        ts = [e[0] for e in self.eventos if e[1]]; return min(ts) - margen, max(ts) + margen
+
+class Audit:
+    """Registros de auditd con el formato real de Ubuntu (log_format = ENRICHED: al final de cada registro,
+    tras el separador \x1d, van los nombres de usuario y de llamada ya traducidos). Se escriben en <host>/audit.log;
+    al SIEM llegan con el separador cambiado por un espacio, como hace el agente que los envía."""
+    NUM = {"openat": 257, "execve": 59, "newfstatat": 262, "fchmodat": 268, "unlinkat": 263, "connect": 42, "renameat2": 316, "write": 1, "symlinkat": 266}
+    def __init__(self, caso, host, cliente, usuarios, siem=True, serie=1200):
+        self.c, self.h, self.cli, self.u, self.siem, self.n = caso, host, cliente, dict(usuarios), siem, serie
+        self.u.setdefault(0, "root"); self.u.setdefault(4294967295, "unset")
+    def nombre(self, uid): return self.u.get(uid, str(uid))
+    def _linea(self, seg, tipo, cuerpo, enr=""):
+        ts = self.c.t0 + seg
+        crudo = f"type={tipo} msg=audit({ts:.3f}:{self.n}): {cuerpo}" + (f"\x1d{enr}" if enr else "")
+        et = {"job": "auditd", "host": self.h, "cliente": self.cli} if self.siem else {}
+        self.c.eventos.append((ts, et, crudo.replace("\x1d", " ") if et else crudo, None))
+        self.c.eventos.append((ts, {}, crudo, f"{self.h}/audit.log"))
+        return crudo.replace("\x1d", " ")
+    @staticmethod
+    def _hex(argv):
+        t = " ".join(argv)
+        return t if all(33 <= ord(ch) < 127 and ch != '"' for ch in t) else "\x00".join(argv).encode().hex().upper()
+    def syscall(self, seg, llamada, exe, auid, uid, euid=None, pid=None, ppid=None, ses=None, tty="pts1", key=None,
+                rutas=(), argv=None, cwd="/", exito=True, salida=None, comm=None, a2=None):
+        """a2: banderas en hexadecimal (openat de escritura: 241 = O_WRONLY|O_CREAT|O_TRUNC; fchmodat: el modo, 120 = 0440)."""
+        """rutas: [(nombre, tipo_nombre, modo_octal, ouid, ogid_nombre)]. Devuelve la línea SYSCALL (como llega al SIEM)."""
+        self.n += 1; euid = uid if euid is None else euid
+        pid = pid or 2000 + self.n % 7000; ppid = ppid or pid - 3; ses = 4294967295 if ses is None else ses
+        comm = comm or exe.rsplit("/", 1)[-1][:15]
+        salida = salida if salida is not None else (0 if llamada == "execve" else 3)
+        k = f'key="{key}"' if key else "key=(null)"
+        ids = " ".join(f"{n}={v}" for n, v in (("auid", auid), ("uid", uid), ("gid", uid), ("euid", euid), ("suid", euid), ("fsuid", euid), ("egid", euid), ("sgid", euid), ("fsgid", euid)))
+        enr = f'ARCH=x86_64 SYSCALL={llamada} ' + " ".join(f'{n.upper()}="{self.nombre(v)}"' for n, v in (("auid", auid), ("uid", uid), ("gid", uid), ("euid", euid), ("suid", euid), ("fsuid", euid), ("egid", euid), ("sgid", euid), ("fsgid", euid)))
+        tty = tty if ses != 4294967295 else "(none)"
+        linea = self._linea(seg, "SYSCALL", f'arch=c000003e syscall={self.NUM[llamada]} success={"yes" if exito else "no"} exit={salida if exito else -13} a0=ffffff9c a1=7ffc{self.n:08x} a2={a2 or (241 if any(t in ("CREATE",) for _, t, *_ in rutas) else 0)} a3=0 items={len(rutas)} ppid={ppid} pid={pid} {ids} tty={tty} ses={ses} comm="{comm}" exe="{exe}" subj=unconfined {k}', enr)
+        if argv: self._linea(seg, "EXECVE", f"argc={len(argv)} " + " ".join(f'a{i}="{x}"' for i, x in enumerate(argv)))
+        self._linea(seg, "CWD", f'cwd="{cwd}"')
+        for i, (nom, tipo, modo, ouid, ogrupo) in enumerate(rutas):
+            self._linea(seg, "PATH", f'item={i} name="{nom}" inode={sum(nom.encode()) * 37 % 900000 + 1300} dev=08:01 mode={modo} ouid={ouid} ogid={0 if ogrupo == "root" else 42 if ogrupo == "shadow" else ouid} rdev=00:00 nametype={tipo} cap_fp=0 cap_fi=0 cap_fe=0 cap_fver=0 cap_frootid=0',
+                        f'OUID="{self.nombre(ouid)}" OGID="{ogrupo}"')
+        self._linea(seg, "PROCTITLE", "proctitle=" + self._hex(argv or [exe]))
+        return linea
+    def usuario(self, seg, tipo, pid, uid, auid, ses, msg):
+        """Registros de usuario (USER_AUTH, USER_LOGIN, USER_CMD, CRED_ACQ…): msg va entre comillas simples."""
+        self.n += 1
+        return self._linea(seg, tipo, f"pid={pid} uid={uid} auid={auid} ses={ses} subj=unconfined msg='{msg}'",
+                           f'UID="{self.nombre(uid)}" AUID="{self.nombre(auid)}"')
+    def ssh_login(self, seg, usuario_uid, ip, ses, pid=None):
+        pid = pid or 2000 + self.n % 7000; u = self.nombre(usuario_uid)
+        self.usuario(seg, "USER_AUTH", pid, 0, 4294967295, 4294967295, f'op=PAM:authentication grantors=pam_permit,pam_cap acct="{u}" exe="/usr/sbin/sshd" hostname={ip} addr={ip} terminal=ssh res=success')
+        return self.usuario(seg + 1, "USER_LOGIN", pid, 0, usuario_uid, ses, f'op=login id={usuario_uid} exe="/usr/sbin/sshd" hostname=? addr={ip} terminal=/dev/pts/1 res=success')
+    def sudo(self, seg, uid, ses, argv_sudo, cwd):
+        return self.usuario(seg, "USER_CMD", 2000 + self.n % 7000, uid, uid, ses, f'cwd="{cwd}" cmd={" ".join(argv_sudo).encode().hex().upper()} exe="/usr/bin/sudo" terminal=pts/1 res=success')
+
+class Proceso:
+    """Lo que Sysmon sabe de un proceso (para enlazar hijos con su padre por ProcessGuid)."""
+    def __init__(self, pid, image, cmd, user, guid, padre=None):
+        self.pid, self.image, self.cmd, self.user, self.guid, self.padre = pid, image, cmd, user, guid, padre
+
+class Sysmon:
+    """Sysmon para Linux: cada evento es un XML que llega por syslog (programa «sysmon»).
+    1 = proceso creado · 3 = conexión de red · 11 = archivo creado. Etiqueta en el SIEM: job="sysmon"."""
+    def __init__(self, caso, host, cliente, ip, uids, semilla=""):
+        self.c, self.h, self.cli, self.ip, self.uids, self.sem, self.reg = caso, host, cliente, ip, dict(uids), semilla, 48000
+        self.uids.setdefault("root", 0)
+    def guid(self, pid, seg):
+        import hashlib
+        h = hashlib.sha256(f"{self.sem}{self.h}{pid}{seg}".encode()).hexdigest()
+        return "{" + f"6f3a91c2-{int(self.c.t0 + seg) >> 16 & 0xffff:04x}-{h[:4]}-{pid & 0xffff:04x}-{h[4:16]}" + "}"
+    def proceso(self, pid, image, cmd, user, seg=-86400, padre=None):
+        """Un proceso que ya existía antes del caso (no deja evento)."""
+        return Proceso(pid, image, cmd, user, self.guid(pid, seg), padre)
+    def _utc(self, seg):
+        return f"{dt.datetime.fromtimestamp(self.c.t0 + seg, dt.timezone.utc):%Y-%m-%d %H:%M:%S.%f}"[:-3]
+    def _xml(self, seg, eid, ver, datos, uid=0):
+        self.reg += 1
+        t = dt.datetime.fromtimestamp(self.c.t0 + seg, dt.timezone.utc)
+        sis = (f'<System><Provider Name="Linux-Sysmon" Guid="{{ff032593-a8d3-4f13-b0d6-01fc615a0f97}}"/><EventID>{eid}</EventID><Version>{ver}</Version>'
+               f'<Level>4</Level><Task>{eid}</Task><Opcode>0</Opcode><Keywords>0x8000000000000000</Keywords><TimeCreated SystemTime="{t:%Y-%m-%dT%H:%M:%S.%f}000Z"/>'
+               f'<EventRecordID>{self.reg}</EventRecordID><Correlation/><Execution ProcessID="1042" ThreadID="1042"/><Channel>Linux-Sysmon/Operational</Channel>'
+               f'<Computer>{self.h}</Computer><Security UserId="{uid}"/></System>')
+        cuerpo = "".join(f'<Data Name="{k}">{v}</Data>' for k, v in datos)
+        return self.c.syslog(seg, self.h, "sysmon", None, f"<Event>{sis}<EventData>{cuerpo}</EventData></Event>", archivo=f"{self.h}/syslog", job="sysmon", cliente=self.cli)
+    def crear(self, pid, image, cmd, user, seg, padre, cwd="/", lista=None):
+        """Evento 1. Devuelve el Proceso; si se pasa lista, añade ahí la línea (para ESPERADO)."""
+        import hashlib
+        p = Proceso(pid, image, cmd, user, self.guid(pid, seg), padre)
+        u = self.uids[user]
+        l = self._xml(seg, 1, 5, [("RuleName", "-"), ("UtcTime", self._utc(seg)), ("ProcessGuid", p.guid), ("ProcessId", pid), ("Image", image),
+            ("FileVersion", "-"), ("Description", "-"), ("Product", "-"), ("Company", "-"), ("OriginalFileName", "-"), ("CommandLine", cmd),
+            ("CurrentDirectory", cwd), ("User", user), ("LogonGuid", "{6f3a91c2-0000-0000-" + f"{u:04x}" + "-000000000000}"), ("LogonId", u),
+            ("TerminalSessionId", 4294967295), ("IntegrityLevel", "no level"), ("Hashes", "SHA256=" + hashlib.sha256((self.sem + image).encode()).hexdigest().upper()),
+            ("ParentProcessGuid", padre.guid), ("ParentProcessId", padre.pid), ("ParentImage", padre.image), ("ParentCommandLine", padre.cmd), ("ParentUser", padre.user)], u)
+        if lista is not None: lista.append(l)
+        p.linea = l
+        return p
+    def red(self, seg, p, dst, dport, sport=None, proto="tcp"):
+        import random
+        return self._xml(seg, 3, 5, [("RuleName", "-"), ("UtcTime", self._utc(seg)), ("ProcessGuid", p.guid), ("ProcessId", p.pid), ("Image", p.image), ("User", p.user),
+            ("Protocol", proto), ("Initiated", "true"), ("SourceIsIpv6", "false"), ("SourceIp", self.ip), ("SourceHostname", "-"), ("SourcePort", sport or random.Random(f"{seg}{dst}").randint(40000, 60000)),
+            ("SourcePortName", "-"), ("DestinationIsIpv6", "false"), ("DestinationIp", dst), ("DestinationHostname", "-"), ("DestinationPort", dport), ("DestinationPortName", "-")], self.uids[p.user])
+    def archivo(self, seg, p, destino):
+        return self._xml(seg, 11, 2, [("RuleName", "-"), ("UtcTime", self._utc(seg)), ("ProcessGuid", p.guid), ("ProcessId", p.pid), ("Image", p.image),
+            ("TargetFilename", destino), ("CreationUtcTime", self._utc(seg)), ("User", p.user)], self.uids[p.user])
+
+def normaliza(v): return "".join(str(v).split()).lower().rstrip(".")
+def huella_resp(semilla, *valores):
+    """Las respuestas de investigación se guardan como huella (sha256), nunca en claro."""
+    import hashlib
+    return [hashlib.sha256(f"{semilla}|{normaliza(v)}".encode()).hexdigest() for v in valores]
 
 def consultar(q, desde, hasta, limite=10000):
     """Consulta LogQL sobre un rango. Devuelve ('streams', [líneas]) o ('matrix'/'vector', resultado)."""
@@ -224,9 +337,11 @@ caso(){
   mkdir -p "$LAB/evidencias"
   { echo "import sys, json; sys.path.insert(0, '$SOC_LIB'); from soc import *"
     echo "SEMILLA, LECCION = '$SEMILLA', '$LECCION'"
+    echo "RESP = {}"
+    echo "def respuesta(clave, *valores): RESP[clave] = huella_resp(SEMILLA, *valores)"
     cat
     echo "c.escribir('$LAB/evidencias'); n = c.enviar(); d, h = c.rango()"
-    echo "json.dump({'desde': d, 'hasta': h, **(globals().get('ESPERADO') or {})}, open('$SIEM_DIR/rango-$LECCION.json', 'w'))"
+    echo "json.dump({'desde': d, 'hasta': h, 'RESP': RESP, **(globals().get('ESPERADO') or {})}, open('$SIEM_DIR/rango-$LECCION.json', 'w'))"
     echo "print(n)"
   } > "$SIEM_DIR/caso-$LECCION.py"
   local n; n="$(python3 "$SIEM_DIR/caso-$LECCION.py")" || { mal "No pude cargar los registros del caso en el SIEM"; exit 1; }
@@ -271,6 +386,74 @@ PY
     echo 'final()'
   } > "$destino"
   chmod 755 "$destino"
+}
+
+# comprobador_datos COMANDO FLAG ARCHIVO <<'PY' … PY  →  /usr/local/bin/COMANDO (p. ej. comprobar-informe-2-1): lee las respuestas del alumno
+# (~/labs/<id>/ARCHIVO, líneas «CLAVE: descripción = valor») y las compara con las huellas de RESP.
+# Dentro del bloque: revisa("CLAVE", "qué es", "consejo si falla") · d (dict de respuestas) · ok()/mal().
+comprobador_datos(){
+  local destino="/usr/local/bin/$1"
+  { echo '#!/usr/bin/env python3'
+    echo "# $1 · revisa las respuestas de tu investigación (se comparan como huella, no en claro)."
+    echo "import sys, json, os, re; sys.path.insert(0, '$SOC_LIB'); from soc import normaliza, huella_resp"
+    echo "FLAG = '$2'; ARCHIVO = os.path.expanduser('$LAB/$3'); LECCION = '$LECCION'; SEMILLA = '$SEMILLA'; COMANDO = '$1'"
+    cat <<'PY'
+fallos = 0
+def ok(t): print("\033[1;32m✔\033[0m", t)
+def mal(t):
+    global fallos; fallos += 1; print("\033[1;31m✘\033[0m", t)
+try: texto = open(ARCHIVO).read()
+except FileNotFoundError: print(f"✘ No encuentro {ARCHIVO}."); sys.exit(1)
+R = json.load(open(f"/var/lib/cyberdo-siem/rango-{LECCION}.json"))
+d = {}
+for l in texto.splitlines():
+    if l.strip().startswith("#") or "=" not in l: continue
+    k, v = l.split("=", 1); d[k.split(":")[0].strip().upper()] = v.split(" #")[0].strip()
+def revisa(clave, nombre, consejo):
+    v = d.get(clave, "")
+    if not v: mal(f"{nombre} · todavía está vacío")
+    elif huella_resp(SEMILLA, v)[0] in R["RESP"][clave]: ok(nombre)
+    else: mal(f"{nombre} · {consejo}")
+def final(texto="¡Investigación cerrada! Todos los datos cuadran."):
+    print()
+    if fallos == 0: print(f"\033[1;32m{texto}\033[0m\nFlag de investigación:", FLAG)
+    else: print(f"Todavía hay {fallos} dato(s) sin cuadrar. Corrige {ARCHIVO} y vuelve a ejecutar {COMANDO}."); sys.exit(1)
+PY
+    cat
+    echo 'final()'
+  } > "$destino"
+  chmod 755 "$destino"
+}
+
+# ver-sysmon: muestra legibles los eventos de Sysmon para Linux (lo usan 2.3, el reto 2 y lo que venga)
+instalar_ver_sysmon(){
+cat > /usr/local/bin/ver-sysmon <<'PY'
+#!/usr/bin/env python3
+"""ver-sysmon · muestra legibles los eventos de Sysmon para Linux (XML dentro de syslog).
+Uso: ver-sysmon ARCHIVO [-e ID] [-b TEXTO]      (o: … | ver-sysmon -)
+  -e 1   solo un tipo de evento (1 proceso creado, 3 conexión de red, 5 proceso terminado, 11 archivo creado)
+  -b TXT solo los eventos que contienen ese texto (por ejemplo, un ProcessGuid)"""
+import re, sys
+args = sys.argv[1:]
+if not args or args[0] in ("-h", "--help"): print(__doc__); sys.exit(0)
+ruta, eid, buscar = args[0], None, None
+if "-e" in args: eid = args[args.index("-e") + 1]
+if "-b" in args: buscar = args[args.index("-b") + 1]
+NOMBRE = {"1": "Proceso creado", "3": "Conexión de red", "5": "Proceso terminado", "11": "Archivo creado"}
+CAMPOS = {"1": ["UtcTime", "User", "ProcessId", "ProcessGuid", "Image", "CommandLine", "CurrentDirectory", "ParentProcessId", "ParentProcessGuid", "ParentImage", "ParentCommandLine"],
+          "3": ["UtcTime", "User", "ProcessId", "ProcessGuid", "Image", "Protocol", "SourceIp", "SourcePort", "DestinationIp", "DestinationPort"],
+          "5": ["UtcTime", "ProcessId", "ProcessGuid", "Image"],
+          "11": ["UtcTime", "User", "ProcessId", "ProcessGuid", "Image", "TargetFilename"]}
+f = sys.stdin if ruta == "-" else open(ruta, errors="replace")
+for l in f:
+    m = re.search(r"<EventID>(\d+)</EventID>", l)
+    if not m or (eid and m.group(1) != eid) or (buscar and buscar not in l): continue
+    d = dict(re.findall(r'<Data Name="([^"]+)">([^<]*)</Data>', l))
+    print(f"── Evento {m.group(1)} · {NOMBRE.get(m.group(1), '')}")
+    for k in CAMPOS.get(m.group(1), d.keys()):
+        if k in d: print(f"   {k:<18} {d[k]}")
+PY
+chmod 755 /usr/local/bin/ver-sysmon
 }
 
 # ---------------------------------------------------------------
